@@ -1,0 +1,698 @@
+{
+  "meta": {
+    "stock_code": "7713",
+    "company_name": "威力德生醫",
+    "industry": "未分類",
+    "generated_at": "2026-12-03T12:31:37.830295",
+    "horizons": [
+      "0.25y",
+      "0.5y",
+      "1y"
+    ],
+    "pe_levels": [
+      13.91,
+      14.52,
+      15.57,
+      16.25,
+      16.88
+    ]
+  },
+  "data": [
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-02-14",
+      "pe_ratio": 16.85,
+      "forward_return": -16.86,
+      "start_price": 65.2,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-03-16",
+      "pe_ratio": 15.71,
+      "forward_return": 41.46,
+      "start_price": 60.8,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-04-15",
+      "pe_ratio": 14.42,
+      "forward_return": 118.32,
+      "start_price": 56.2,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-05-16",
+      "pe_ratio": 15.88,
+      "forward_return": 90.37,
+      "start_price": 62.3,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-06-15",
+      "pe_ratio": 15.44,
+      "forward_return": 194.43,
+      "start_price": 61.0,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-07-16",
+      "pe_ratio": 16.0,
+      "forward_return": 72.92,
+      "start_price": 64.9,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-08-16",
+      "pe_ratio": 16.79,
+      "forward_return": 15.75,
+      "start_price": 69.9,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-09-15",
+      "pe_ratio": 17.96,
+      "forward_return": -16.18,
+      "start_price": 76.7,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-10-16",
+      "pe_ratio": 16.96,
+      "forward_return": -19.22,
+      "start_price": 74.5,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-11-15",
+      "pe_ratio": 16.34,
+      "forward_return": -24.13,
+      "start_price": 73.8,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2025-12-16",
+      "pe_ratio": 15.82,
+      "forward_return": -29.26,
+      "start_price": 73.4,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2026-01-16",
+      "pe_ratio": 14.97,
+      "forward_return": -13.95,
+      "start_price": 70.6,
+      "start_year": 2026
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2026-02-14",
+      "pe_ratio": 14.58,
+      "forward_return": -14.77,
+      "start_price": 69.9,
+      "start_year": 2026
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2026-03-16",
+      "pe_ratio": 13.84,
+      "forward_return": 36.05,
+      "start_price": 67.4,
+      "start_year": 2026
+    },
+    {
+      "horizon": "0.25y",
+      "horizon_label": "3個月",
+      "start_date": "2026-04-15",
+      "pe_ratio": 13.94,
+      "forward_return": 46.68,
+      "start_price": 67.9,
+      "start_year": 2026
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-02-14",
+      "pe_ratio": 16.85,
+      "forward_return": 26.38,
+      "start_price": 65.2,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-03-16",
+      "pe_ratio": 15.71,
+      "forward_return": 52.55,
+      "start_price": 60.8,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-04-15",
+      "pe_ratio": 14.42,
+      "forward_return": 91.72,
+      "start_price": 56.2,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-05-16",
+      "pe_ratio": 15.88,
+      "forward_return": 42.82,
+      "start_price": 62.3,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-06-15",
+      "pe_ratio": 15.44,
+      "forward_return": 58.23,
+      "start_price": 61.0,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-07-16",
+      "pe_ratio": 16.0,
+      "forward_return": 18.19,
+      "start_price": 64.9,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-08-16",
+      "pe_ratio": 16.79,
+      "forward_return": -6.08,
+      "start_price": 69.9,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-09-15",
+      "pe_ratio": 17.96,
+      "forward_return": -22.96,
+      "start_price": 76.7,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-10-16",
+      "pe_ratio": 16.96,
+      "forward_return": -16.28,
+      "start_price": 74.5,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-11-15",
+      "pe_ratio": 16.34,
+      "forward_return": -17.23,
+      "start_price": 73.8,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2025-12-16",
+      "pe_ratio": 15.82,
+      "forward_return": 3.07,
+      "start_price": 73.4,
+      "start_year": 2025
+    },
+    {
+      "horizon": "0.5y",
+      "horizon_label": "6個月",
+      "start_date": "2026-01-16",
+      "pe_ratio": 14.97,
+      "forward_return": 12.07,
+      "start_price": 70.6,
+      "start_year": 2026
+    },
+    {
+      "horizon": "1y",
+      "horizon_label": "1年",
+      "start_date": "2025-02-14",
+      "pe_ratio": 16.85,
+      "forward_return": 12.38,
+      "start_price": 65.2,
+      "start_year": 2025
+    },
+    {
+      "horizon": "1y",
+      "horizon_label": "1年",
+      "start_date": "2025-03-16",
+      "pe_ratio": 15.71,
+      "forward_return": 16.41,
+      "start_price": 60.8,
+      "start_year": 2025
+    },
+    {
+      "horizon": "1y",
+      "horizon_label": "1年",
+      "start_date": "2025-04-15",
+      "pe_ratio": 14.42,
+      "forward_return": 26.83,
+      "start_price": 56.2,
+      "start_year": 2025
+    },
+    {
+      "horizon": "1y",
+      "horizon_label": "1年",
+      "start_date": "2025-05-16",
+      "pe_ratio": 15.88,
+      "forward_return": 13.28,
+      "start_price": 62.3,
+      "start_year": 2025
+    },
+    {
+      "horizon": "1y",
+      "horizon_label": "1年",
+      "start_date": "2025-06-15",
+      "pe_ratio": 15.44,
+      "forward_return": 22.26,
+      "start_price": 61.0,
+      "start_year": 2025
+    },
+    {
+      "horizon": "1y",
+      "horizon_label": "1年",
+      "start_date": "2025-07-16",
+      "pe_ratio": 16.0,
+      "forward_return": 15.11,
+      "start_price": 64.9,
+      "start_year": 2025
+    }
+  ],
+  "statistics": {
+    "0.25y": {
+      "horizon_label": "3個月",
+      "avg_pe": 15.7,
+      "avg_return": 32.11,
+      "r_squared": 0.1178,
+      "slope": -18.5774,
+      "intercept": 323.7737,
+      "data_points": 15,
+      "best_buy": {
+        "date": "2025-06",
+        "pe": 15.44,
+        "return": 194.43
+      },
+      "worst_buy": {
+        "date": "2025-12",
+        "pe": 15.82,
+        "return": -29.26
+      }
+    },
+    "0.5y": {
+      "horizon_label": "6個月",
+      "avg_pe": 16.1,
+      "avg_return": 20.21,
+      "r_squared": 0.5724,
+      "slope": -27.946,
+      "intercept": 469.9973,
+      "data_points": 12,
+      "best_buy": {
+        "date": "2025-04",
+        "pe": 14.42,
+        "return": 91.72
+      },
+      "worst_buy": {
+        "date": "2025-09",
+        "pe": 17.96,
+        "return": -22.96
+      }
+    },
+    "1y": {
+      "horizon_label": "1年",
+      "avg_pe": 15.72,
+      "avg_return": 17.71,
+      "r_squared": 0.8383,
+      "slope": -6.5331,
+      "intercept": 120.3911,
+      "data_points": 6,
+      "best_buy": {
+        "date": "2025-04",
+        "pe": 14.42,
+        "return": 26.83
+      },
+      "worst_buy": {
+        "date": "2025-02",
+        "pe": 16.85,
+        "return": 12.38
+      }
+    }
+  },
+  "pe_river": [
+    {
+      "date": "2025-02-14",
+      "price": 65.2,
+      "pe": 16.85,
+      "pe_10": 53.82,
+      "pe_25": 56.18,
+      "pe_50": 60.27,
+      "pe_75": 62.9,
+      "pe_90": 65.33
+    },
+    {
+      "date": "2025-03-16",
+      "price": 60.8,
+      "pe": 15.71,
+      "pe_10": 53.83,
+      "pe_25": 56.19,
+      "pe_50": 60.28,
+      "pe_75": 62.91,
+      "pe_90": 65.34
+    },
+    {
+      "date": "2025-04-15",
+      "price": 56.2,
+      "pe": 14.42,
+      "pe_10": 54.21,
+      "pe_25": 56.59,
+      "pe_50": 60.7,
+      "pe_75": 63.35,
+      "pe_90": 65.8
+    },
+    {
+      "date": "2025-05-16",
+      "price": 62.3,
+      "pe": 15.88,
+      "pe_10": 54.57,
+      "pe_25": 56.96,
+      "pe_50": 61.1,
+      "pe_75": 63.77,
+      "pe_90": 66.23
+    },
+    {
+      "date": "2025-06-15",
+      "price": 61.0,
+      "pe": 15.44,
+      "pe_10": 54.96,
+      "pe_25": 57.37,
+      "pe_50": 61.53,
+      "pe_75": 64.22,
+      "pe_90": 66.7
+    },
+    {
+      "date": "2025-07-16",
+      "price": 64.9,
+      "pe": 16.0,
+      "pe_10": 56.42,
+      "pe_25": 58.9,
+      "pe_50": 63.18,
+      "pe_75": 65.93,
+      "pe_90": 68.48
+    },
+    {
+      "date": "2025-08-16",
+      "price": 69.9,
+      "pe": 16.79,
+      "pe_10": 57.91,
+      "pe_25": 60.45,
+      "pe_50": 64.84,
+      "pe_75": 67.67,
+      "pe_90": 70.29
+    },
+    {
+      "date": "2025-09-15",
+      "price": 76.7,
+      "pe": 17.96,
+      "pe_10": 59.4,
+      "pe_25": 62.01,
+      "pe_50": 66.51,
+      "pe_75": 69.42,
+      "pe_90": 72.1
+    },
+    {
+      "date": "2025-10-16",
+      "price": 74.5,
+      "pe": 16.96,
+      "pe_10": 61.1,
+      "pe_25": 63.78,
+      "pe_50": 68.42,
+      "pe_75": 71.4,
+      "pe_90": 74.16
+    },
+    {
+      "date": "2025-11-15",
+      "price": 73.8,
+      "pe": 16.34,
+      "pe_10": 62.82,
+      "pe_25": 65.58,
+      "pe_50": 70.34,
+      "pe_75": 73.42,
+      "pe_90": 76.25
+    },
+    {
+      "date": "2025-12-16",
+      "price": 73.4,
+      "pe": 15.82,
+      "pe_10": 64.54,
+      "pe_25": 67.37,
+      "pe_50": 72.26,
+      "pe_75": 75.42,
+      "pe_90": 78.33
+    },
+    {
+      "date": "2026-01-16",
+      "price": 70.6,
+      "pe": 14.97,
+      "pe_10": 65.6,
+      "pe_25": 68.48,
+      "pe_50": 73.45,
+      "pe_75": 76.66,
+      "pe_90": 79.62
+    },
+    {
+      "date": "2026-02-14",
+      "price": 69.9,
+      "pe": 14.58,
+      "pe_10": 66.69,
+      "pe_25": 69.61,
+      "pe_50": 74.67,
+      "pe_75": 77.93,
+      "pe_90": 80.94
+    },
+    {
+      "date": "2026-03-16",
+      "price": 67.4,
+      "pe": 13.84,
+      "pe_10": 67.74,
+      "pe_25": 70.71,
+      "pe_50": 75.85,
+      "pe_75": 79.16,
+      "pe_90": 82.22
+    },
+    {
+      "date": "2026-04-15",
+      "price": 67.9,
+      "pe": 13.94,
+      "pe_10": 67.75,
+      "pe_25": 70.73,
+      "pe_50": 75.86,
+      "pe_75": 79.18,
+      "pe_90": 82.23
+    },
+    {
+      "date": "2026-05-16",
+      "price": 67.2,
+      "pe": 13.8,
+      "pe_10": 67.74,
+      "pe_25": 70.71,
+      "pe_50": 75.84,
+      "pe_75": 79.15,
+      "pe_90": 82.21
+    },
+    {
+      "date": "2026-06-15",
+      "price": 71.2,
+      "pe": 14.62,
+      "pe_10": 67.74,
+      "pe_25": 70.71,
+      "pe_50": 75.85,
+      "pe_75": 79.16,
+      "pe_90": 82.22
+    },
+    {
+      "date": "2026-07-16",
+      "price": 70.6,
+      "pe": 14.5,
+      "pe_10": 67.73,
+      "pe_25": 70.7,
+      "pe_50": 75.83,
+      "pe_75": 79.15,
+      "pe_90": 82.2
+    }
+  ],
+  "revenue_yoy": [
+    {
+      "date": "2023-10-16",
+      "revenue_yoy": -6.89
+    },
+    {
+      "date": "2023-11-15",
+      "revenue_yoy": -3.73
+    },
+    {
+      "date": "2023-12-16",
+      "revenue_yoy": -3.22
+    },
+    {
+      "date": "2024-01-16",
+      "revenue_yoy": 13.0
+    },
+    {
+      "date": "2024-02-15",
+      "revenue_yoy": -1.12
+    },
+    {
+      "date": "2024-03-16",
+      "revenue_yoy": -0.24
+    },
+    {
+      "date": "2024-04-15",
+      "revenue_yoy": 1.06
+    },
+    {
+      "date": "2024-05-16",
+      "revenue_yoy": 3.38
+    },
+    {
+      "date": "2024-06-15",
+      "revenue_yoy": 16.0
+    },
+    {
+      "date": "2024-07-16",
+      "revenue_yoy": 3.09
+    },
+    {
+      "date": "2024-08-16",
+      "revenue_yoy": 8.92
+    },
+    {
+      "date": "2024-09-15",
+      "revenue_yoy": -2.88
+    },
+    {
+      "date": "2024-10-16",
+      "revenue_yoy": 5.86
+    },
+    {
+      "date": "2024-11-15",
+      "revenue_yoy": 15.2
+    },
+    {
+      "date": "2024-12-16",
+      "revenue_yoy": 1.49
+    },
+    {
+      "date": "2025-01-16",
+      "revenue_yoy": -2.94
+    },
+    {
+      "date": "2025-02-14",
+      "revenue_yoy": 10.6
+    },
+    {
+      "date": "2025-03-16",
+      "revenue_yoy": 6.31
+    },
+    {
+      "date": "2025-04-15",
+      "revenue_yoy": 11.3
+    },
+    {
+      "date": "2025-05-16",
+      "revenue_yoy": 14.9
+    },
+    {
+      "date": "2025-06-15",
+      "revenue_yoy": 0.08
+    },
+    {
+      "date": "2025-07-16",
+      "revenue_yoy": 12.5
+    },
+    {
+      "date": "2025-08-16",
+      "revenue_yoy": 10.2
+    },
+    {
+      "date": "2025-09-15",
+      "revenue_yoy": 25.8
+    },
+    {
+      "date": "2025-10-16",
+      "revenue_yoy": 22.0
+    },
+    {
+      "date": "2025-11-15",
+      "revenue_yoy": 14.7
+    },
+    {
+      "date": "2025-12-16",
+      "revenue_yoy": 21.0
+    },
+    {
+      "date": "2026-01-16",
+      "revenue_yoy": 21.7
+    },
+    {
+      "date": "2026-02-14",
+      "revenue_yoy": 4.62
+    },
+    {
+      "date": "2026-03-16",
+      "revenue_yoy": 14.3
+    },
+    {
+      "date": "2026-04-15",
+      "revenue_yoy": 38.8
+    },
+    {
+      "date": "2026-05-16",
+      "revenue_yoy": 20.6
+    },
+    {
+      "date": "2026-06-15",
+      "revenue_yoy": 15.2
+    },
+    {
+      "date": "2026-07-16",
+      "revenue_yoy": 26.4
+    }
+  ]
+}
