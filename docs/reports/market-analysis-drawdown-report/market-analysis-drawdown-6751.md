@@ -2,7 +2,7 @@
 title: "智聯服務 (6751) 年度報酬與最大回檔分析"
 authors:
   - Stock Analysis System
-date: 2026-12-03
+date: 2026-12-07
 categories:
   - Market Analysis
   - Risk Analysis
@@ -20,7 +20,7 @@ description: "智聯服務 (6751) 歷年年度報酬率與年內最大回檔分�
     - **公司名稱**: 智聯服務
     - **分析期間**: 2020-2026 (7 年)
     - **資料來源**: Type 12 (ShowMonthlyK_ChartFlow) 月收盤價
-    - **報告生成時間**: 2026-12-03 12:18:17 CST
+    - **報告生成時間**: 2026-12-07 05:09:29 CST
 
 ## 📈 視覺化圖表
 
@@ -138,4 +138,4 @@ description: "智聯服務 (6751) 歷年年度報酬率與年內最大回檔分�
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-03 12:18:17 CST*
+*數據更新時間: 2026-12-07 05:09:29 CST*

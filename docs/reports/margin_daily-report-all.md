@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-11-27
+date: 2026-12-07
 categories:
   - 股票
   - 融資餘額
@@ -19,7 +19,7 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 # 📈 融資餘額總覽 - 所有股票
 
 !!! info "報告概覽"
-    **:calendar: 產生時間**: 2026-11-27 08:28:32 CST  
+    **:calendar: 產生時間**: 2026-12-07 13:13:42 CST  
     **:building_construction: 分析股票總數**: 142 檔  
     **:chart_with_upwards_trend: 報告類型**: 融資餘額總覽  
     **:file_folder: 資料來源**: Stage 1 raw_margin_daily.csv + raw_margin_weekly.csv + raw_margin_monthly.csv
@@ -51,8 +51,8 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>-31.34%</td>
 <td>-18.50%</td>
 <td>39151.81</td>
-<td>110.51 兆元</td>
-<td>0.39%</td>
+<td>138.44 兆元</td>
+<td>0.31%</td>
 <td>🟡</td>
 <td>2026-11-26</td>
 </tr>

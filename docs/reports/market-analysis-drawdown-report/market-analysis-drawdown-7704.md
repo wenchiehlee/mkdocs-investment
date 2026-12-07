@@ -2,7 +2,7 @@
 title: "明遠精密 (7704) 年度報酬與最大回檔分析"
 authors:
   - Stock Analysis System
-date: 2026-12-03
+date: 2026-12-07
 categories:
   - Market Analysis
   - Risk Analysis
@@ -20,7 +20,7 @@ description: "明遠精密 (7704) 歷年年度報酬率與年內最大回檔分�
     - **公司名稱**: 明遠精密
     - **分析期間**: 2024-2026 (3 年)
     - **資料來源**: Type 12 (ShowMonthlyK_ChartFlow) 月收盤價
-    - **報告生成時間**: 2026-12-03 12:18:23 CST
+    - **報告生成時間**: 2026-12-07 05:09:33 CST
 
 ## 📈 視覺化圖表
 
@@ -134,4 +134,4 @@ description: "明遠精密 (7704) 歷年年度報酬率與年內最大回檔分�
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-03 12:18:23 CST*
+*數據更新時間: 2026-12-07 05:09:33 CST*
