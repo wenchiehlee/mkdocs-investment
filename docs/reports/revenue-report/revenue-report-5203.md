@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 訊連 (5203) - 自動產生
     **:building_construction: 公司名稱**: 訊連  
     **:identification_card: 股票代號**: 5203  
     **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #006400; font-weight: bold;">-22.1</span> | <span style="color: #002818; font-weight: bold;">-6.86</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #006400; font-weight: bold;">-22.1</span> | <span style="color: #002818; font-weight: bold;">-6.86</span> | **239** 個月 | 2006/12 至 2026/10 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 訊連 (5203) - 自動產生
 | **2007/02** | **2.86** | <span style="color: #B22222; font-weight: bold;">+17.7</span> | <span style="color: #B22222; font-weight: bold;">+16.4</span> | **132** | <span style="color: #B22222; font-weight: bold;">134.5</span> | <span style="color: #DC143C; font-weight: bold;">127.0</span> |
 | **2007/01** | **2.96** | <span style="color: #B22222; font-weight: bold;">+15.2</span> | <span style="color: #B22222; font-weight: bold;">+15.2</span> | **132** | <span style="color: #FF4500; font-weight: bold;">156.5</span> | <span style="color: #FF4500; font-weight: bold;">130.0</span> |
 | **2006/12** | **3.1** | <span style="color: #DC143C; font-weight: bold;">+29</span> | <span style="color: #DC143C; font-weight: bold;">+25.9</span> | **154** | <span style="color: #FF4500; font-weight: bold;">157.0</span> | <span style="color: #FF4500; font-weight: bold;">130.0</span> |
-| **2006/11** | **2.9** | <span style="color: #B22222; font-weight: bold;">+14.4</span> | <span style="color: #DC143C; font-weight: bold;">+25.6</span> | **137** | <span style="color: #DC143C; font-weight: bold;">147.0</span> | <span style="color: #B22222; font-weight: bold;">113.0</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 訊連 (5203) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

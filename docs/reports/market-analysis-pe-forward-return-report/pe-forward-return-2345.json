@@ -3,7 +3,7 @@
     "stock_code": "2345",
     "company_name": "智邦",
     "industry": "通信網路業",
-    "generated_at": "2026-12-07T05:10:11.981956",
+    "generated_at": "2026-12-09T02:13:25.369406",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20831,6 +20831,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 91.2
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 106.6
     }
   ]
 }

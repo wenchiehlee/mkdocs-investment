@@ -3,7 +3,7 @@
     "stock_code": "3026",
     "company_name": "禾伸堂",
     "industry": "電子零組件業",
-    "generated_at": "2026-12-07T05:11:28.559100",
+    "generated_at": "2026-12-09T02:14:26.635043",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20835,6 +20835,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 33.4
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 29.4
     }
   ]
 }

@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 融資餘額
@@ -19,16 +19,16 @@ description: 融資餘額報告 立誠 (6597) - 自動產生
 !!! info "基本資訊"
     **🏗️ 名稱**: 立誠
     **🪪 代號**: 6597
-    **📅 分析期間**: 2026-06-03 ~ 2026-11-26 (共 240 個交易日)
-    **🕒 最新資料**: 2026-11-26
-    **🕒 更新時間**: 2026-12-07 13:13:39 CST
+    **📅 分析期間**: 2026-06-15 ~ 2026-12-08 (共 240 個交易日)
+    **🕒 最新資料**: 2026-12-08
+    **🕒 更新時間**: 2026-12-09 10:16:08 CST
 
 ## 💰 融資餘額現況
 
 | 📊 指標 | 🔢 數值 | 🚦 狀態 |
 |:------------:|:----------:|:-------------------:|
 | **最新融資餘額** | nan 億元 (nan 張) | - |
-| **最新收盤價** | 62.20 元 | - |
+| **最新收盤價** | 55.20 元 | - |
 | **市值** | 22 億元 | - |
 | **融資餘額/市值** | nan% | 🔴 過熱 |
 | **日變化 (DoD)** | +nan 億元 (+0.00%) | ➡️ |
@@ -73,6 +73,94 @@ description: 融資餘額報告 立誠 (6597) - 自動產生
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-08</td>
+<td>55.20</td>
+<td>🔺 +2.40</td>
+<td>+4.55%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-07</td>
+<td>52.80</td>
+<td>🔻 -5.40</td>
+<td>-9.28%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-04</td>
+<td>58.20</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-03</td>
+<td>58.20</td>
+<td>🔻 -1.80</td>
+<td>-3.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-02</td>
+<td>60.00</td>
+<td>🔻 -0.60</td>
+<td>-0.99%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-01</td>
+<td>60.60</td>
+<td>🔻 -3.20</td>
+<td>-5.02%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-30</td>
+<td>63.80</td>
+<td>🔺 +0.90</td>
+<td>+1.43%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-27</td>
+<td>62.90</td>
+<td>🔺 +0.70</td>
+<td>+1.13%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
 <tr>
 <td>2026-11-26</td>
 <td>62.20</td>
@@ -309,94 +397,6 @@ description: 融資餘額報告 立誠 (6597) - 自動產生
 <td>66.50</td>
 <td>🔻 -2.70</td>
 <td>-3.90%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-27</td>
-<td>69.20</td>
-<td>🔻 -0.60</td>
-<td>-0.86%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-22</td>
-<td>70.00</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-21</td>
-<td>70.00</td>
-<td>🔺 +2.30</td>
-<td>+3.40%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-20</td>
-<td>67.70</td>
-<td>🔻 -0.30</td>
-<td>-0.44%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-19</td>
-<td>68.40</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-16</td>
-<td>68.40</td>
-<td>🔻 -3.20</td>
-<td>-4.47%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-15</td>
-<td>71.80</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-14</td>
-<td>71.80</td>
-<td>🔻 -1.20</td>
-<td>-1.64%</td>
 <td>nan</td>
 <td>nan</td>
 <td>➡️ +nan</td>

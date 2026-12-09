@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 融資餘額
@@ -19,16 +19,16 @@ description: 融資餘額報告 全景軟體 (8272) - 自動產生
 !!! info "基本資訊"
     **🏗️ 名稱**: 全景軟體
     **🪪 代號**: 8272
-    **📅 分析期間**: 2026-06-03 ~ 2026-11-26 (共 240 個交易日)
-    **🕒 最新資料**: 2026-11-26
-    **🕒 更新時間**: 2026-12-07 13:13:41 CST
+    **📅 分析期間**: 2026-06-15 ~ 2026-12-08 (共 240 個交易日)
+    **🕒 最新資料**: 2026-12-08
+    **🕒 更新時間**: 2026-12-09 10:16:10 CST
 
 ## 💰 融資餘額現況
 
 | 📊 指標 | 🔢 數值 | 🚦 狀態 |
 |:------------:|:----------:|:-------------------:|
 | **最新融資餘額** | nan 億元 (nan 張) | - |
-| **最新收盤價** | 78.00 元 | - |
+| **最新收盤價** | 105.00 元 | - |
 | **市值** | 12 億元 | - |
 | **融資餘額/市值** | nan% | 🔴 過熱 |
 | **日變化 (DoD)** | +nan 億元 (+0.00%) | ➡️ |
@@ -73,6 +73,94 @@ description: 融資餘額報告 全景軟體 (8272) - 自動產生
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-08</td>
+<td>105.00</td>
+<td>🔻 -9.00</td>
+<td>-7.89%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-07</td>
+<td>114.00</td>
+<td>🔺 +10.00</td>
+<td>+9.62%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-04</td>
+<td>104.00</td>
+<td>🔺 +9.10</td>
+<td>+9.59%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-03</td>
+<td>94.90</td>
+<td>🔺 +8.30</td>
+<td>+9.58%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-02</td>
+<td>86.60</td>
+<td>🔻 -3.70</td>
+<td>-4.10%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-01</td>
+<td>90.30</td>
+<td>🔺 +8.20</td>
+<td>+9.99%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-30</td>
+<td>82.10</td>
+<td>🔺 +5.10</td>
+<td>+6.62%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-27</td>
+<td>77.00</td>
+<td>🔻 -1.00</td>
+<td>-1.28%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
 <tr>
 <td>2026-11-26</td>
 <td>78.00</td>
@@ -309,94 +397,6 @@ description: 融資餘額報告 全景軟體 (8272) - 自動產生
 <td>64.60</td>
 <td>🔻 -2.20</td>
 <td>-3.29%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-27</td>
-<td>66.80</td>
-<td>🔻 -0.80</td>
-<td>-1.18%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-22</td>
-<td>67.60</td>
-<td>🔺 +4.80</td>
-<td>+7.64%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-21</td>
-<td>62.80</td>
-<td>🔺 +1.80</td>
-<td>+2.95%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-20</td>
-<td>61.00</td>
-<td>🔻 -0.40</td>
-<td>-0.65%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-19</td>
-<td>61.40</td>
-<td>🔻 -0.30</td>
-<td>-0.49%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-16</td>
-<td>61.70</td>
-<td>🔺 +0.10</td>
-<td>+0.16%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-15</td>
-<td>61.60</td>
-<td>🔻 -1.10</td>
-<td>-1.75%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-14</td>
-<td>62.70</td>
-<td>🔺 +1.20</td>
-<td>+1.95%</td>
 <td>nan</td>
 <td>nan</td>
 <td>➡️ +nan</td>

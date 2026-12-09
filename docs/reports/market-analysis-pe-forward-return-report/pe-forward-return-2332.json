@@ -3,7 +3,7 @@
     "stock_code": "2332",
     "company_name": "友訊",
     "industry": "通信網路業",
-    "generated_at": "2026-12-07T05:10:04.908303",
+    "generated_at": "2026-12-09T02:13:19.571184",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20028,10 +20028,6 @@
     }
   ],
   "revenue_yoy": [
-    {
-      "date": "2006-11-15",
-      "revenue_yoy": 5.06
-    },
     {
       "date": "2006-12-16",
       "revenue_yoy": 32.3

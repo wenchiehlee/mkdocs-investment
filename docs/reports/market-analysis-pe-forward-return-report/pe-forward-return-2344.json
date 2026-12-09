@@ -3,7 +3,7 @@
     "stock_code": "2344",
     "company_name": "華邦電",
     "industry": "半導體業",
-    "generated_at": "2026-12-07T05:10:09.630000",
+    "generated_at": "2026-12-09T02:13:23.461735",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20859,6 +20859,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 257.0
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 253.7
     }
   ]
 }

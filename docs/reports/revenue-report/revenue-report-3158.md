@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 嘉實 (3158) - 自動產生
     **:building_construction: 公司名稱**: 嘉實  
     **:identification_card: 股票代號**: 3158  
     **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #B22222; font-weight: bold;">+17.2</span> | <span style="color: #B22222; font-weight: bold;">+19.4</span> | **238** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #B22222; font-weight: bold;">+17.2</span> | <span style="color: #B22222; font-weight: bold;">+19.4</span> | **237** 個月 | 2006/12 至 2026/10 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -316,7 +316,6 @@ description: 月營收表 嘉實 (3158) - 自動產生
 | **2007/02** | **0.193** | <span style="color: #FF7F7F; font-weight: bold;">+97.5</span> | <span style="color: #FF4500; font-weight: bold;">+31.5</span> | **-** | N/A | N/A |
 | **2007/01** | **0.175** | <span style="color: #002818; font-weight: bold;">-3.96</span> | <span style="color: #002818; font-weight: bold;">-3.96</span> | **-** | N/A | N/A |
 | **2006/12** | **0.607** | <span style="color: #FF7F7F; font-weight: bold;">+183.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+65.8</span> | **-** | N/A | N/A |
-| **2006/11** | **0.188** | <span style="color: #FF7F7F; font-weight: bold;">+62.2</span> | <span style="color: #FF6347; font-weight: bold;">+44.1</span> | **-** | N/A | N/A |
 
 </div>
 
@@ -412,7 +411,7 @@ description: 月營收表 嘉實 (3158) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

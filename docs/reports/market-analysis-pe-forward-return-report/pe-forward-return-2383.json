@@ -3,7 +3,7 @@
     "stock_code": "2383",
     "company_name": "台光電",
     "industry": "電子零組件業",
-    "generated_at": "2026-12-07T05:10:40.336386",
+    "generated_at": "2026-12-09T02:13:48.765126",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20029,10 +20029,6 @@
   ],
   "revenue_yoy": [
     {
-      "date": "2006-11-15",
-      "revenue_yoy": 56.1
-    },
-    {
       "date": "2006-12-16",
       "revenue_yoy": 39.2
     },
@@ -20987,6 +20983,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 203.1
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 226.1
     }
   ]
 }

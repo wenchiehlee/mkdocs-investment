@@ -2,7 +2,7 @@
 title: "日月光投控 (3711) 年度報酬與最大回檔分析"
 authors:
   - Stock Analysis System
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - Market Analysis
   - Risk Analysis
@@ -20,7 +20,7 @@ description: "日月光投控 (3711) 歷年年度報酬率與年內最大回檔�
     - **公司名稱**: 日月光投控
     - **分析期間**: 2018-2026 (9 年)
     - **資料來源**: Type 12 (ShowMonthlyK_ChartFlow) 月收盤價
-    - **報告生成時間**: 2026-12-07 05:09:15 CST
+    - **報告生成時間**: 2026-12-09 02:12:36 CST
 
 ## 📈 視覺化圖表
 
@@ -140,4 +140,4 @@ description: "日月光投控 (3711) 歷年年度報酬率與年內最大回檔�
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-07 05:09:15 CST*
+*數據更新時間: 2026-12-09 02:12:36 CST*

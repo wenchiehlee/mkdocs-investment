@@ -3,7 +3,7 @@
     "stock_code": "3356",
     "company_name": "奇偶",
     "industry": "光電業",
-    "generated_at": "2026-12-07T05:11:51.389777",
+    "generated_at": "2026-12-09T02:14:43.365434",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20028,10 +20028,6 @@
     }
   ],
   "revenue_yoy": [
-    {
-      "date": "2006-11-15",
-      "revenue_yoy": 16.5
-    },
     {
       "date": "2006-12-16",
       "revenue_yoy": 18.0

@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 巨大 (9921) - 自動產生
     **:building_construction: 公司名稱**: 巨大  
     **:identification_card: 股票代號**: 9921  
     **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #8B0000; font-weight: bold;">+1.6</span> | <span style="color: #002818; font-weight: bold;">-4.54</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #8B0000; font-weight: bold;">+1.6</span> | <span style="color: #002818; font-weight: bold;">-4.54</span> | **239** 個月 | 2006/12 至 2026/10 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 巨大 (9921) - 自動產生
 | **2007/02** | **6.68** | <span style="color: #8B0000; font-weight: bold;">+7.21</span> | <span style="color: #B22222; font-weight: bold;">+16.2</span> | **50.4** | <span style="color: #228B22; font-weight: bold;">51.4</span> | <span style="color: #228B22; font-weight: bold;">50.0</span> |
 | **2007/01** | **10.33** | <span style="color: #DC143C; font-weight: bold;">+22.9</span> | <span style="color: #DC143C; font-weight: bold;">+22.9</span> | **50.2** | <span style="color: #228B22; font-weight: bold;">54.9</span> | <span style="color: #228B22; font-weight: bold;">49.6</span> |
 | **2006/12** | **9.72** | <span style="color: #002818; font-weight: bold;">-7.38</span> | <span style="color: #004225; font-weight: bold;">-16</span> | **53.5** | <span style="color: #228B22; font-weight: bold;">54.0</span> | <span style="color: #228B22; font-weight: bold;">49.8</span> |
-| **2006/11** | **8.91** | <span style="color: #004225; font-weight: bold;">-10.7</span> | <span style="color: #004225; font-weight: bold;">-17</span> | **50** | <span style="color: #228B22; font-weight: bold;">52.9</span> | <span style="color: #228B22; font-weight: bold;">49.0</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 巨大 (9921) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

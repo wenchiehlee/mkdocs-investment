@@ -3,7 +3,7 @@
     "stock_code": "3443",
     "company_name": "創意",
     "industry": "半導體業",
-    "generated_at": "2026-12-07T05:11:53.748780",
+    "generated_at": "2026-12-09T02:14:45.153527",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -19929,10 +19929,6 @@
   ],
   "revenue_yoy": [
     {
-      "date": "2006-11-15",
-      "revenue_yoy": 195.4
-    },
-    {
       "date": "2006-12-16",
       "revenue_yoy": 190.1
     },
@@ -20887,6 +20883,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 127.0
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 118.5
     }
   ]
 }

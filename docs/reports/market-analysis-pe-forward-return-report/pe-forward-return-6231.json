@@ -3,7 +3,7 @@
     "stock_code": "6231",
     "company_name": "系微",
     "industry": "資訊服務業",
-    "generated_at": "2026-12-07T05:12:40.166803",
+    "generated_at": "2026-12-09T02:15:22.098387",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20931,6 +20931,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": -2.25
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 10.6
     }
   ]
 }

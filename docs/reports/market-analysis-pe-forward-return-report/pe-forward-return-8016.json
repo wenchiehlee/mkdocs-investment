@@ -3,7 +3,7 @@
     "stock_code": "8016",
     "company_name": "矽創",
     "industry": "半導體業",
-    "generated_at": "2026-12-07T05:13:11.862183",
+    "generated_at": "2026-12-09T02:15:47.400966",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20811,6 +20811,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 16.0
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 24.9
     }
   ]
 }

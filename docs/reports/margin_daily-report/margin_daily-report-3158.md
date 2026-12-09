@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 融資餘額
@@ -19,16 +19,16 @@ description: 融資餘額報告 嘉實 (3158) - 自動產生
 !!! info "基本資訊"
     **🏗️ 名稱**: 嘉實
     **🪪 代號**: 3158
-    **📅 分析期間**: 2026-06-03 ~ 2026-11-26 (共 240 個交易日)
-    **🕒 最新資料**: 2026-11-26
-    **🕒 更新時間**: 2026-12-07 13:13:34 CST
+    **📅 分析期間**: 2026-06-15 ~ 2026-12-08 (共 240 個交易日)
+    **🕒 最新資料**: 2026-12-08
+    **🕒 更新時間**: 2026-12-09 10:16:05 CST
 
 ## 💰 融資餘額現況
 
 | 📊 指標 | 🔢 數值 | 🚦 狀態 |
 |:------------:|:----------:|:-------------------:|
 | **最新融資餘額** | nan 億元 (nan 張) | - |
-| **最新收盤價** | 81.70 元 | - |
+| **最新收盤價** | 81.60 元 | - |
 | **市值** | 25 億元 | - |
 | **融資餘額/市值** | nan% | 🔴 過熱 |
 | **日變化 (DoD)** | +nan 億元 (+0.00%) | ➡️ |
@@ -73,6 +73,94 @@ description: 融資餘額報告 嘉實 (3158) - 自動產生
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-08</td>
+<td>81.60</td>
+<td>🔻 -0.40</td>
+<td>-0.49%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-07</td>
+<td>82.00</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-04</td>
+<td>82.00</td>
+<td>🔻 -2.40</td>
+<td>-2.84%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-03</td>
+<td>84.40</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-02</td>
+<td>84.40</td>
+<td>🔺 +0.90</td>
+<td>+1.08%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-01</td>
+<td>83.50</td>
+<td>🔻 -0.50</td>
+<td>-0.60%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-30</td>
+<td>84.00</td>
+<td>🔺 +1.50</td>
+<td>+1.82%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-27</td>
+<td>82.50</td>
+<td>🔺 +0.80</td>
+<td>+0.98%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
 <tr>
 <td>2026-11-26</td>
 <td>81.70</td>
@@ -307,94 +395,6 @@ description: 融資餘額報告 嘉實 (3158) - 自動產生
 <tr>
 <td>2026-10-28</td>
 <td>85.50</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-27</td>
-<td>85.50</td>
-<td>🔺 +1.00</td>
-<td>+1.18%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-22</td>
-<td>84.50</td>
-<td>🔻 -0.10</td>
-<td>-0.12%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-21</td>
-<td>84.60</td>
-<td>🔺 +0.30</td>
-<td>+0.36%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-20</td>
-<td>84.30</td>
-<td>🔻 -0.20</td>
-<td>-0.24%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-19</td>
-<td>84.50</td>
-<td>🔻 -0.50</td>
-<td>-0.59%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-16</td>
-<td>85.00</td>
-<td>🔺 +0.60</td>
-<td>+0.71%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-15</td>
-<td>84.40</td>
-<td>🔻 -0.20</td>
-<td>-0.24%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-14</td>
-<td>84.60</td>
 <td>➖ +0.00</td>
 <td>+0.00%</td>
 <td>nan</td>

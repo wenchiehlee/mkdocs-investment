@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 聯電 (2303) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 聯電  
     **:identification_card: 股票代號**: 2303  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #B22222; font-weight: bold;">+18.3</span> | <span style="color: #B22222; font-weight: bold;">+16.3</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #B22222; font-weight: bold;">+17.5</span> | <span style="color: #B22222; font-weight: bold;">+16.4</span> | **240** 個月 | 2006/12 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 19,280<br/><span style="color: #8B0000;">(+1.66%)</span> | 18,970<br/><span style="color: #B22222;">(+11.70%)</span> | 16,980<br/><span style="color: #004225;">(-18.90%)</span> | 20,950<br/><span style="color: #8B0000;">(+3.28%)</span> |
-| **11月** | -- | 21,230<br/><span style="color: #8B0000;">(+5.90%)</span> | 20,050<br/><span style="color: #8B0000;">(+6.71%)</span> | 18,790<br/><span style="color: #004225;">(-16.70%)</span> | 22,550<br/><span style="color: #B22222;">(+14.70%)</span> |
+| **11月** | 24,950<br/><span style="color: #B22222;">(+17.50%)</span> | 21,230<br/><span style="color: #8B0000;">(+5.90%)</span> | 20,050<br/><span style="color: #8B0000;">(+6.71%)</span> | 18,790<br/><span style="color: #004225;">(-16.70%)</span> | 22,550<br/><span style="color: #B22222;">(+14.70%)</span> |
 | **10月** | 25,200<br/><span style="color: #B22222;">(+18.30%)</span> | 21,290<br/><span style="color: #002818;">(-0.35%)</span> | 21,370<br/><span style="color: #B22222;">(+11.40%)</span> | 19,190<br/><span style="color: #006400;">(-21.20%)</span> | 24,340<br/><span style="color: #DC143C;">(+27.10%)</span> |
 | **9月** | 25,350<br/><span style="color: #DC143C;">(+27.20%)</span> | 19,930<br/><span style="color: #8B0000;">(+5.19%)</span> | 18,940<br/><span style="color: #002818;">(-0.57%)</span> | 19,050<br/><span style="color: #006400;">(-24.40%)</span> | 25,220<br/><span style="color: #FF4500;">(+34.50%)</span> |
 | **8月** | 25,040<br/><span style="color: #FF4500;">(+30.70%)</span> | 19,160<br/><span style="color: #002818;">(-7.19%)</span> | 20,650<br/><span style="color: #8B0000;">(+8.93%)</span> | 18,950<br/><span style="color: #006400;">(-25.20%)</span> | 25,350<br/><span style="color: #FF4500;">(+34.90%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **249.5** | <span style="color: #B22222; font-weight: bold;">+17.5</span> | <span style="color: #B22222; font-weight: bold;">+16.4</span> | **91.6** | N/A | N/A |
 | **2026/10** | **252** | <span style="color: #B22222; font-weight: bold;">+18.3</span> | <span style="color: #B22222; font-weight: bold;">+16.3</span> | **111.5** | <span style="color: #FF6347; font-weight: bold;">165.0</span> | <span style="color: #FF7F7F; font-weight: bold;">144.0</span> |
 | **2026/09** | **253.5** | <span style="color: #DC143C; font-weight: bold;">+27.2</span> | <span style="color: #B22222; font-weight: bold;">+16.1</span> | **154.5** | <span style="color: #FF7F7F; font-weight: bold;">168.5</span> | <span style="color: #FF6347; font-weight: bold;">123.0</span> |
 | **2026/08** | **250.4** | <span style="color: #FF4500; font-weight: bold;">+30.7</span> | <span style="color: #B22222; font-weight: bold;">+14.7</span> | **129** | <span style="color: #FF6347; font-weight: bold;">130.5</span> | <span style="color: #FF6347; font-weight: bold;">112.0</span> |
@@ -318,7 +319,6 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2007/02** | **72.39** | <span style="color: #002818; font-weight: bold;">-3.74</span> | <span style="color: #002818; font-weight: bold;">-2.84</span> | **20.2** | <span style="color: #004225; font-weight: bold;">20.9</span> | <span style="color: #002818; font-weight: bold;">19.95</span> |
 | **2007/01** | **82.37** | <span style="color: #002818; font-weight: bold;">-2.03</span> | <span style="color: #002818; font-weight: bold;">-2.03</span> | **20.65** | <span style="color: #002818; font-weight: bold;">22.4</span> | <span style="color: #002818; font-weight: bold;">19.25</span> |
 | **2006/12** | **83.72** | <span style="color: #002818; font-weight: bold;">-7.17</span> | <span style="color: #B22222; font-weight: bold;">+14.7</span> | **20.25** | <span style="color: #004225; font-weight: bold;">21.15</span> | <span style="color: #004225; font-weight: bold;">18.9</span> |
-| **2006/11** | **86.9** | <span style="color: #002818; font-weight: bold;">-7.67</span> | <span style="color: #B22222; font-weight: bold;">+17.1</span> | **21.15** | <span style="color: #004225; font-weight: bold;">21.25</span> | <span style="color: #004225; font-weight: bold;">18.1</span> |
 
 </div>
 
@@ -414,7 +414,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

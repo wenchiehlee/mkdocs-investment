@@ -2,7 +2,7 @@
 title: "8299 群聯 - 本益比與未來報酬率分析 (互動式)"
 authors:
   - Stock Analysis System
-date: "2026-12-07"
+date: "2026-12-09"
 categories:
   - 市場分析
   - 估值分析
@@ -23,7 +23,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
     - **產業別**: 半導體業
     - **報告類型**: 互動式多期間分析
     - **可選期間**: 3個月, 6個月, 1年, 2年, 3年, 4年, 5年, 6年, 8年, 10年
-    - **報告生成時間**: 2026-12-07 05:13:19 CST
+    - **報告生成時間**: 2026-12-09 02:15:53 CST
 
 ## 📈 互動式圖表
 
@@ -2137,7 +2137,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "3個月",
         "start_date": "2026-03-16",
         "pe_ratio": 1475.0,
-        "forward_return": 49.85,
+        "forward_return": 49.97,
         "start_price": 1500.0,
         "start_year": 2026
       },
@@ -2146,7 +2146,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "3個月",
         "start_date": "2026-04-15",
         "pe_ratio": 1545.0,
-        "forward_return": -33.41,
+        "forward_return": -33.33,
         "start_price": 1900.0,
         "start_year": 2026
       },
@@ -2155,7 +2155,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "3個月",
         "start_date": "2026-05-16",
         "pe_ratio": 1920.0,
-        "forward_return": -42.3,
+        "forward_return": -42.25,
         "start_price": 2575.0,
         "start_year": 2026
       },
@@ -2164,7 +2164,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "3個月",
         "start_date": "2026-06-15",
         "pe_ratio": 2060.0,
-        "forward_return": -23.83,
+        "forward_return": -23.76,
         "start_price": 2385.0,
         "start_year": 2026
       },
@@ -4252,7 +4252,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "6個月",
         "start_date": "2025-12-16",
         "pe_ratio": 1015.0,
-        "forward_return": 33.8,
+        "forward_return": 33.86,
         "start_price": 1450.0,
         "start_year": 2025
       },
@@ -4261,7 +4261,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "6個月",
         "start_date": "2026-01-16",
         "pe_ratio": 1425.0,
-        "forward_return": -48.26,
+        "forward_return": -48.23,
         "start_price": 2380.0,
         "start_year": 2026
       },
@@ -4270,7 +4270,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "6個月",
         "start_date": "2026-02-14",
         "pe_ratio": 1795.0,
-        "forward_return": 40.88,
+        "forward_return": 40.94,
         "start_price": 1890.0,
         "start_year": 2026
       },
@@ -4279,7 +4279,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "6個月",
         "start_date": "2026-03-16",
         "pe_ratio": 1475.0,
-        "forward_return": 82.22,
+        "forward_return": 82.29,
         "start_price": 1500.0,
         "start_year": 2026
       },
@@ -4288,7 +4288,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "6個月",
         "start_date": "2026-04-15",
         "pe_ratio": 1545.0,
-        "forward_return": 25.85,
+        "forward_return": 25.9,
         "start_price": 1900.0,
         "start_year": 2026
       },
@@ -6322,7 +6322,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "1年",
         "start_date": "2025-07-16",
         "pe_ratio": 463.0,
-        "forward_return": 224.22,
+        "forward_return": 224.31,
         "start_price": 530.0,
         "start_year": 2025
       },
@@ -6331,7 +6331,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "1年",
         "start_date": "2025-08-16",
         "pe_ratio": 466.0,
-        "forward_return": 358.96,
+        "forward_return": 359.06,
         "start_price": 489.0,
         "start_year": 2025
       },
@@ -6340,7 +6340,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "1年",
         "start_date": "2025-09-15",
         "pe_ratio": 474.5,
-        "forward_return": 215.68,
+        "forward_return": 215.75,
         "start_price": 706.0,
         "start_year": 2025
       },
@@ -6349,7 +6349,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "1年",
         "start_date": "2025-10-16",
         "pe_ratio": 698.0,
-        "forward_return": 100.28,
+        "forward_return": 100.32,
         "start_price": 1065.0,
         "start_year": 2025
       },
@@ -8275,7 +8275,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "2年",
         "start_date": "2024-07-16",
         "pe_ratio": 502.0,
-        "forward_return": 84.68,
+        "forward_return": 84.71,
         "start_price": 513.0,
         "start_year": 2024
       },
@@ -8284,7 +8284,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "2年",
         "start_date": "2024-08-16",
         "pe_ratio": 428.0,
-        "forward_return": 106.82,
+        "forward_return": 106.84,
         "start_price": 532.0,
         "start_year": 2024
       },
@@ -8293,7 +8293,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "2年",
         "start_date": "2024-09-15",
         "pe_ratio": 476.5,
-        "forward_return": 113.92,
+        "forward_return": 113.94,
         "start_price": 494.0,
         "start_year": 2024
       },
@@ -8302,7 +8302,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "2年",
         "start_date": "2024-10-16",
         "pe_ratio": 465.0,
-        "forward_return": 114.31,
+        "forward_return": 114.33,
         "start_price": 471.5,
         "start_year": 2024
       },
@@ -10120,7 +10120,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "3年",
         "start_date": "2023-07-16",
         "pe_ratio": 382.0,
-        "forward_return": 62.54,
+        "forward_return": 62.56,
         "start_price": 409.0,
         "start_year": 2023
       },
@@ -10129,7 +10129,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "3年",
         "start_date": "2023-08-16",
         "pe_ratio": 353.5,
-        "forward_return": 75.29,
+        "forward_return": 75.3,
         "start_price": 423.5,
         "start_year": 2023
       },
@@ -10138,7 +10138,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "3年",
         "start_date": "2023-09-15",
         "pe_ratio": 416.5,
-        "forward_return": 70.65,
+        "forward_return": 70.66,
         "start_price": 456.0,
         "start_year": 2023
       },
@@ -10147,7 +10147,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "3年",
         "start_date": "2023-10-16",
         "pe_ratio": 448.0,
-        "forward_return": 67.08,
+        "forward_return": 67.09,
         "start_price": 465.5,
         "start_year": 2023
       },
@@ -11857,7 +11857,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "4年",
         "start_date": "2022-07-16",
         "pe_ratio": 251.0,
-        "forward_return": 56.68,
+        "forward_return": 56.69,
         "start_price": 293.0,
         "start_year": 2022
       },
@@ -11866,7 +11866,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "4年",
         "start_date": "2022-08-16",
         "pe_ratio": 278.0,
-        "forward_return": 64.54,
+        "forward_return": 64.55,
         "start_price": 312.5,
         "start_year": 2022
       },
@@ -11875,7 +11875,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "4年",
         "start_date": "2022-09-15",
         "pe_ratio": 248.0,
-        "forward_return": 71.11,
+        "forward_return": 71.12,
         "start_price": 265.5,
         "start_year": 2022
       },
@@ -11884,7 +11884,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "4年",
         "start_date": "2022-10-16",
         "pe_ratio": 260.0,
-        "forward_return": 64.82,
+        "forward_return": 64.83,
         "start_price": 295.5,
         "start_year": 2022
       },
@@ -13486,7 +13486,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "5年",
         "start_date": "2021-07-16",
         "pe_ratio": 462.0,
-        "forward_return": 30.32,
+        "forward_return": 30.33,
         "start_price": 476.0,
         "start_year": 2021
       },
@@ -13495,7 +13495,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "5年",
         "start_date": "2021-08-16",
         "pe_ratio": 408.5,
-        "forward_return": 40.22,
+        "forward_return": 40.23,
         "start_price": 427.0,
         "start_year": 2021
       },
@@ -13504,7 +13504,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "5年",
         "start_date": "2021-09-15",
         "pe_ratio": 369.0,
-        "forward_return": 43.57,
+        "forward_return": 43.58,
         "start_price": 377.0,
         "start_year": 2021
       },
@@ -15007,7 +15007,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "6年",
         "start_date": "2020-07-16",
         "pe_ratio": 289.0,
-        "forward_return": 35.5,
+        "forward_return": 35.51,
         "start_price": 294.5,
         "start_year": 2020
       },
@@ -15016,7 +15016,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "6年",
         "start_date": "2020-08-16",
         "pe_ratio": 258.0,
-        "forward_return": 42.79,
+        "forward_return": 42.8,
         "start_price": 277.0,
         "start_year": 2020
       },
@@ -15025,7 +15025,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "6年",
         "start_date": "2020-09-15",
         "pe_ratio": 262.5,
-        "forward_return": 43.74,
+        "forward_return": 43.75,
         "start_price": 264.5,
         "start_year": 2020
       },
@@ -16321,7 +16321,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "8年",
         "start_date": "2018-08-16",
         "pe_ratio": 250.5,
-        "forward_return": 32.22,
+        "forward_return": 32.23,
         "start_price": 254.0,
         "start_year": 2018
       },
@@ -16330,7 +16330,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "8年",
         "start_date": "2018-09-15",
         "pe_ratio": 230.5,
-        "forward_return": 32.85,
+        "forward_return": 32.86,
         "start_price": 243.0,
         "start_year": 2018
       },
@@ -17410,7 +17410,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "10年",
         "start_date": "2016-08-16",
         "pe_ratio": 204.5,
-        "forward_return": 26.48,
+        "forward_return": 26.49,
         "start_price": 229.5,
         "start_year": 2016
       },
@@ -17419,7 +17419,7 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
         "horizon_label": "10年",
         "start_date": "2016-09-15",
         "pe_ratio": 214.0,
-        "forward_return": 25.94,
+        "forward_return": 25.95,
         "start_price": 238.0,
         "start_year": 2016
       },
@@ -20309,4 +20309,4 @@ description: "8299 群聯 (半導體業) 本益比與未來報酬率關係分析
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-07 05:13:19 CST*
+*數據更新時間: 2026-12-09 02:15:53 CST*

@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 零壹 (3029) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 零壹  
     **:identification_card: 股票代號**: 3029  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+91.1</span> | <span style="color: #DC143C; font-weight: bold;">+28.6</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #FF7F7F; font-weight: bold;">+120</span> | <span style="color: #FF4500; font-weight: bold;">+35.8</span> | **240** 個月 | 2006/12 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 零壹 (3029) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 1,678<br/><span style="color: #002818;">(-2.34%)</span> | 1,718<br/><span style="color: #FF7F7F;">(+76.40%)</span> | 974<br/><span style="color: #8B0000;">(+0.14%)</span> | 973<br/><span style="color: #8B0000;">(+1.72%)</span> |
-| **11月** | -- | 1,810<br/><span style="color: #8B0000;">(+1.86%)</span> | 1,777<br/><span style="color: #FF7F7F;">(+64.90%)</span> | 1,078<br/><span style="color: #8B0000;">(+7.78%)</span> | 1,000<br/><span style="color: #8B0000;">(+6.16%)</span> |
+| **11月** | 3,982<br/><span style="color: #FF7F7F;">(+120.00%)</span> | 1,810<br/><span style="color: #8B0000;">(+1.86%)</span> | 1,777<br/><span style="color: #FF7F7F;">(+64.90%)</span> | 1,078<br/><span style="color: #8B0000;">(+7.78%)</span> | 1,000<br/><span style="color: #8B0000;">(+6.16%)</span> |
 | **10月** | 3,918<br/><span style="color: #FF7F7F;">(+91.10%)</span> | 2,050<br/><span style="color: #DC143C;">(+20.90%)</span> | 1,695<br/><span style="color: #FF6347;">(+42.90%)</span> | 1,186<br/><span style="color: #DC143C;">(+22.90%)</span> | 965<br/><span style="color: #004225;">(-15.30%)</span> |
 | **9月** | 2,772<br/><span style="color: #FF4500;">(+38.60%)</span> | 1,998<br/><span style="color: #B22222;">(+11.40%)</span> | 1,795<br/><span style="color: #FF4500;">(+35.80%)</span> | 1,321<br/><span style="color: #B22222;">(+12.00%)</span> | 1,179<br/><span style="color: #006400;">(-26.60%)</span> |
 | **8月** | 3,488<br/><span style="color: #FF6347;">(+44.40%)</span> | 2,414<br/><span style="color: #FF6347;">(+41.20%)</span> | 1,710<br/><span style="color: #DC143C;">(+20.70%)</span> | 1,417<br/><span style="color: #004225;">(-12.70%)</span> | 1,623<br/><span style="color: #002818;">(-6.71%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 零壹 (3029) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **39.82** | <span style="color: #FF7F7F; font-weight: bold;">+120</span> | <span style="color: #FF4500; font-weight: bold;">+35.8</span> | **123** | N/A | N/A |
 | **2026/10** | **39.18** | <span style="color: #FF7F7F; font-weight: bold;">+91.1</span> | <span style="color: #DC143C; font-weight: bold;">+28.6</span> | **124.5** | <span style="color: #FF4500; font-weight: bold;">121.0</span> | <span style="color: #FF4500; font-weight: bold;">110.5</span> |
 | **2026/09** | **27.72** | <span style="color: #FF4500; font-weight: bold;">+38.6</span> | <span style="color: #DC143C; font-weight: bold;">+22</span> | **120** | <span style="color: #FF4500; font-weight: bold;">126.0</span> | <span style="color: #FF4500; font-weight: bold;">108.5</span> |
 | **2026/08** | **34.88** | <span style="color: #FF6347; font-weight: bold;">+44.4</span> | <span style="color: #DC143C; font-weight: bold;">+20.1</span> | **113** | <span style="color: #DC143C; font-weight: bold;">115.0</span> | <span style="color: #FF4500; font-weight: bold;">103.5</span> |
@@ -318,7 +319,6 @@ description: 月營收表 零壹 (3029) - 自動產生
 | **2007/02** | **1.9** | <span style="color: #8B0000; font-weight: bold;">+0.84</span> | <span style="color: #B22222; font-weight: bold;">+17.1</span> | **10.8** | <span style="color: #006400; font-weight: bold;">11.3</span> | <span style="color: #006400; font-weight: bold;">10.2</span> |
 | **2007/01** | **2.55** | <span style="color: #FF4500; font-weight: bold;">+33.1</span> | <span style="color: #FF4500; font-weight: bold;">+33.1</span> | **11.15** | <span style="color: #006400; font-weight: bold;">12.7</span> | <span style="color: #006400; font-weight: bold;">10.8</span> |
 | **2006/12** | **2.9** | <span style="color: #8B0000; font-weight: bold;">+3.3</span> | <span style="color: #8B0000; font-weight: bold;">+3.06</span> | **11.5** | <span style="color: #006400; font-weight: bold;">12.35</span> | <span style="color: #006400; font-weight: bold;">9.91</span> |
-| **2006/11** | **2.38** | <span style="color: #8B0000; font-weight: bold;">+4.47</span> | <span style="color: #8B0000; font-weight: bold;">+3.03</span> | **10.05** | <span style="color: #006400; font-weight: bold;">10.7</span> | <span style="color: #006400; font-weight: bold;">9.06</span> |
 
 </div>
 
@@ -414,7 +414,7 @@ description: 月營收表 零壹 (3029) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

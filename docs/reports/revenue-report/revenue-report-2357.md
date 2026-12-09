@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 華碩 (2357) - 自動產生
     **:building_construction: 公司名稱**: 華碩  
     **:identification_card: 股票代號**: 2357  
     **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+62.2</span> | <span style="color: #FF6347; font-weight: bold;">+41.1</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #FF7F7F; font-weight: bold;">+62.2</span> | <span style="color: #FF6347; font-weight: bold;">+41.1</span> | **239** 個月 | 2006/12 至 2026/10 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 華碩 (2357) - 自動產生
 | **2007/02** | **559.5** | <span style="color: #FF7F7F; font-weight: bold;">+163</span> | <span style="color: #FF7F7F; font-weight: bold;">+128.9</span> | **88** | <span style="color: #228B22; font-weight: bold;">90.8</span> | <span style="color: #228B22; font-weight: bold;">87.1</span> |
 | **2007/01** | **486.5** | <span style="color: #FF7F7F; font-weight: bold;">+99.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+99.2</span> | **87** | <span style="color: #228B22; font-weight: bold;">92.3</span> | <span style="color: #228B22; font-weight: bold;">84.2</span> |
 | **2006/12** | **614.2** | <span style="color: #FF7F7F; font-weight: bold;">+128.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+114.7</span> | **89.2** | <span style="color: #228B22; font-weight: bold;">93.3</span> | <span style="color: #228B22; font-weight: bold;">86.4</span> |
-| **2006/11** | **565.7** | <span style="color: #FF7F7F; font-weight: bold;">+86.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+112.4</span> | **88.9** | <span style="color: #228B22; font-weight: bold;">89.7</span> | <span style="color: #228B22; font-weight: bold;">79.6</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 華碩 (2357) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -3,7 +3,7 @@
     "stock_code": "3035",
     "company_name": "智原",
     "industry": "半導體業",
-    "generated_at": "2026-12-07T05:11:35.873337",
+    "generated_at": "2026-12-09T02:14:31.980844",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20883,6 +20883,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 48.9
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 40.5
     }
   ]
 }

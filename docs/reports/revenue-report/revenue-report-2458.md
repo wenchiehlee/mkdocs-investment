@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 義隆 (2458) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 義隆  
     **:identification_card: 股票代號**: 2458  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #90EE90; font-weight: bold;">-53.7</span> | <span style="color: #004225; font-weight: bold;">-12.9</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #90EE90; font-weight: bold;">-54.6</span> | <span style="color: #004225; font-weight: bold;">-16.4</span> | **240** 個月 | 2006/12 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 義隆 (2458) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 917<br/><span style="color: #002818;">(-5.65%)</span> | 971<br/><span style="color: #8B0000;">(+1.48%)</span> | 957<br/><span style="color: #FF7F7F;">(+61.50%)</span> | 593<br/><span style="color: #90EE90;">(-56.80%)</span> |
-| **11月** | -- | 946<br/><span style="color: #002818;">(-3.49%)</span> | 981<br/><span style="color: #002818;">(-8.94%)</span> | 1,077<br/><span style="color: #FF7F7F;">(+58.40%)</span> | 680<br/><span style="color: #90EE90;">(-51.00%)</span> |
+| **11月** | 429<br/><span style="color: #90EE90;">(-54.60%)</span> | 946<br/><span style="color: #002818;">(-3.49%)</span> | 981<br/><span style="color: #002818;">(-8.94%)</span> | 1,077<br/><span style="color: #FF7F7F;">(+58.40%)</span> | 680<br/><span style="color: #90EE90;">(-51.00%)</span> |
 | **10月** | 461<br/><span style="color: #90EE90;">(-53.70%)</span> | 997<br/><span style="color: #002818;">(-8.01%)</span> | 1,084<br/><span style="color: #8B0000;">(+0.73%)</span> | 1,076<br/><span style="color: #FF7F7F;">(+55.60%)</span> | 691<br/><span style="color: #90EE90;">(-50.70%)</span> |
 | **9月** | 602<br/><span style="color: #32CD32;">(-46.90%)</span> | 1,133<br/><span style="color: #8B0000;">(+1.66%)</span> | 1,115<br/><span style="color: #002818;">(-7.64%)</span> | 1,207<br/><span style="color: #FF4500;">(+34.30%)</span> | 899<br/><span style="color: #32CD32;">(-45.60%)</span> |
 | **8月** | 741<br/><span style="color: #228B22;">(-36.70%)</span> | 1,171<br/><span style="color: #002818;">(-1.54%)</span> | 1,189<br/><span style="color: #002818;">(-0.27%)</span> | 1,192<br/><span style="color: #FF6347;">(+41.30%)</span> | 844<br/><span style="color: #32CD32;">(-49.10%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 義隆 (2458) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **4.29** | <span style="color: #90EE90; font-weight: bold;">-54.6</span> | <span style="color: #004225; font-weight: bold;">-16.4</span> | **105** | N/A | N/A |
 | **2026/10** | **4.61** | <span style="color: #90EE90; font-weight: bold;">-53.7</span> | <span style="color: #004225; font-weight: bold;">-12.9</span> | **125** | <span style="color: #B22222; font-weight: bold;">139.5</span> | <span style="color: #DC143C; font-weight: bold;">131.0</span> |
 | **2026/09** | **6.02** | <span style="color: #32CD32; font-weight: bold;">-46.9</span> | <span style="color: #002818; font-weight: bold;">-8.62</span> | **137.5** | <span style="color: #B22222; font-weight: bold;">139.5</span> | <span style="color: #B22222; font-weight: bold;">124.5</span> |
 | **2026/08** | **7.41** | <span style="color: #228B22; font-weight: bold;">-36.7</span> | <span style="color: #002818; font-weight: bold;">-3.41</span> | **135.5** | <span style="color: #DC143C; font-weight: bold;">162.5</span> | <span style="color: #DC143C; font-weight: bold;">135.0</span> |
@@ -318,7 +319,6 @@ description: 月營收表 義隆 (2458) - 自動產生
 | **2007/02** | **2.53** | <span style="color: #002818; font-weight: bold;">-9.54</span> | <span style="color: #8B0000; font-weight: bold;">+0.41</span> | **31.5** | <span style="color: #006400; font-weight: bold;">33.8</span> | <span style="color: #006400; font-weight: bold;">24.35</span> |
 | **2007/01** | **3.31** | <span style="color: #8B0000; font-weight: bold;">+9.63</span> | <span style="color: #8B0000; font-weight: bold;">+9.63</span> | **25.5** | <span style="color: #228B22; font-weight: bold;">27.3</span> | <span style="color: #228B22; font-weight: bold;">20.5</span> |
 | **2006/12** | **3.09** | <span style="color: #004225; font-weight: bold;">-13.9</span> | <span style="color: #8B0000; font-weight: bold;">+0.47</span> | **20.25** | <span style="color: #228B22; font-weight: bold;">20.4</span> | <span style="color: #228B22; font-weight: bold;">16.25</span> |
-| **2006/11** | **3.35** | <span style="color: #002818; font-weight: bold;">-9.17</span> | <span style="color: #8B0000; font-weight: bold;">+1.73</span> | **16.45** | <span style="color: #228B22; font-weight: bold;">16.45</span> | <span style="color: #228B22; font-weight: bold;">13.0</span> |
 
 </div>
 
@@ -414,7 +414,7 @@ description: 月營收表 義隆 (2458) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

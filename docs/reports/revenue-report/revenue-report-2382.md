@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 廣達 (2382) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 廣達  
     **:identification_card: 股票代號**: 2382  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+104</span> | <span style="color: #FF7F7F; font-weight: bold;">+99.9</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #FF7F7F; font-weight: bold;">+91.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+99</span> | **240** 個月 | 2006/12 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 廣達 (2382) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 272,500<br/><span style="color: #FF7F7F;">(+94.50%)</span> | 140,100<br/><span style="color: #FF7F7F;">(+50.80%)</span> | 92,900<br/><span style="color: #004225;">(-12.60%)</span> | 106,300<br/><span style="color: #004225;">(-14.80%)</span> |
-| **11月** | -- | 192,900<br/><span style="color: #FF4500;">(+36.50%)</span> | 141,400<br/><span style="color: #FF4500;">(+36.40%)</span> | 103,600<br/><span style="color: #002818;">(-7.57%)</span> | 112,100<br/><span style="color: #002818;">(-1.01%)</span> |
+| **11月** | 370,200<br/><span style="color: #FF7F7F;">(+91.90%)</span> | 192,900<br/><span style="color: #FF4500;">(+36.50%)</span> | 141,400<br/><span style="color: #FF4500;">(+36.40%)</span> | 103,600<br/><span style="color: #002818;">(-7.57%)</span> | 112,100<br/><span style="color: #002818;">(-1.01%)</span> |
 | **10月** | 353,300<br/><span style="color: #FF7F7F;">(+104.00%)</span> | 173,200<br/><span style="color: #DC143C;">(+27.40%)</span> | 135,900<br/><span style="color: #FF6347;">(+48.70%)</span> | 91,390<br/><span style="color: #004225;">(-16.00%)</span> | 108,800<br/><span style="color: #8B0000;">(+8.09%)</span> |
 | **9月** | 325,300<br/><span style="color: #FF7F7F;">(+76.70%)</span> | 184,100<br/><span style="color: #B22222;">(+18.70%)</span> | 155,100<br/><span style="color: #FF7F7F;">(+57.80%)</span> | 98,260<br/><span style="color: #004225;">(-18.60%)</span> | 120,700<br/><span style="color: #FF6347;">(+47.00%)</span> |
 | **8月** | 424,000<br/><span style="color: #FF7F7F;">(+177.40%)</span> | 152,800<br/><span style="color: #8B0000;">(+5.25%)</span> | 145,200<br/><span style="color: #FF6347;">(+43.20%)</span> | 101,400<br/><span style="color: #006400;">(-23.10%)</span> | 131,900<br/><span style="color: #FF7F7F;">(+55.60%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 廣達 (2382) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **3702** | <span style="color: #FF7F7F; font-weight: bold;">+91.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+99</span> | **277.5** | N/A | N/A |
 | **2026/10** | **3533** | <span style="color: #FF7F7F; font-weight: bold;">+104</span> | <span style="color: #FF7F7F; font-weight: bold;">+99.9</span> | **318** | <span style="color: #DC143C; font-weight: bold;">337.5</span> | <span style="color: #DC143C; font-weight: bold;">319.0</span> |
 | **2026/09** | **3253** | <span style="color: #FF7F7F; font-weight: bold;">+76.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+99.4</span> | **333.5** | <span style="color: #DC143C; font-weight: bold;">351.5</span> | <span style="color: #DC143C; font-weight: bold;">328.0</span> |
 | **2026/08** | **4240** | <span style="color: #FF7F7F; font-weight: bold;">+177.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+102.6</span> | **338.5** | <span style="color: #DC143C; font-weight: bold;">339.0</span> | <span style="color: #DC143C; font-weight: bold;">284.0</span> |
@@ -318,7 +319,6 @@ description: 月營收表 廣達 (2382) - 自動產生
 | **2007/02** | **426.2** | N/A | N/A | **56.5** | <span style="color: #006400; font-weight: bold;">59.0</span> | <span style="color: #006400; font-weight: bold;">55.3</span> |
 | **2007/01** | **512.6** | N/A | N/A | **55.6** | <span style="color: #006400; font-weight: bold;">59.9</span> | <span style="color: #006400; font-weight: bold;">54.6</span> |
 | **2006/12** | **-** | N/A | N/A | **59.1** | <span style="color: #006400; font-weight: bold;">61.9</span> | <span style="color: #006400; font-weight: bold;">53.4</span> |
-| **2006/11** | **-** | N/A | N/A | **56.4** | <span style="color: #006400; font-weight: bold;">59.1</span> | <span style="color: #006400; font-weight: bold;">49.8</span> |
 
 </div>
 
@@ -414,7 +414,7 @@ description: 月營收表 廣達 (2382) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 融資餘額
@@ -19,16 +19,16 @@ description: 融資餘額報告 昕奇雲端 (7747) - 自動產生
 !!! info "基本資訊"
     **🏗️ 名稱**: 昕奇雲端
     **🪪 代號**: 7747
-    **📅 分析期間**: 2026-06-03 ~ 2026-11-26 (共 240 個交易日)
-    **🕒 最新資料**: 2026-11-26
-    **🕒 更新時間**: 2026-12-07 13:13:40 CST
+    **📅 分析期間**: 2026-06-15 ~ 2026-12-08 (共 240 個交易日)
+    **🕒 最新資料**: 2026-12-08
+    **🕒 更新時間**: 2026-12-09 10:16:10 CST
 
 ## 💰 融資餘額現況
 
 | 📊 指標 | 🔢 數值 | 🚦 狀態 |
 |:------------:|:----------:|:-------------------:|
 | **最新融資餘額** | nan 億元 (nan 張) | - |
-| **最新收盤價** | 107.00 元 | - |
+| **最新收盤價** | 129.00 元 | - |
 | **市值** | 34 億元 | - |
 | **融資餘額/市值** | nan% | 🔴 過熱 |
 | **日變化 (DoD)** | +nan 億元 (+0.00%) | ➡️ |
@@ -73,6 +73,94 @@ description: 融資餘額報告 昕奇雲端 (7747) - 自動產生
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-08</td>
+<td>129.00</td>
+<td>🔻 -3.50</td>
+<td>-2.64%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-07</td>
+<td>132.50</td>
+<td>🔻 -0.50</td>
+<td>-0.38%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-04</td>
+<td>133.00</td>
+<td>🔺 +10.00</td>
+<td>+8.13%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-03</td>
+<td>123.00</td>
+<td>🔺 +10.50</td>
+<td>+9.33%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-02</td>
+<td>112.50</td>
+<td>🔺 +1.50</td>
+<td>+1.35%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-01</td>
+<td>111.00</td>
+<td>🔺 +3.00</td>
+<td>+2.78%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-30</td>
+<td>108.00</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-27</td>
+<td>108.00</td>
+<td>🔺 +1.00</td>
+<td>+0.93%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
 <tr>
 <td>2026-11-26</td>
 <td>107.00</td>
@@ -309,94 +397,6 @@ description: 融資餘額報告 昕奇雲端 (7747) - 自動產生
 <td>110.00</td>
 <td>🔺 +2.00</td>
 <td>+1.85%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-27</td>
-<td>108.00</td>
-<td>🔻 -1.00</td>
-<td>-0.92%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-22</td>
-<td>109.00</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-21</td>
-<td>109.00</td>
-<td>🔻 -2.00</td>
-<td>-1.80%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-20</td>
-<td>111.00</td>
-<td>🔺 +1.00</td>
-<td>+0.91%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-19</td>
-<td>110.00</td>
-<td>🔺 +1.00</td>
-<td>+0.92%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-16</td>
-<td>109.00</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-15</td>
-<td>109.00</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-14</td>
-<td>109.00</td>
-<td>🔻 -2.00</td>
-<td>-1.80%</td>
 <td>nan</td>
 <td>nan</td>
 <td>➡️ +nan</td>

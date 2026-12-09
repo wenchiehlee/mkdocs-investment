@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 融資餘額
@@ -19,16 +19,16 @@ description: 融資餘額報告 悠遊卡 (6035) - 自動產生
 !!! info "基本資訊"
     **🏗️ 名稱**: 悠遊卡
     **🪪 代號**: 6035
-    **📅 分析期間**: 2026-06-03 ~ 2026-11-26 (共 240 個交易日)
-    **🕒 最新資料**: 2026-11-26
-    **🕒 更新時間**: 2026-12-07 13:13:37 CST
+    **📅 分析期間**: 2026-06-15 ~ 2026-12-08 (共 240 個交易日)
+    **🕒 最新資料**: 2026-12-08
+    **🕒 更新時間**: 2026-12-09 10:16:07 CST
 
 ## 💰 融資餘額現況
 
 | 📊 指標 | 🔢 數值 | 🚦 狀態 |
 |:------------:|:----------:|:-------------------:|
 | **最新融資餘額** | nan 億元 (nan 張) | - |
-| **最新收盤價** | 50.20 元 | - |
+| **最新收盤價** | 49.95 元 | - |
 | **市值** | 36 億元 | - |
 | **融資餘額/市值** | nan% | 🔴 過熱 |
 | **日變化 (DoD)** | +nan 億元 (+0.00%) | ➡️ |
@@ -73,6 +73,94 @@ description: 融資餘額報告 悠遊卡 (6035) - 自動產生
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-08</td>
+<td>49.95</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-07</td>
+<td>49.95</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-04</td>
+<td>49.95</td>
+<td>🔻 -0.05</td>
+<td>-0.10%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-03</td>
+<td>50.00</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-02</td>
+<td>50.00</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-12-01</td>
+<td>50.00</td>
+<td>🔺 +1.85</td>
+<td>+3.84%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-30</td>
+<td>48.15</td>
+<td>🔻 -2.05</td>
+<td>-4.08%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
+<tr>
+<td>2026-11-27</td>
+<td>50.20</td>
+<td>➖ +0.00</td>
+<td>+0.00%</td>
+<td>nan</td>
+<td>nan</td>
+<td>➡️ +nan</td>
+<td>nan</td>
+<td>nan%</td>
+</tr>
 <tr>
 <td>2026-11-26</td>
 <td>50.20</td>
@@ -309,94 +397,6 @@ description: 融資餘額報告 悠遊卡 (6035) - 自動產生
 <td>50.60</td>
 <td>🔻 -0.10</td>
 <td>-0.20%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-27</td>
-<td>50.70</td>
-<td>🔺 +0.10</td>
-<td>+0.20%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-22</td>
-<td>50.60</td>
-<td>🔺 +0.20</td>
-<td>+0.40%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-21</td>
-<td>50.40</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-20</td>
-<td>50.40</td>
-<td>🔺 +0.40</td>
-<td>+0.80%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-19</td>
-<td>50.00</td>
-<td>🔻 -0.20</td>
-<td>-0.40%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-16</td>
-<td>50.20</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-15</td>
-<td>50.20</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
-<td>nan</td>
-<td>nan</td>
-<td>➡️ +nan</td>
-<td>nan</td>
-<td>nan%</td>
-</tr>
-<tr>
-<td>2026-10-14</td>
-<td>50.20</td>
-<td>➖ +0.00</td>
-<td>+0.00%</td>
 <td>nan</td>
 <td>nan</td>
 <td>➡️ +nan</td>

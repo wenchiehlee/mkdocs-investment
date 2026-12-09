@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 聯強 (2347) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 聯強  
     **:identification_card: 股票代號**: 2347  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+59.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+93.5</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #DC143C; font-weight: bold;">+27</span> | <span style="color: #FF7F7F; font-weight: bold;">+85.8</span> | **240** 個月 | 2006/12 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 聯強 (2347) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 47,030<br/><span style="color: #B22222;">(+13.80%)</span> | 41,310<br/><span style="color: #002818;">(-1.98%)</span> | 42,140<br/><span style="color: #8B0000;">(+6.37%)</span> | 39,620<br/><span style="color: #006400;">(-20.70%)</span> |
-| **11月** | -- | 41,410<br/><span style="color: #B22222;">(+15.60%)</span> | 35,810<br/><span style="color: #002818;">(-7.43%)</span> | 38,680<br/><span style="color: #8B0000;">(+7.60%)</span> | 35,950<br/><span style="color: #004225;">(-11.10%)</span> |
+| **11月** | 52,779<br/><span style="color: #DC143C;">(+27.00%)</span> | 41,560<br/><span style="color: #B22222;">(+16.00%)</span> | 35,810<br/><span style="color: #002818;">(-7.43%)</span> | 38,680<br/><span style="color: #8B0000;">(+7.60%)</span> | 35,950<br/><span style="color: #004225;">(-11.10%)</span> |
 | **10月** | 59,200<br/><span style="color: #FF7F7F;">(+59.50%)</span> | 37,110<br/><span style="color: #8B0000;">(+2.94%)</span> | 36,050<br/><span style="color: #8B0000;">(+7.99%)</span> | 33,380<br/><span style="color: #002818;">(-7.19%)</span> | 35,970<br/><span style="color: #8B0000;">(+7.33%)</span> |
 | **9月** | 90,310<br/><span style="color: #FF7F7F;">(+158.70%)</span> | 34,910<br/><span style="color: #002818;">(-9.35%)</span> | 38,510<br/><span style="color: #B22222;">(+18.20%)</span> | 32,580<br/><span style="color: #004225;">(-18.80%)</span> | 40,100<br/><span style="color: #B22222;">(+10.10%)</span> |
 | **8月** | 74,220<br/><span style="color: #FF7F7F;">(+122.00%)</span> | 33,430<br/><span style="color: #002818;">(-2.96%)</span> | 34,450<br/><span style="color: #8B0000;">(+1.83%)</span> | 33,830<br/><span style="color: #002818;">(-6.12%)</span> | 36,030<br/><span style="color: #8B0000;">(+7.95%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 聯強 (2347) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **527.8** | <span style="color: #DC143C; font-weight: bold;">+27</span> | <span style="color: #FF7F7F; font-weight: bold;">+85.8</span> | **73.7** | N/A | N/A |
 | **2026/10** | **592** | <span style="color: #FF7F7F; font-weight: bold;">+59.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+93.5</span> | **99.5** | <span style="color: #FF6347; font-weight: bold;">99.4</span> | <span style="color: #FF6347; font-weight: bold;">94.4</span> |
 | **2026/09** | **903.1** | <span style="color: #FF7F7F; font-weight: bold;">+158.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+98</span> | **94.9** | <span style="color: #FF6347; font-weight: bold;">100.0</span> | <span style="color: #FF6347; font-weight: bold;">85.6</span> |
 | **2026/08** | **742.2** | <span style="color: #FF7F7F; font-weight: bold;">+122</span> | <span style="color: #FF7F7F; font-weight: bold;">+89.6</span> | **87** | <span style="color: #FF6347; font-weight: bold;">98.3</span> | <span style="color: #FF6347; font-weight: bold;">85.1</span> |
@@ -90,7 +91,7 @@ description: 月營收表 聯強 (2347) - 自動產生
 | **2026/02** | **297.2** | <span style="color: #8B0000; font-weight: bold;">+5.77</span> | <span style="color: #DC143C; font-weight: bold;">+22.7</span> | **71.9** | <span style="color: #B22222; font-weight: bold;">71.9</span> | <span style="color: #B22222; font-weight: bold;">64.8</span> |
 | **2026/01** | **407** | <span style="color: #FF4500; font-weight: bold;">+39.3</span> | <span style="color: #FF4500; font-weight: bold;">+39.3</span> | **65.5** | <span style="color: #8B0000; font-weight: bold;">67.6</span> | <span style="color: #8B0000; font-weight: bold;">57.7</span> |
 | **2025/12** | **470.3** | <span style="color: #B22222; font-weight: bold;">+13.8</span> | <span style="color: #002818; font-weight: bold;">-3.59</span> | **57.9** | <span style="color: #8B0000; font-weight: bold;">62.5</span> | <span style="color: #8B0000; font-weight: bold;">57.3</span> |
-| **2025/11** | **414.1** | <span style="color: #B22222; font-weight: bold;">+15.6</span> | <span style="color: #002818; font-weight: bold;">-5.5</span> | **62.9** | <span style="color: #8B0000; font-weight: bold;">62.9</span> | <span style="color: #8B0000; font-weight: bold;">54.6</span> |
+| **2025/11** | **415.6** | <span style="color: #B22222; font-weight: bold;">+16</span> | <span style="color: #002818; font-weight: bold;">-5.46</span> | **62.9** | <span style="color: #8B0000; font-weight: bold;">62.9</span> | <span style="color: #8B0000; font-weight: bold;">54.6</span> |
 | **2025/10** | **371.1** | <span style="color: #8B0000; font-weight: bold;">+2.94</span> | <span style="color: #002818; font-weight: bold;">-7.67</span> | **56.8** | <span style="color: #8B0000; font-weight: bold;">63.6</span> | <span style="color: #8B0000; font-weight: bold;">56.8</span> |
 | **2025/09** | **349.1** | <span style="color: #002818; font-weight: bold;">-9.35</span> | <span style="color: #002818; font-weight: bold;">-8.89</span> | **63.2** | <span style="color: #8B0000; font-weight: bold;">64.7</span> | <span style="color: #8B0000; font-weight: bold;">59.4</span> |
 | **2025/08** | **334.3** | <span style="color: #002818; font-weight: bold;">-2.96</span> | <span style="color: #002818; font-weight: bold;">-8.83</span> | **65.8** | <span style="color: #B22222; font-weight: bold;">71.2</span> | <span style="color: #8B0000; font-weight: bold;">57.4</span> |
@@ -318,7 +319,6 @@ description: 月營收表 聯強 (2347) - 自動產生
 | **2007/02** | **107.3** | <span style="color: #8B0000; font-weight: bold;">+4.73</span> | <span style="color: #8B0000; font-weight: bold;">+9.82</span> | **37.8** | <span style="color: #006400; font-weight: bold;">41.4</span> | <span style="color: #006400; font-weight: bold;">37.5</span> |
 | **2007/01** | **127.2** | <span style="color: #B22222; font-weight: bold;">+15.4</span> | <span style="color: #B22222; font-weight: bold;">+15.4</span> | **40.05** | <span style="color: #004225; font-weight: bold;">43.5</span> | <span style="color: #006400; font-weight: bold;">37.2</span> |
 | **2006/12** | **122.3** | <span style="color: #002818; font-weight: bold;">-2.21</span> | <span style="color: #8B0000; font-weight: bold;">+1.98</span> | **41.2** | <span style="color: #004225; font-weight: bold;">44.95</span> | <span style="color: #006400; font-weight: bold;">35.0</span> |
-| **2006/11** | **125.4** | <span style="color: #8B0000; font-weight: bold;">+4.26</span> | <span style="color: #8B0000; font-weight: bold;">+2.34</span> | **36.55** | <span style="color: #006400; font-weight: bold;">37.5</span> | <span style="color: #228B22; font-weight: bold;">29.3</span> |
 
 </div>
 
@@ -414,7 +414,7 @@ description: 月營收表 聯強 (2347) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

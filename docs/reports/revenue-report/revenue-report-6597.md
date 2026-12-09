@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 立誠 (6597) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 立誠  
     **:identification_card: 股票代號**: 6597  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #8B0000; font-weight: bold;">+2.92</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **122** 個月 | 2016/09 至 2026/10 |
+| <span style="color: #B22222; font-weight: bold;">+14.1</span> | <span style="color: #002818; font-weight: bold;">-9.5</span> | **123** 個月 | 2016/09 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 立誠 (6597) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 64<br/><span style="color: #002818;">(-3.02%)</span> | 66<br/><span style="color: #002818;">(-3.94%)</span> | 68<br/><span style="color: #FF7F7F;">(+83.00%)</span> | 37<br/><span style="color: #FF4500;">(+38.80%)</span> |
-| **11月** | -- | 57<br/><span style="color: #004225;">(-17.40%)</span> | 69<br/><span style="color: #8B0000;">(+6.41%)</span> | 65<br/><span style="color: #FF6347;">(+45.20%)</span> | 45<br/><span style="color: #FF7F7F;">(+105.10%)</span> |
+| **11月** | 65<br/><span style="color: #B22222;">(+14.10%)</span> | 57<br/><span style="color: #004225;">(-17.40%)</span> | 69<br/><span style="color: #8B0000;">(+6.41%)</span> | 65<br/><span style="color: #FF6347;">(+45.20%)</span> | 45<br/><span style="color: #FF7F7F;">(+105.10%)</span> |
 | **10月** | 76<br/><span style="color: #8B0000;">(+2.92%)</span> | 74<br/><span style="color: #002818;">(-3.40%)</span> | 76<br/><span style="color: #B22222;">(+17.90%)</span> | 65<br/><span style="color: #FF6347;">(+49.70%)</span> | 43<br/><span style="color: #FF4500;">(+35.80%)</span> |
 | **9月** | 62<br/><span style="color: #004225;">(-12.20%)</span> | 70<br/><span style="color: #004225;">(-14.50%)</span> | 82<br/><span style="color: #FF6347;">(+44.60%)</span> | 57<br/><span style="color: #FF6347;">(+47.00%)</span> | 38<br/><span style="color: #004225;">(-11.90%)</span> |
 | **8月** | 62<br/><span style="color: #002818;">(-6.51%)</span> | 66<br/><span style="color: #006400;">(-26.40%)</span> | 90<br/><span style="color: #FF7F7F;">(+63.50%)</span> | 55<br/><span style="color: #FF7F7F;">(+54.90%)</span> | 35<br/><span style="color: #228B22;">(-38.70%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 立誠 (6597) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **0.659** | <span style="color: #B22222; font-weight: bold;">+14.1</span> | <span style="color: #002818; font-weight: bold;">-9.5</span> | **63.8** | N/A | N/A |
 | **2026/10** | **0.763** | <span style="color: #8B0000; font-weight: bold;">+2.92</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **65.9** | <span style="color: #8B0000; font-weight: bold;">75.9</span> | <span style="color: #8B0000; font-weight: bold;">62.0</span> |
 | **2026/09** | **0.62** | <span style="color: #004225; font-weight: bold;">-12.2</span> | <span style="color: #004225; font-weight: bold;">-13.5</span> | **68.7** | <span style="color: #8B0000; font-weight: bold;">75.9</span> | <span style="color: #B22222; font-weight: bold;">65.0</span> |
 | **2026/08** | **0.62** | <span style="color: #002818; font-weight: bold;">-6.51</span> | <span style="color: #004225; font-weight: bold;">-13.7</span> | **75.9** | <span style="color: #8B0000; font-weight: bold;">76.0</span> | <span style="color: #004225; font-weight: bold;">57.0</span> |
@@ -296,7 +297,7 @@ description: 月營收表 立誠 (6597) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

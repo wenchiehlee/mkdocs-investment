@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 台達電 (2308) - 自動產生
     **:building_construction: 公司名稱**: 台達電  
     **:identification_card: 股票代號**: 2308  
     **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF4500; font-weight: bold;">+30.1</span> | <span style="color: #FF4500; font-weight: bold;">+36.3</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #FF4500; font-weight: bold;">+30.1</span> | <span style="color: #FF4500; font-weight: bold;">+36.3</span> | **239** 個月 | 2006/12 至 2026/10 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 台達電 (2308) - 自動產生
 | **2007/02** | **74.11** | <span style="color: #8B0000; font-weight: bold;">+6.95</span> | <span style="color: #DC143C; font-weight: bold;">+21.2</span> | **107** | <span style="color: #006400; font-weight: bold;">110.0</span> | <span style="color: #006400; font-weight: bold;">100.5</span> |
 | **2007/01** | **94.13** | <span style="color: #FF4500; font-weight: bold;">+35.3</span> | <span style="color: #FF4500; font-weight: bold;">+35.3</span> | **107.5** | <span style="color: #006400; font-weight: bold;">120.0</span> | <span style="color: #006400; font-weight: bold;">103.0</span> |
 | **2006/12** | **89.91** | <span style="color: #B22222; font-weight: bold;">+10.4</span> | <span style="color: #FF4500; font-weight: bold;">+30.2</span> | **105** | <span style="color: #006400; font-weight: bold;">109.0</span> | <span style="color: #006400; font-weight: bold;">98.0</span> |
-| **2006/11** | **98.18** | <span style="color: #8B0000; font-weight: bold;">+7.47</span> | <span style="color: #FF4500; font-weight: bold;">+32.4</span> | **99.4** | <span style="color: #006400; font-weight: bold;">101.0</span> | <span style="color: #006400; font-weight: bold;">90.5</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 台達電 (2308) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

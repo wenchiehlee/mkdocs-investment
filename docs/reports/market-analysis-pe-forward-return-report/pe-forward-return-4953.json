@@ -3,7 +3,7 @@
     "stock_code": "4953",
     "company_name": "緯軟",
     "industry": "資訊服務業",
-    "generated_at": "2026-12-07T05:12:10.738422",
+    "generated_at": "2026-12-09T02:14:58.268881",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -12107,6 +12107,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 17.0
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 17.5
     }
   ]
 }

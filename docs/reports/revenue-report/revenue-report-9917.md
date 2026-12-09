@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 中保科 (9917) - 自動產生
     **:building_construction: 公司名稱**: 中保科  
     **:identification_card: 股票代號**: 9917  
     **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #8B0000; font-weight: bold;">+2.18</span> | <span style="color: #8B0000; font-weight: bold;">+2.34</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #8B0000; font-weight: bold;">+2.18</span> | <span style="color: #8B0000; font-weight: bold;">+2.34</span> | **239** 個月 | 2006/12 至 2026/10 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 中保科 (9917) - 自動產生
 | **2007/02** | **-** | N/A | N/A | **55.3** | <span style="color: #006400; font-weight: bold;">57.1</span> | <span style="color: #006400; font-weight: bold;">53.8</span> |
 | **2007/01** | **-** | N/A | N/A | **56.5** | <span style="color: #004225; font-weight: bold;">70.0</span> | <span style="color: #004225; font-weight: bold;">54.8</span> |
 | **2006/12** | **-** | N/A | N/A | **58.9** | <span style="color: #004225; font-weight: bold;">60.9</span> | <span style="color: #006400; font-weight: bold;">53.8</span> |
-| **2006/11** | **-** | N/A | N/A | **55.1** | <span style="color: #006400; font-weight: bold;">56.7</span> | <span style="color: #006400; font-weight: bold;">51.9</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 中保科 (9917) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

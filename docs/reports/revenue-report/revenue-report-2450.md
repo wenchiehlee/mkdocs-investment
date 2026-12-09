@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-07
+date: 2026-12-09
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 神腦 (2450) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 神腦  
     **:identification_card: 股票代號**: 2450  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-07 13:06:54 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #8B0000; font-weight: bold;">+8.54</span> | <span style="color: #B22222; font-weight: bold;">+15.5</span> | **240** 個月 | 2006/11 至 2026/10 |
+| <span style="color: #8B0000; font-weight: bold;">+3.79</span> | <span style="color: #B22222; font-weight: bold;">+14</span> | **240** 個月 | 2006/12 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 神腦 (2450) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 2,948<br/><span style="color: #B22222;">(+17.10%)</span> | 2,518<br/><span style="color: #8B0000;">(+7.62%)</span> | 2,339<br/><span style="color: #004225;">(-16.30%)</span> | 2,796<br/><span style="color: #002818;">(-2.04%)</span> |
-| **11月** | -- | 3,679<br/><span style="color: #B22222;">(+19.80%)</span> | 3,070<br/><span style="color: #8B0000;">(+4.08%)</span> | 2,950<br/><span style="color: #8B0000;">(+4.31%)</span> | 2,828<br/><span style="color: #002818;">(-5.38%)</span> |
+| **11月** | 3,820<br/><span style="color: #8B0000;">(+3.79%)</span> | 3,679<br/><span style="color: #B22222;">(+19.80%)</span> | 3,070<br/><span style="color: #8B0000;">(+4.08%)</span> | 2,950<br/><span style="color: #8B0000;">(+4.31%)</span> | 2,828<br/><span style="color: #002818;">(-5.38%)</span> |
 | **10月** | 4,022<br/><span style="color: #8B0000;">(+8.54%)</span> | 3,704<br/><span style="color: #B22222;">(+10.50%)</span> | 3,354<br/><span style="color: #8B0000;">(+9.28%)</span> | 3,069<br/><span style="color: #8B0000;">(+6.96%)</span> | 2,869<br/><span style="color: #006400;">(-21.80%)</span> |
 | **9月** | 3,477<br/><span style="color: #B22222;">(+13.70%)</span> | 3,059<br/><span style="color: #B22222;">(+10.80%)</span> | 2,762<br/><span style="color: #002818;">(-1.69%)</span> | 2,809<br/><span style="color: #8B0000;">(+3.35%)</span> | 2,718<br/><span style="color: #8B0000;">(+3.86%)</span> |
 | **8月** | 3,163<br/><span style="color: #DC143C;">(+27.60%)</span> | 2,478<br/><span style="color: #002818;">(-6.12%)</span> | 2,640<br/><span style="color: #8B0000;">(+6.99%)</span> | 2,467<br/><span style="color: #002818;">(-1.79%)</span> | 2,512<br/><span style="color: #8B0000;">(+5.36%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 神腦 (2450) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **38.2** | <span style="color: #8B0000; font-weight: bold;">+3.79</span> | <span style="color: #B22222; font-weight: bold;">+14</span> | **27.35** | N/A | N/A |
 | **2026/10** | **40.22** | <span style="color: #8B0000; font-weight: bold;">+8.54</span> | <span style="color: #B22222; font-weight: bold;">+15.5</span> | **28.1** | <span style="color: #228B22; font-weight: bold;">28.4</span> | <span style="color: #006400; font-weight: bold;">27.95</span> |
 | **2026/09** | **34.77** | <span style="color: #B22222; font-weight: bold;">+13.7</span> | <span style="color: #B22222; font-weight: bold;">+16.6</span> | **28.2** | <span style="color: #228B22; font-weight: bold;">28.45</span> | <span style="color: #006400; font-weight: bold;">28.05</span> |
 | **2026/08** | **31.63** | <span style="color: #DC143C; font-weight: bold;">+27.6</span> | <span style="color: #B22222; font-weight: bold;">+17</span> | **28.1** | <span style="color: #228B22; font-weight: bold;">28.75</span> | <span style="color: #006400; font-weight: bold;">28.0</span> |
@@ -318,7 +319,6 @@ description: 月營收表 神腦 (2450) - 自動產生
 | **2007/02** | **13.39** | <span style="color: #8B0000; font-weight: bold;">+2.15</span> | <span style="color: #002818; font-weight: bold;">-0.26</span> | **38.5** | <span style="color: #004225; font-weight: bold;">41.0</span> | <span style="color: #004225; font-weight: bold;">37.0</span> |
 | **2007/01** | **13.78** | <span style="color: #002818; font-weight: bold;">-2.49</span> | <span style="color: #002818; font-weight: bold;">-2.49</span> | **38** | <span style="color: #004225; font-weight: bold;">43.2</span> | <span style="color: #006400; font-weight: bold;">28.0</span> |
 | **2006/12** | **13.6** | <span style="color: #004225; font-weight: bold;">-15.5</span> | <span style="color: #8B0000; font-weight: bold;">+1.51</span> | **27.95** | <span style="color: #228B22; font-weight: bold;">28.45</span> | <span style="color: #228B22; font-weight: bold;">22.9</span> |
-| **2006/11** | **12.94** | <span style="color: #B22222; font-weight: bold;">+11</span> | <span style="color: #8B0000; font-weight: bold;">+3.31</span> | **23.15** | <span style="color: #228B22; font-weight: bold;">25.8</span> | <span style="color: #228B22; font-weight: bold;">20.3</span> |
 
 </div>
 
@@ -414,7 +414,7 @@ description: 月營收表 神腦 (2450) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-07 13:06:54 CST
+- **產生時間**: 2026-12-09 10:10:36 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 
