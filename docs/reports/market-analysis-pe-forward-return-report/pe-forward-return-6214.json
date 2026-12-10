@@ -3,7 +3,7 @@
     "stock_code": "6214",
     "company_name": "精誠",
     "industry": "資訊服務業",
-    "generated_at": "2026-12-09T02:15:20.193279",
+    "generated_at": "2026-12-10T06:13:06.240122",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20771,6 +20771,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 11.6
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 35.9
     }
   ]
 }

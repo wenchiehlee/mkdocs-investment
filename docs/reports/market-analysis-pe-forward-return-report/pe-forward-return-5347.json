@@ -3,7 +3,7 @@
     "stock_code": "5347",
     "company_name": "世界",
     "industry": "半導體業",
-    "generated_at": "2026-12-09T02:15:04.745336",
+    "generated_at": "2026-12-10T06:12:46.868060",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20927,6 +20927,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 20.5
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 41.2
     }
   ]
 }

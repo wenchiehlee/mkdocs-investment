@@ -2,7 +2,7 @@
 title: "全景軟體 (8272) 年度報酬與最大回檔分析"
 authors:
   - Stock Analysis System
-date: 2026-12-09
+date: 2026-12-10
 categories:
   - Market Analysis
   - Risk Analysis
@@ -20,7 +20,7 @@ description: "全景軟體 (8272) 歷年年度報酬率與年內最大回檔分�
     - **公司名稱**: 全景軟體
     - **分析期間**: 2024-2026 (3 年)
     - **資料來源**: Type 12 (ShowMonthlyK_ChartFlow) 月收盤價
-    - **報告生成時間**: 2026-12-09 02:12:57 CST
+    - **報告生成時間**: 2026-12-10 06:10:07 CST
 
 ## 📈 視覺化圖表
 
@@ -134,4 +134,4 @@ description: "全景軟體 (8272) 歷年年度報酬率與年內最大回檔分�
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-09 02:12:57 CST*
+*數據更新時間: 2026-12-10 06:10:07 CST*

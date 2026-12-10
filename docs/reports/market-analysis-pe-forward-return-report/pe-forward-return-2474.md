@@ -2,7 +2,7 @@
 title: "2474 可成 - 本益比與未來報酬率分析 (互動式)"
 authors:
   - Stock Analysis System
-date: "2026-12-09"
+date: "2026-12-10"
 categories:
   - 市場分析
   - 估值分析
@@ -23,7 +23,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
     - **產業別**: 其他電子業
     - **報告類型**: 互動式多期間分析
     - **可選期間**: 3個月, 6個月, 1年, 2年, 3年, 4年, 5年, 6年, 8年, 10年
-    - **報告生成時間**: 2026-12-09 02:14:08 CST
+    - **報告生成時間**: 2026-12-10 06:11:33 CST
 
 ## 📈 互動式圖表
 
@@ -2137,7 +2137,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "3個月",
         "start_date": "2026-03-16",
         "pe_ratio": 180.5,
-        "forward_return": 3.4,
+        "forward_return": 8.92,
         "start_price": 188.0,
         "start_year": 2026
       },
@@ -2146,7 +2146,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "3個月",
         "start_date": "2026-04-15",
         "pe_ratio": 188.5,
-        "forward_return": -31.62,
+        "forward_return": -26.69,
         "start_price": 209.0,
         "start_year": 2026
       },
@@ -2155,7 +2155,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "3個月",
         "start_date": "2026-05-16",
         "pe_ratio": 182.5,
-        "forward_return": 25.81,
+        "forward_return": 33.69,
         "start_price": 203.5,
         "start_year": 2026
       },
@@ -2164,7 +2164,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "3個月",
         "start_date": "2026-06-15",
         "pe_ratio": 200.0,
-        "forward_return": 9.06,
+        "forward_return": 15.95,
         "start_price": 209.0,
         "start_year": 2026
       },
@@ -4252,7 +4252,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6個月",
         "start_date": "2025-12-16",
         "pe_ratio": 183.0,
-        "forward_return": -14.35,
+        "forward_return": -11.75,
         "start_price": 208.0,
         "start_year": 2025
       },
@@ -4261,7 +4261,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6個月",
         "start_date": "2026-01-16",
         "pe_ratio": 200.0,
-        "forward_return": -10.18,
+        "forward_return": -6.98,
         "start_price": 200.5,
         "start_year": 2026
       },
@@ -4270,7 +4270,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6個月",
         "start_date": "2026-02-14",
         "pe_ratio": 190.0,
-        "forward_return": 26.87,
+        "forward_return": 30.83,
         "start_price": 191.5,
         "start_year": 2026
       },
@@ -4279,7 +4279,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6個月",
         "start_date": "2026-03-16",
         "pe_ratio": 180.5,
-        "forward_return": 12.67,
+        "forward_return": 15.86,
         "start_price": 188.0,
         "start_year": 2026
       },
@@ -4288,7 +4288,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6個月",
         "start_date": "2026-04-15",
         "pe_ratio": 188.5,
-        "forward_return": -6.93,
+        "forward_return": -3.84,
         "start_price": 209.0,
         "start_year": 2026
       },
@@ -6322,7 +6322,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "1年",
         "start_date": "2025-07-16",
         "pe_ratio": 201.5,
-        "forward_return": -10.33,
+        "forward_return": -8.76,
         "start_price": 212.0,
         "start_year": 2025
       },
@@ -6331,7 +6331,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "1年",
         "start_date": "2025-08-16",
         "pe_ratio": 188.0,
-        "forward_return": 14.39,
+        "forward_return": 16.16,
         "start_price": 188.5,
         "start_year": 2025
       },
@@ -6340,7 +6340,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "1年",
         "start_date": "2025-09-15",
         "pe_ratio": 182.0,
-        "forward_return": 17.06,
+        "forward_return": 18.89,
         "start_price": 182.5,
         "start_year": 2025
       },
@@ -6349,7 +6349,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "1年",
         "start_date": "2025-10-16",
         "pe_ratio": 176.0,
-        "forward_return": 1.57,
+        "forward_return": 3.25,
         "start_price": 198.5,
         "start_year": 2025
       },
@@ -8275,7 +8275,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "2年",
         "start_date": "2024-07-16",
         "pe_ratio": 198.0,
-        "forward_return": -2.71,
+        "forward_return": -1.91,
         "start_price": 213.0,
         "start_year": 2024
       },
@@ -8284,7 +8284,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "2年",
         "start_date": "2024-08-16",
         "pe_ratio": 206.0,
-        "forward_return": -1.9,
+        "forward_return": -1.19,
         "start_price": 236.0,
         "start_year": 2024
       },
@@ -8293,7 +8293,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "2年",
         "start_date": "2024-09-15",
         "pe_ratio": 225.5,
-        "forward_return": -2.44,
+        "forward_return": -1.72,
         "start_price": 236.5,
         "start_year": 2024
       },
@@ -8302,7 +8302,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "2年",
         "start_date": "2024-10-16",
         "pe_ratio": 232.0,
-        "forward_return": -4.98,
+        "forward_return": -4.24,
         "start_price": 236.0,
         "start_year": 2024
       },
@@ -10120,7 +10120,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "3年",
         "start_date": "2023-07-16",
         "pe_ratio": 170.5,
-        "forward_return": 7.26,
+        "forward_return": 7.81,
         "start_price": 173.5,
         "start_year": 2023
       },
@@ -10129,7 +10129,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "3年",
         "start_date": "2023-08-16",
         "pe_ratio": 165.5,
-        "forward_return": 9.9,
+        "forward_return": 10.41,
         "start_price": 180.5,
         "start_year": 2023
       },
@@ -10138,7 +10138,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "3年",
         "start_date": "2023-09-15",
         "pe_ratio": 178.0,
-        "forward_return": 9.19,
+        "forward_return": 9.7,
         "start_price": 182.5,
         "start_year": 2023
       },
@@ -10147,7 +10147,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "3年",
         "start_date": "2023-10-16",
         "pe_ratio": 180.5,
-        "forward_return": 7.52,
+        "forward_return": 8.04,
         "start_price": 181.5,
         "start_year": 2023
       },
@@ -11857,7 +11857,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "4年",
         "start_date": "2022-07-16",
         "pe_ratio": 154.5,
-        "forward_return": 7.67,
+        "forward_return": 8.05,
         "start_price": 170.5,
         "start_year": 2022
       },
@@ -11866,7 +11866,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "4年",
         "start_date": "2022-08-16",
         "pe_ratio": 166.0,
-        "forward_return": 8.24,
+        "forward_return": 8.59,
         "start_price": 185.5,
         "start_year": 2022
       },
@@ -11875,7 +11875,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "4年",
         "start_date": "2022-09-15",
         "pe_ratio": 162.0,
-        "forward_return": 10.01,
+        "forward_return": 10.37,
         "start_price": 172.5,
         "start_year": 2022
       },
@@ -11884,7 +11884,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "4年",
         "start_date": "2022-10-16",
         "pe_ratio": 160.0,
-        "forward_return": 9.15,
+        "forward_return": 9.53,
         "start_price": 169.5,
         "start_year": 2022
       },
@@ -13486,7 +13486,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "5年",
         "start_date": "2021-07-16",
         "pe_ratio": 179.5,
-        "forward_return": 5.28,
+        "forward_return": 5.58,
         "start_price": 185.0,
         "start_year": 2021
       },
@@ -13495,7 +13495,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "5年",
         "start_date": "2021-08-16",
         "pe_ratio": 165.0,
-        "forward_return": 9.66,
+        "forward_return": 9.93,
         "start_price": 167.0,
         "start_year": 2021
       },
@@ -13504,7 +13504,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "5年",
         "start_date": "2021-09-15",
         "pe_ratio": 153.5,
-        "forward_return": 9.43,
+        "forward_return": 9.7,
         "start_price": 167.5,
         "start_year": 2021
       },
@@ -13513,7 +13513,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "5年",
         "start_date": "2021-10-16",
         "pe_ratio": 160.0,
-        "forward_return": 9.27,
+        "forward_return": 9.56,
         "start_price": 161.0,
         "start_year": 2021
       },
@@ -15007,7 +15007,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6年",
         "start_date": "2020-07-16",
         "pe_ratio": 211.5,
-        "forward_return": 2.56,
+        "forward_return": 2.78,
         "start_price": 216.0,
         "start_year": 2020
       },
@@ -15016,7 +15016,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6年",
         "start_date": "2020-08-16",
         "pe_ratio": 186.0,
-        "forward_return": 5.52,
+        "forward_return": 5.73,
         "start_price": 200.5,
         "start_year": 2020
       },
@@ -15025,7 +15025,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6年",
         "start_date": "2020-09-15",
         "pe_ratio": 174.0,
-        "forward_return": 7.16,
+        "forward_return": 7.38,
         "start_price": 181.5,
         "start_year": 2020
       },
@@ -15034,7 +15034,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "6年",
         "start_date": "2020-10-16",
         "pe_ratio": 176.5,
-        "forward_return": 6.46,
+        "forward_return": 6.69,
         "start_price": 180.5,
         "start_year": 2020
       },
@@ -16312,7 +16312,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "8年",
         "start_date": "2018-07-16",
         "pe_ratio": 330.5,
-        "forward_return": -3.92,
+        "forward_return": -3.78,
         "start_price": 376.5,
         "start_year": 2018
       },
@@ -16321,7 +16321,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "8年",
         "start_date": "2018-08-16",
         "pe_ratio": 355.0,
-        "forward_return": -2.85,
+        "forward_return": -2.71,
         "start_price": 376.5,
         "start_year": 2018
       },
@@ -16330,7 +16330,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "8年",
         "start_date": "2018-09-15",
         "pe_ratio": 321.0,
-        "forward_return": -1.54,
+        "forward_return": -1.4,
         "start_price": 336.0,
         "start_year": 2018
       },
@@ -16339,7 +16339,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "8年",
         "start_date": "2018-10-16",
         "pe_ratio": 272.5,
-        "forward_return": -1.11,
+        "forward_return": -0.97,
         "start_price": 311.5,
         "start_year": 2018
       },
@@ -17401,7 +17401,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "10年",
         "start_date": "2016-07-16",
         "pe_ratio": 217.5,
-        "forward_return": 2.9,
+        "forward_return": 3.01,
         "start_price": 222.0,
         "start_year": 2016
       },
@@ -17410,7 +17410,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "10年",
         "start_date": "2016-08-16",
         "pe_ratio": 204.0,
-        "forward_return": 3.47,
+        "forward_return": 3.58,
         "start_price": 228.0,
         "start_year": 2016
       },
@@ -17419,7 +17419,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "10年",
         "start_date": "2016-09-15",
         "pe_ratio": 220.5,
-        "forward_return": 2.28,
+        "forward_return": 2.39,
         "start_price": 254.5,
         "start_year": 2016
       },
@@ -17428,7 +17428,7 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
         "horizon_label": "10年",
         "start_date": "2016-10-16",
         "pe_ratio": 241.0,
-        "forward_return": 2.17,
+        "forward_return": 2.28,
         "start_price": 247.5,
         "start_year": 2016
       }
@@ -21086,16 +21086,16 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
 
 | 期間 | 平均PE | 平均報酬 | R² | 最佳買點 | 最差買點 |
 |:---:|:---:|:---:|:---:|:---|:---|
-| 3個月 | 189.2 | +31.2% | 0.108 | 2009-02 (+497.0%) | 2007-10 (-96.7%) |
-| 6個月 | 189.2 | +17.4% | 0.142 | 2011-01 (+356.3%) | 2007-07 (-90.1%) |
+| 3個月 | 189.2 | +31.3% | 0.108 | 2009-02 (+497.0%) | 2007-10 (-96.7%) |
+| 6個月 | 189.2 | +17.5% | 0.142 | 2011-01 (+356.3%) | 2007-07 (-90.1%) |
 | 1年 | 189.2 | +10.3% | 0.232 | 2010-07 (+254.9%) | 2007-01 (-72.5%) |
 | 2年 | 189.1 | +7.8% | 0.432 | 2010-02 (+83.8%) | 2007-01 (-57.5%) |
-| 3年 | 188.2 | +7.9% | 0.622 | 2009-02 (+55.4%) | 2007-02 (-39.4%) |
-| 4年 | 189.1 | +7.9% | 0.773 | 2010-08 (+46.1%) | 2006-10 (-24.9%) |
+| 3年 | 188.2 | +8.0% | 0.622 | 2009-02 (+55.4%) | 2007-02 (-39.4%) |
+| 4年 | 189.1 | +8.0% | 0.773 | 2010-08 (+46.1%) | 2006-10 (-24.9%) |
 | 5年 | 191.5 | +7.4% | 0.790 | 2010-06 (+42.2%) | 2006-12 (-13.5%) |
 | 6年 | 192.4 | +6.9% | 0.858 | 2009-01 (+32.0%) | 2007-01 (-13.2%) |
-| 8年 | 189.4 | +6.6% | 0.831 | 2010-08 (+25.4%) | 2015-06 (-4.9%) |
-| 10年 | 167.8 | +6.5% | 0.825 | 2008-11 (+19.0%) | 2015-06 (-1.8%) |
+| 8年 | 189.4 | +6.6% | 0.830 | 2010-08 (+25.4%) | 2015-06 (-4.9%) |
+| 10年 | 167.8 | +6.6% | 0.825 | 2008-11 (+19.0%) | 2015-06 (-1.8%) |
 
 
 ## 🎯 使用說明
@@ -21114,4 +21114,4 @@ description: "2474 可成 (其他電子業) 本益比與未來報酬率關係分
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-09 02:14:08 CST*
+*數據更新時間: 2026-12-10 06:11:33 CST*

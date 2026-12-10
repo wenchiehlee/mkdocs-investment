@@ -3,7 +3,7 @@
     "stock_code": "2474",
     "company_name": "可成",
     "industry": "其他電子業",
-    "generated_at": "2026-12-09T02:14:07.969139",
+    "generated_at": "2026-12-10T06:11:33.266118",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -2127,7 +2127,7 @@
       "horizon_label": "3個月",
       "start_date": "2026-03-16",
       "pe_ratio": 180.5,
-      "forward_return": 3.4,
+      "forward_return": 8.92,
       "start_price": 188.0,
       "start_year": 2026
     },
@@ -2136,7 +2136,7 @@
       "horizon_label": "3個月",
       "start_date": "2026-04-15",
       "pe_ratio": 188.5,
-      "forward_return": -31.62,
+      "forward_return": -26.69,
       "start_price": 209.0,
       "start_year": 2026
     },
@@ -2145,7 +2145,7 @@
       "horizon_label": "3個月",
       "start_date": "2026-05-16",
       "pe_ratio": 182.5,
-      "forward_return": 25.81,
+      "forward_return": 33.69,
       "start_price": 203.5,
       "start_year": 2026
     },
@@ -2154,7 +2154,7 @@
       "horizon_label": "3個月",
       "start_date": "2026-06-15",
       "pe_ratio": 200.0,
-      "forward_return": 9.06,
+      "forward_return": 15.95,
       "start_price": 209.0,
       "start_year": 2026
     },
@@ -4242,7 +4242,7 @@
       "horizon_label": "6個月",
       "start_date": "2025-12-16",
       "pe_ratio": 183.0,
-      "forward_return": -14.35,
+      "forward_return": -11.75,
       "start_price": 208.0,
       "start_year": 2025
     },
@@ -4251,7 +4251,7 @@
       "horizon_label": "6個月",
       "start_date": "2026-01-16",
       "pe_ratio": 200.0,
-      "forward_return": -10.18,
+      "forward_return": -6.98,
       "start_price": 200.5,
       "start_year": 2026
     },
@@ -4260,7 +4260,7 @@
       "horizon_label": "6個月",
       "start_date": "2026-02-14",
       "pe_ratio": 190.0,
-      "forward_return": 26.87,
+      "forward_return": 30.83,
       "start_price": 191.5,
       "start_year": 2026
     },
@@ -4269,7 +4269,7 @@
       "horizon_label": "6個月",
       "start_date": "2026-03-16",
       "pe_ratio": 180.5,
-      "forward_return": 12.67,
+      "forward_return": 15.86,
       "start_price": 188.0,
       "start_year": 2026
     },
@@ -4278,7 +4278,7 @@
       "horizon_label": "6個月",
       "start_date": "2026-04-15",
       "pe_ratio": 188.5,
-      "forward_return": -6.93,
+      "forward_return": -3.84,
       "start_price": 209.0,
       "start_year": 2026
     },
@@ -6312,7 +6312,7 @@
       "horizon_label": "1年",
       "start_date": "2025-07-16",
       "pe_ratio": 201.5,
-      "forward_return": -10.33,
+      "forward_return": -8.76,
       "start_price": 212.0,
       "start_year": 2025
     },
@@ -6321,7 +6321,7 @@
       "horizon_label": "1年",
       "start_date": "2025-08-16",
       "pe_ratio": 188.0,
-      "forward_return": 14.39,
+      "forward_return": 16.16,
       "start_price": 188.5,
       "start_year": 2025
     },
@@ -6330,7 +6330,7 @@
       "horizon_label": "1年",
       "start_date": "2025-09-15",
       "pe_ratio": 182.0,
-      "forward_return": 17.06,
+      "forward_return": 18.89,
       "start_price": 182.5,
       "start_year": 2025
     },
@@ -6339,7 +6339,7 @@
       "horizon_label": "1年",
       "start_date": "2025-10-16",
       "pe_ratio": 176.0,
-      "forward_return": 1.57,
+      "forward_return": 3.25,
       "start_price": 198.5,
       "start_year": 2025
     },
@@ -8265,7 +8265,7 @@
       "horizon_label": "2年",
       "start_date": "2024-07-16",
       "pe_ratio": 198.0,
-      "forward_return": -2.71,
+      "forward_return": -1.91,
       "start_price": 213.0,
       "start_year": 2024
     },
@@ -8274,7 +8274,7 @@
       "horizon_label": "2年",
       "start_date": "2024-08-16",
       "pe_ratio": 206.0,
-      "forward_return": -1.9,
+      "forward_return": -1.19,
       "start_price": 236.0,
       "start_year": 2024
     },
@@ -8283,7 +8283,7 @@
       "horizon_label": "2年",
       "start_date": "2024-09-15",
       "pe_ratio": 225.5,
-      "forward_return": -2.44,
+      "forward_return": -1.72,
       "start_price": 236.5,
       "start_year": 2024
     },
@@ -8292,7 +8292,7 @@
       "horizon_label": "2年",
       "start_date": "2024-10-16",
       "pe_ratio": 232.0,
-      "forward_return": -4.98,
+      "forward_return": -4.24,
       "start_price": 236.0,
       "start_year": 2024
     },
@@ -10110,7 +10110,7 @@
       "horizon_label": "3年",
       "start_date": "2023-07-16",
       "pe_ratio": 170.5,
-      "forward_return": 7.26,
+      "forward_return": 7.81,
       "start_price": 173.5,
       "start_year": 2023
     },
@@ -10119,7 +10119,7 @@
       "horizon_label": "3年",
       "start_date": "2023-08-16",
       "pe_ratio": 165.5,
-      "forward_return": 9.9,
+      "forward_return": 10.41,
       "start_price": 180.5,
       "start_year": 2023
     },
@@ -10128,7 +10128,7 @@
       "horizon_label": "3年",
       "start_date": "2023-09-15",
       "pe_ratio": 178.0,
-      "forward_return": 9.19,
+      "forward_return": 9.7,
       "start_price": 182.5,
       "start_year": 2023
     },
@@ -10137,7 +10137,7 @@
       "horizon_label": "3年",
       "start_date": "2023-10-16",
       "pe_ratio": 180.5,
-      "forward_return": 7.52,
+      "forward_return": 8.04,
       "start_price": 181.5,
       "start_year": 2023
     },
@@ -11847,7 +11847,7 @@
       "horizon_label": "4年",
       "start_date": "2022-07-16",
       "pe_ratio": 154.5,
-      "forward_return": 7.67,
+      "forward_return": 8.05,
       "start_price": 170.5,
       "start_year": 2022
     },
@@ -11856,7 +11856,7 @@
       "horizon_label": "4年",
       "start_date": "2022-08-16",
       "pe_ratio": 166.0,
-      "forward_return": 8.24,
+      "forward_return": 8.59,
       "start_price": 185.5,
       "start_year": 2022
     },
@@ -11865,7 +11865,7 @@
       "horizon_label": "4年",
       "start_date": "2022-09-15",
       "pe_ratio": 162.0,
-      "forward_return": 10.01,
+      "forward_return": 10.37,
       "start_price": 172.5,
       "start_year": 2022
     },
@@ -11874,7 +11874,7 @@
       "horizon_label": "4年",
       "start_date": "2022-10-16",
       "pe_ratio": 160.0,
-      "forward_return": 9.15,
+      "forward_return": 9.53,
       "start_price": 169.5,
       "start_year": 2022
     },
@@ -13476,7 +13476,7 @@
       "horizon_label": "5年",
       "start_date": "2021-07-16",
       "pe_ratio": 179.5,
-      "forward_return": 5.28,
+      "forward_return": 5.58,
       "start_price": 185.0,
       "start_year": 2021
     },
@@ -13485,7 +13485,7 @@
       "horizon_label": "5年",
       "start_date": "2021-08-16",
       "pe_ratio": 165.0,
-      "forward_return": 9.66,
+      "forward_return": 9.93,
       "start_price": 167.0,
       "start_year": 2021
     },
@@ -13494,7 +13494,7 @@
       "horizon_label": "5年",
       "start_date": "2021-09-15",
       "pe_ratio": 153.5,
-      "forward_return": 9.43,
+      "forward_return": 9.7,
       "start_price": 167.5,
       "start_year": 2021
     },
@@ -13503,7 +13503,7 @@
       "horizon_label": "5年",
       "start_date": "2021-10-16",
       "pe_ratio": 160.0,
-      "forward_return": 9.27,
+      "forward_return": 9.56,
       "start_price": 161.0,
       "start_year": 2021
     },
@@ -14997,7 +14997,7 @@
       "horizon_label": "6年",
       "start_date": "2020-07-16",
       "pe_ratio": 211.5,
-      "forward_return": 2.56,
+      "forward_return": 2.78,
       "start_price": 216.0,
       "start_year": 2020
     },
@@ -15006,7 +15006,7 @@
       "horizon_label": "6年",
       "start_date": "2020-08-16",
       "pe_ratio": 186.0,
-      "forward_return": 5.52,
+      "forward_return": 5.73,
       "start_price": 200.5,
       "start_year": 2020
     },
@@ -15015,7 +15015,7 @@
       "horizon_label": "6年",
       "start_date": "2020-09-15",
       "pe_ratio": 174.0,
-      "forward_return": 7.16,
+      "forward_return": 7.38,
       "start_price": 181.5,
       "start_year": 2020
     },
@@ -15024,7 +15024,7 @@
       "horizon_label": "6年",
       "start_date": "2020-10-16",
       "pe_ratio": 176.5,
-      "forward_return": 6.46,
+      "forward_return": 6.69,
       "start_price": 180.5,
       "start_year": 2020
     },
@@ -16302,7 +16302,7 @@
       "horizon_label": "8年",
       "start_date": "2018-07-16",
       "pe_ratio": 330.5,
-      "forward_return": -3.92,
+      "forward_return": -3.78,
       "start_price": 376.5,
       "start_year": 2018
     },
@@ -16311,7 +16311,7 @@
       "horizon_label": "8年",
       "start_date": "2018-08-16",
       "pe_ratio": 355.0,
-      "forward_return": -2.85,
+      "forward_return": -2.71,
       "start_price": 376.5,
       "start_year": 2018
     },
@@ -16320,7 +16320,7 @@
       "horizon_label": "8年",
       "start_date": "2018-09-15",
       "pe_ratio": 321.0,
-      "forward_return": -1.54,
+      "forward_return": -1.4,
       "start_price": 336.0,
       "start_year": 2018
     },
@@ -16329,7 +16329,7 @@
       "horizon_label": "8年",
       "start_date": "2018-10-16",
       "pe_ratio": 272.5,
-      "forward_return": -1.11,
+      "forward_return": -0.97,
       "start_price": 311.5,
       "start_year": 2018
     },
@@ -17391,7 +17391,7 @@
       "horizon_label": "10年",
       "start_date": "2016-07-16",
       "pe_ratio": 217.5,
-      "forward_return": 2.9,
+      "forward_return": 3.01,
       "start_price": 222.0,
       "start_year": 2016
     },
@@ -17400,7 +17400,7 @@
       "horizon_label": "10年",
       "start_date": "2016-08-16",
       "pe_ratio": 204.0,
-      "forward_return": 3.47,
+      "forward_return": 3.58,
       "start_price": 228.0,
       "start_year": 2016
     },
@@ -17409,7 +17409,7 @@
       "horizon_label": "10年",
       "start_date": "2016-09-15",
       "pe_ratio": 220.5,
-      "forward_return": 2.28,
+      "forward_return": 2.39,
       "start_price": 254.5,
       "start_year": 2016
     },
@@ -17418,7 +17418,7 @@
       "horizon_label": "10年",
       "start_date": "2016-10-16",
       "pe_ratio": 241.0,
-      "forward_return": 2.17,
+      "forward_return": 2.28,
       "start_price": 247.5,
       "start_year": 2016
     }
@@ -17427,10 +17427,10 @@
     "0.25y": {
       "horizon_label": "3個月",
       "avg_pe": 189.16,
-      "avg_return": 31.21,
-      "r_squared": 0.108,
+      "avg_return": 31.32,
+      "r_squared": 0.1081,
       "slope": -0.4524,
-      "intercept": 116.7905,
+      "intercept": 116.901,
       "data_points": 238,
       "best_buy": {
         "date": "2009-02",
@@ -17446,10 +17446,10 @@
     "0.5y": {
       "horizon_label": "6個月",
       "avg_pe": 189.2,
-      "avg_return": 17.44,
-      "r_squared": 0.1417,
+      "avg_return": 17.51,
+      "r_squared": 0.1418,
       "slope": -0.3604,
-      "intercept": 85.6228,
+      "intercept": 85.6923,
       "data_points": 235,
       "best_buy": {
         "date": "2011-01",
@@ -17465,10 +17465,10 @@
     "1y": {
       "horizon_label": "1年",
       "avg_pe": 189.19,
-      "avg_return": 10.28,
+      "avg_return": 10.31,
       "r_squared": 0.2321,
       "slope": -0.2925,
-      "intercept": 65.6154,
+      "intercept": 65.648,
       "data_points": 229,
       "best_buy": {
         "date": "2010-07",
@@ -17484,10 +17484,10 @@
     "2y": {
       "horizon_label": "2年",
       "avg_pe": 189.09,
-      "avg_return": 7.81,
+      "avg_return": 7.82,
       "r_squared": 0.4318,
-      "slope": -0.2306,
-      "intercept": 51.4045,
+      "slope": -0.2305,
+      "intercept": 51.4062,
       "data_points": 217,
       "best_buy": {
         "date": "2010-02",
@@ -17503,10 +17503,10 @@
     "3y": {
       "horizon_label": "3年",
       "avg_pe": 188.23,
-      "avg_return": 7.94,
-      "r_squared": 0.6219,
+      "avg_return": 7.95,
+      "r_squared": 0.6221,
       "slope": -0.1823,
-      "intercept": 42.2583,
+      "intercept": 42.2732,
       "data_points": 205,
       "best_buy": {
         "date": "2009-02",
@@ -17522,10 +17522,10 @@
     "4y": {
       "horizon_label": "4年",
       "avg_pe": 189.07,
-      "avg_return": 7.94,
-      "r_squared": 0.7732,
-      "slope": -0.1556,
-      "intercept": 37.3652,
+      "avg_return": 7.95,
+      "r_squared": 0.7735,
+      "slope": -0.1557,
+      "intercept": 37.3795,
       "data_points": 193,
       "best_buy": {
         "date": "2010-08",
@@ -17541,10 +17541,10 @@
     "5y": {
       "horizon_label": "5年",
       "avg_pe": 191.53,
-      "avg_return": 7.36,
-      "r_squared": 0.7901,
+      "avg_return": 7.37,
+      "r_squared": 0.7903,
       "slope": -0.1441,
-      "intercept": 34.956,
+      "intercept": 34.9671,
       "data_points": 181,
       "best_buy": {
         "date": "2010-06",
@@ -17560,10 +17560,10 @@
     "6y": {
       "horizon_label": "6年",
       "avg_pe": 192.44,
-      "avg_return": 6.89,
-      "r_squared": 0.8582,
+      "avg_return": 6.9,
+      "r_squared": 0.8583,
       "slope": -0.1261,
-      "intercept": 31.1678,
+      "intercept": 31.1737,
       "data_points": 169,
       "best_buy": {
         "date": "2009-01",
@@ -17580,9 +17580,9 @@
       "horizon_label": "8年",
       "avg_pe": 189.45,
       "avg_return": 6.6,
-      "r_squared": 0.8308,
+      "r_squared": 0.8304,
       "slope": -0.0847,
-      "intercept": 22.648,
+      "intercept": 22.6401,
       "data_points": 145,
       "best_buy": {
         "date": "2010-08",
@@ -17598,10 +17598,10 @@
     "10y": {
       "horizon_label": "10年",
       "avg_pe": 167.82,
-      "avg_return": 6.55,
-      "r_squared": 0.8253,
+      "avg_return": 6.56,
+      "r_squared": 0.8252,
       "slope": -0.0648,
-      "intercept": 17.4239,
+      "intercept": 17.4226,
       "data_points": 121,
       "best_buy": {
         "date": "2008-11",

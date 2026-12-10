@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-09
+date: 2026-12-10
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 所羅門 (2359) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 所羅門  
     **:identification_card: 股票代號**: 2359  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-10 14:07:22 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #002818; font-weight: bold;">-8.13</span> | <span style="color: #8B0000; font-weight: bold;">+4.37</span> | **239** 個月 | 2006/12 至 2026/10 |
+| <span style="color: #FF6347; font-weight: bold;">+44.1</span> | <span style="color: #8B0000; font-weight: bold;">+7.91</span> | **240** 個月 | 2006/12 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 所羅門 (2359) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 330<br/><span style="color: #B22222;">(+17.90%)</span> | 280<br/><span style="color: #32CD32;">(-41.60%)</span> | 480<br/><span style="color: #FF4500;">(+37.30%)</span> | 350<br/><span style="color: #002818;">(-9.34%)</span> |
-| **11月** | -- | 349<br/><span style="color: #004225;">(-10.40%)</span> | 390<br/><span style="color: #FF7F7F;">(+65.20%)</span> | 236<br/><span style="color: #90EE90;">(-56.10%)</span> | 538<br/><span style="color: #FF6347;">(+45.00%)</span> |
+| **11月** | 503<br/><span style="color: #FF6347;">(+44.10%)</span> | 349<br/><span style="color: #004225;">(-10.40%)</span> | 390<br/><span style="color: #FF7F7F;">(+65.20%)</span> | 236<br/><span style="color: #90EE90;">(-56.10%)</span> | 538<br/><span style="color: #FF6347;">(+45.00%)</span> |
 | **10月** | 361<br/><span style="color: #002818;">(-8.13%)</span> | 393<br/><span style="color: #DC143C;">(+25.80%)</span> | 312<br/><span style="color: #002818;">(-3.32%)</span> | 323<br/><span style="color: #002818;">(-0.78%)</span> | 325<br/><span style="color: #8B0000;">(+1.51%)</span> |
 | **9月** | 325<br/><span style="color: #B22222;">(+16.70%)</span> | 278<br/><span style="color: #004225;">(-16.80%)</span> | 334<br/><span style="color: #004225;">(-12.60%)</span> | 383<br/><span style="color: #004225;">(-18.00%)</span> | 467<br/><span style="color: #FF6347;">(+49.10%)</span> |
 | **8月** | 276<br/><span style="color: #004225;">(-18.10%)</span> | 337<br/><span style="color: #B22222;">(+14.40%)</span> | 294<br/><span style="color: #8B0000;">(+2.64%)</span> | 287<br/><span style="color: #004225;">(-15.40%)</span> | 339<br/><span style="color: #8B0000;">(+4.88%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 所羅門 (2359) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **5.03** | <span style="color: #FF6347; font-weight: bold;">+44.1</span> | <span style="color: #8B0000; font-weight: bold;">+7.91</span> | **82.6** | N/A | N/A |
 | **2026/10** | **3.61** | <span style="color: #002818; font-weight: bold;">-8.13</span> | <span style="color: #8B0000; font-weight: bold;">+4.37</span> | **113.5** | <span style="color: #B22222; font-weight: bold;">131.5</span> | <span style="color: #DC143C; font-weight: bold;">125.0</span> |
 | **2026/09** | **3.25** | <span style="color: #B22222; font-weight: bold;">+16.7</span> | <span style="color: #8B0000; font-weight: bold;">+5.92</span> | **128.5** | <span style="color: #DC143C; font-weight: bold;">151.5</span> | <span style="color: #DC143C; font-weight: bold;">125.0</span> |
 | **2026/08** | **2.76** | <span style="color: #004225; font-weight: bold;">-18.1</span> | <span style="color: #8B0000; font-weight: bold;">+4.88</span> | **144.5** | <span style="color: #DC143C; font-weight: bold;">183.0</span> | <span style="color: #DC143C; font-weight: bold;">117.0</span> |
@@ -413,7 +414,7 @@ description: 月營收表 所羅門 (2359) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-09 10:10:36 CST
+- **產生時間**: 2026-12-10 14:07:22 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -3,7 +3,7 @@
     "stock_code": "2308",
     "company_name": "台達電",
     "industry": "電子零組件業",
-    "generated_at": "2026-12-09T02:13:11.783847",
+    "generated_at": "2026-12-10T06:10:23.948936",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20983,6 +20983,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 30.1
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 42.4
     }
   ]
 }

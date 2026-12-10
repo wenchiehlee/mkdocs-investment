@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-09
+date: 2026-12-10
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 朋億 (6613) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 朋億  
     **:identification_card: 股票代號**: 6613  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-10 14:07:22 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+89.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+73.5</span> | **121** 個月 | 2016/10 至 2026/10 |
+| <span style="color: #FF7F7F; font-weight: bold;">+170.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+84.6</span> | **122** 個月 | 2016/10 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 朋億 (6613) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 1,083<br/><span style="color: #002818;">(-9.34%)</span> | 1,194<br/><span style="color: #DC143C;">(+27.50%)</span> | 936<br/><span style="color: #B22222;">(+13.90%)</span> | 823<br/><span style="color: #002818;">(-7.00%)</span> |
-| **11月** | -- | 891<br/><span style="color: #002818;">(-5.29%)</span> | 940<br/><span style="color: #002818;">(-1.38%)</span> | 953<br/><span style="color: #004225;">(-11.40%)</span> | 1,076<br/><span style="color: #FF7F7F;">(+61.20%)</span> |
+| **11月** | 2,411<br/><span style="color: #FF7F7F;">(+170.70%)</span> | 891<br/><span style="color: #002818;">(-5.29%)</span> | 940<br/><span style="color: #002818;">(-1.38%)</span> | 953<br/><span style="color: #004225;">(-11.40%)</span> | 1,076<br/><span style="color: #FF7F7F;">(+61.20%)</span> |
 | **10月** | 1,336<br/><span style="color: #FF7F7F;">(+89.40%)</span> | 705<br/><span style="color: #006400;">(-20.30%)</span> | 885<br/><span style="color: #B22222;">(+11.30%)</span> | 795<br/><span style="color: #DC143C;">(+27.00%)</span> | 626<br/><span style="color: #8B0000;">(+0.04%)</span> |
 | **9月** | 1,597<br/><span style="color: #FF7F7F;">(+139.20%)</span> | 668<br/><span style="color: #228B22;">(-38.80%)</span> | 1,091<br/><span style="color: #FF6347;">(+41.60%)</span> | 770<br/><span style="color: #004225;">(-14.10%)</span> | 896<br/><span style="color: #FF7F7F;">(+56.00%)</span> |
 | **8月** | 1,691<br/><span style="color: #FF7F7F;">(+186.80%)</span> | 589<br/><span style="color: #228B22;">(-35.40%)</span> | 913<br/><span style="color: #B22222;">(+12.20%)</span> | 813<br/><span style="color: #8B0000;">(+3.58%)</span> | 785<br/><span style="color: #FF7F7F;">(+56.80%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 朋億 (6613) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **24.11** | <span style="color: #FF7F7F; font-weight: bold;">+170.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+84.6</span> | **218.5** | N/A | N/A |
 | **2026/10** | **13.36** | <span style="color: #FF7F7F; font-weight: bold;">+89.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+73.5</span> | **244** | <span style="color: #FF4500; font-weight: bold;">293.5</span> | <span style="color: #FF6347; font-weight: bold;">274.0</span> |
 | **2026/09** | **15.97** | <span style="color: #FF7F7F; font-weight: bold;">+139.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+71.7</span> | **274** | <span style="color: #FF4500; font-weight: bold;">279.0</span> | <span style="color: #FF6347; font-weight: bold;">249.5</span> |
 | **2026/08** | **16.91** | <span style="color: #FF7F7F; font-weight: bold;">+186.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+63.6</span> | **278.5** | <span style="color: #FF6347; font-weight: bold;">337.0</span> | <span style="color: #FF6347; font-weight: bold;">243.0</span> |
@@ -295,7 +296,7 @@ description: 月營收表 朋億 (6613) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-09 10:10:36 CST
+- **產生時間**: 2026-12-10 14:07:22 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

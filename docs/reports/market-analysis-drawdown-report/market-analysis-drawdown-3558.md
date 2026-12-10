@@ -2,7 +2,7 @@
 title: "神準 (3558) 年度報酬與最大回檔分析"
 authors:
   - Stock Analysis System
-date: 2026-12-09
+date: 2026-12-10
 categories:
   - Market Analysis
   - Risk Analysis
@@ -20,7 +20,7 @@ description: "神準 (3558) 歷年年度報酬率與年內最大回檔分析報�
     - **公司名稱**: 神準
     - **分析期間**: 2013-2026 (14 年)
     - **資料來源**: Type 12 (ShowMonthlyK_ChartFlow) 月收盤價
-    - **報告生成時間**: 2026-12-09 02:12:34 CST
+    - **報告生成時間**: 2026-12-10 06:09:41 CST
 
 ## 📈 視覺化圖表
 
@@ -145,4 +145,4 @@ description: "神準 (3558) 歷年年度報酬率與年內最大回檔分析報�
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-09 02:12:34 CST*
+*數據更新時間: 2026-12-10 06:09:41 CST*

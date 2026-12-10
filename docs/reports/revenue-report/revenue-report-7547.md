@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-09
+date: 2026-12-10
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 碩網 (7547) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 碩網  
     **:identification_card: 股票代號**: 7547  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-09 10:10:36 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-10 14:07:22 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #8B0000; font-weight: bold;">+0.6</span> | <span style="color: #DC143C; font-weight: bold;">+20.4</span> | **77** 個月 | 2020/06 至 2026/10 |
+| <span style="color: #002818; font-weight: bold;">-4.56</span> | <span style="color: #B22222; font-weight: bold;">+17.8</span> | **78** 個月 | 2020/06 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 碩網 (7547) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 31<br/><span style="color: #228B22;">(-33.80%)</span> | 47<br/><span style="color: #FF7F7F;">(+120.80%)</span> | 21<br/><span style="color: #004225;">(-18.50%)</span> | 26<br/><span style="color: #B22222;">(+13.90%)</span> |
-| **11月** | -- | 27<br/><span style="color: #004225;">(-15.90%)</span> | 32<br/><span style="color: #FF6347;">(+46.50%)</span> | 22<br/><span style="color: #DC143C;">(+27.10%)</span> | 17<br/><span style="color: #004225;">(-16.40%)</span> |
+| **11月** | 31<br/><span style="color: #002818;">(-4.56%)</span> | 33<br/><span style="color: #8B0000;">(+2.50%)</span> | 32<br/><span style="color: #FF6347;">(+46.50%)</span> | 22<br/><span style="color: #DC143C;">(+27.10%)</span> | 17<br/><span style="color: #004225;">(-16.40%)</span> |
 | **10月** | 35<br/><span style="color: #8B0000;">(+0.60%)</span> | 35<br/><span style="color: #B22222;">(+14.10%)</span> | 30<br/><span style="color: #FF7F7F;">(+50.70%)</span> | 20<br/><span style="color: #FF4500;">(+30.90%)</span> | 15<br/><span style="color: #8B0000;">(+9.15%)</span> |
 | **9月** | 39<br/><span style="color: #8B0000;">(+0.10%)</span> | 39<br/><span style="color: #B22222;">(+11.40%)</span> | 35<br/><span style="color: #FF7F7F;">(+171.60%)</span> | 13<br/><span style="color: #004225;">(-16.80%)</span> | 15<br/><span style="color: #DC143C;">(+29.40%)</span> |
 | **8月** | 33<br/><span style="color: #002818;">(-2.25%)</span> | 34<br/><span style="color: #002818;">(-9.48%)</span> | 37<br/><span style="color: #FF7F7F;">(+176.70%)</span> | 13<br/><span style="color: #228B22;">(-33.90%)</span> | 20<br/><span style="color: #228B22;">(-30.50%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 碩網 (7547) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **0.318** | <span style="color: #002818; font-weight: bold;">-4.56</span> | <span style="color: #B22222; font-weight: bold;">+17.8</span> | **44.6** | N/A | N/A |
 | **2026/10** | **0.352** | <span style="color: #8B0000; font-weight: bold;">+0.6</span> | <span style="color: #DC143C; font-weight: bold;">+20.4</span> | **57.2** | <span style="color: #004225; font-weight: bold;">68.0</span> | <span style="color: #004225; font-weight: bold;">57.3</span> |
 | **2026/09** | **0.393** | <span style="color: #8B0000; font-weight: bold;">+0.1</span> | <span style="color: #DC143C; font-weight: bold;">+23.2</span> | **64.8** | <span style="color: #004225; font-weight: bold;">66.3</span> | <span style="color: #006400; font-weight: bold;">47.85</span> |
 | **2026/08** | **0.336** | <span style="color: #002818; font-weight: bold;">-2.25</span> | <span style="color: #DC143C; font-weight: bold;">+27.5</span> | **50.7** | <span style="color: #006400; font-weight: bold;">58.5</span> | <span style="color: #006400; font-weight: bold;">45.8</span> |
@@ -90,7 +91,7 @@ description: 月營收表 碩網 (7547) - 自動產生
 | **2026/02** | **0.272** | <span style="color: #FF6347; font-weight: bold;">+49.8</span> | <span style="color: #FF6347; font-weight: bold;">+47.1</span> | **55.8** | <span style="color: #006400; font-weight: bold;">56.8</span> | <span style="color: #004225; font-weight: bold;">52.5</span> |
 | **2026/01** | **0.282** | <span style="color: #FF6347; font-weight: bold;">+44.7</span> | <span style="color: #FF6347; font-weight: bold;">+44.7</span> | **55.3** | <span style="color: #006400; font-weight: bold;">61.8</span> | <span style="color: #004225; font-weight: bold;">55.0</span> |
 | **2025/12** | **0.311** | <span style="color: #228B22; font-weight: bold;">-33.8</span> | <span style="color: #8B0000; font-weight: bold;">+2.44</span> | **57.2** | <span style="color: #004225; font-weight: bold;">72.0</span> | <span style="color: #004225; font-weight: bold;">57.0</span> |
-| **2025/11** | **0.273** | <span style="color: #004225; font-weight: bold;">-15.9</span> | <span style="color: #8B0000; font-weight: bold;">+8.37</span> | **71.1** | <span style="color: #002818; font-weight: bold;">77.7</span> | <span style="color: #8B0000; font-weight: bold;">65.4</span> |
+| **2025/11** | **0.333** | <span style="color: #8B0000; font-weight: bold;">+2.5</span> | <span style="color: #B22222; font-weight: bold;">+10.5</span> | **71.1** | <span style="color: #002818; font-weight: bold;">77.7</span> | <span style="color: #8B0000; font-weight: bold;">65.4</span> |
 | **2025/10** | **0.35** | <span style="color: #B22222; font-weight: bold;">+14.1</span> | <span style="color: #B22222; font-weight: bold;">+11.5</span> | **75.4** | <span style="color: #8B0000; font-weight: bold;">92.0</span> | <span style="color: #8B0000; font-weight: bold;">73.8</span> |
 | **2025/09** | **0.393** | <span style="color: #B22222; font-weight: bold;">+11.4</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **90.1** | <span style="color: #B22222; font-weight: bold;">113.0</span> | <span style="color: #DC143C; font-weight: bold;">89.2</span> |
 | **2025/08** | **0.343** | <span style="color: #002818; font-weight: bold;">-9.48</span> | <span style="color: #B22222; font-weight: bold;">+11</span> | **112.5** | <span style="color: #FF4500; font-weight: bold;">154.0</span> | <span style="color: #FF4500; font-weight: bold;">103.0</span> |
@@ -251,7 +252,7 @@ description: 月營收表 碩網 (7547) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-09 10:10:36 CST
+- **產生時間**: 2026-12-10 14:07:22 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 
