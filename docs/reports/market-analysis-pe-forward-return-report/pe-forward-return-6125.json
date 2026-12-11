@@ -3,7 +3,7 @@
     "stock_code": "6125",
     "company_name": "廣運",
     "industry": "電機機械",
-    "generated_at": "2026-12-10T06:12:58.894543",
+    "generated_at": "2026-12-11T08:44:26.822782",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20779,6 +20779,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 6.52
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 0.94
     }
   ]
 }

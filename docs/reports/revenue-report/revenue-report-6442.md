@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-10
+date: 2026-12-11
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 光聖 (6442) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 光聖  
     **:identification_card: 股票代號**: 6442  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-10 14:07:22 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-11 16:38:29 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+82.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+54</span> | **156** 個月 | 2013/11 至 2026/10 |
+| <span style="color: #FF7F7F; font-weight: bold;">+100.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+58.1</span> | **157** 個月 | 2013/11 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 光聖 (6442) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 1,185<br/><span style="color: #004225;">(-12.70%)</span> | 1,359<br/><span style="color: #FF7F7F;">(+483.60%)</span> | 233<br/><span style="color: #B22222;">(+19.20%)</span> | 195<br/><span style="color: #8B0000;">(+3.90%)</span> |
-| **11月** | -- | 810<br/><span style="color: #FF6347;">(+46.00%)</span> | 555<br/><span style="color: #FF7F7F;">(+255.50%)</span> | 156<br/><span style="color: #006400;">(-23.30%)</span> | 202<br/><span style="color: #004225;">(-10.10%)</span> |
+| **11月** | 1,627<br/><span style="color: #FF7F7F;">(+100.90%)</span> | 810<br/><span style="color: #FF6347;">(+46.00%)</span> | 555<br/><span style="color: #FF7F7F;">(+255.50%)</span> | 156<br/><span style="color: #006400;">(-23.30%)</span> | 202<br/><span style="color: #004225;">(-10.10%)</span> |
 | **10月** | 1,837<br/><span style="color: #FF7F7F;">(+82.60%)</span> | 1,006<br/><span style="color: #FF7F7F;">(+71.20%)</span> | 588<br/><span style="color: #FF7F7F;">(+154.20%)</span> | 231<br/><span style="color: #DC143C;">(+24.80%)</span> | 185<br/><span style="color: #004225;">(-12.90%)</span> |
 | **9月** | 2,061<br/><span style="color: #FF7F7F;">(+97.20%)</span> | 1,045<br/><span style="color: #FF7F7F;">(+86.00%)</span> | 562<br/><span style="color: #FF7F7F;">(+178.90%)</span> | 200<br/><span style="color: #004225;">(-14.70%)</span> | 236<br/><span style="color: #002818;">(-8.67%)</span> |
 | **8月** | 1,628<br/><span style="color: #FF7F7F;">(+152.20%)</span> | 645<br/><span style="color: #DC143C;">(+21.00%)</span> | 533<br/><span style="color: #FF7F7F;">(+116.50%)</span> | 246<br/><span style="color: #004225;">(-15.20%)</span> | 291<br/><span style="color: #B22222;">(+12.80%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 光聖 (6442) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **16.27** | <span style="color: #FF7F7F; font-weight: bold;">+100.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+58.1</span> | **1040** | N/A | N/A |
 | **2026/10** | **18.37** | <span style="color: #FF7F7F; font-weight: bold;">+82.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+54</span> | **1230** | <span style="color: #DC143C; font-weight: bold;">1815.0</span> | <span style="color: #FF4500; font-weight: bold;">1465.0</span> |
 | **2026/09** | **20.61** | <span style="color: #FF7F7F; font-weight: bold;">+97.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+50.2</span> | **1490** | <span style="color: #DC143C; font-weight: bold;">1920.0</span> | <span style="color: #FF4500; font-weight: bold;">1480.0</span> |
 | **2026/08** | **16.28** | <span style="color: #FF7F7F; font-weight: bold;">+152.2</span> | <span style="color: #FF6347; font-weight: bold;">+42.6</span> | **1630** | <span style="color: #DC143C; font-weight: bold;">1705.0</span> | <span style="color: #DC143C; font-weight: bold;">1175.0</span> |
@@ -330,7 +331,7 @@ description: 月營收表 光聖 (6442) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-10 14:07:22 CST
+- **產生時間**: 2026-12-11 16:38:29 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

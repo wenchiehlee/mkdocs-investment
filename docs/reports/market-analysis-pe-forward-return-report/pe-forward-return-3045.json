@@ -3,7 +3,7 @@
     "stock_code": "3045",
     "company_name": "台灣大",
     "industry": "通信網路業",
-    "generated_at": "2026-12-10T06:12:07.306667",
+    "generated_at": "2026-12-11T08:43:32.084663",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20983,6 +20983,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 9.21
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 19.7
     }
   ]
 }

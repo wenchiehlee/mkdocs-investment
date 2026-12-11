@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-10
+date: 2026-12-11
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 寶雅 (5904) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 寶雅  
     **:identification_card: 股票代號**: 5904  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-10 14:07:22 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-11 16:38:29 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #B22222; font-weight: bold;">+14.4</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **239** 個月 | 2006/12 至 2026/10 |
+| N/A | N/A | **240** 個月 | 2006/12 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -79,6 +79,7 @@ description: 月營收表 寶雅 (5904) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **-** | N/A | N/A | **69.2** | N/A | N/A |
 | **2026/10** | **24.58** | <span style="color: #B22222; font-weight: bold;">+14.4</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **72.5** | <span style="color: #004225; font-weight: bold;">73.0</span> | <span style="color: #004225; font-weight: bold;">68.2</span> |
 | **2026/09** | **24.22** | <span style="color: #B22222; font-weight: bold;">+15.7</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **69.7** | <span style="color: #004225; font-weight: bold;">75.0</span> | <span style="color: #004225; font-weight: bold;">68.6</span> |
 | **2026/08** | **24.65** | <span style="color: #B22222; font-weight: bold;">+10.3</span> | <span style="color: #B22222; font-weight: bold;">+13.9</span> | **75** | <span style="color: #004225; font-weight: bold;">92.3</span> | <span style="color: #004225; font-weight: bold;">73.2</span> |
@@ -413,7 +414,7 @@ description: 月營收表 寶雅 (5904) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-10 14:07:22 CST
+- **產生時間**: 2026-12-11 16:38:29 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

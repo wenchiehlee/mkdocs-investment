@@ -2,7 +2,7 @@
 title: "久昌 (6720) 年度報酬與最大回檔分析"
 authors:
   - Stock Analysis System
-date: 2026-12-10
+date: 2026-12-11
 categories:
   - Market Analysis
   - Risk Analysis
@@ -20,7 +20,7 @@ description: "久昌 (6720) 歷年年度報酬率與年內最大回檔分析報�
     - **公司名稱**: 久昌
     - **分析期間**: 2024-2026 (3 年)
     - **資料來源**: Type 12 (ShowMonthlyK_ChartFlow) 月收盤價
-    - **報告生成時間**: 2026-12-10 06:09:57 CST
+    - **報告生成時間**: 2026-12-11 08:41:14 CST
 
 ## 📈 視覺化圖表
 
@@ -134,4 +134,4 @@ description: "久昌 (6720) 歷年年度報酬率與年內最大回檔分析報�
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-10 06:09:57 CST*
+*數據更新時間: 2026-12-11 08:41:14 CST*

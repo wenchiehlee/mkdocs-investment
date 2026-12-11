@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-10
+date: 2026-12-11
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 芯鼎  
     **:identification_card: 股票代號**: 6695  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-10 14:07:22 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-11 16:38:29 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #B22222; font-weight: bold;">+17.2</span> | <span style="color: #002818; font-weight: bold;">-4.59</span> | **100** 個月 | 2018/07 至 2026/10 |
+| <span style="color: #004225; font-weight: bold;">-10.5</span> | <span style="color: #002818; font-weight: bold;">-5.21</span> | **101** 個月 | 2018/07 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -44,7 +44,7 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 | 營收(年增) | **2026** | **2025** | **2024** | **2023** | **2022** |
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | **12月** | -- | 93<br/><span style="color: #006400;">(-22.10%)</span> | 120<br/><span style="color: #FF6347;">(+40.10%)</span> | 85<br/><span style="color: #FF4500;">(+34.80%)</span> | 63<br/><span style="color: #228B22;">(-37.30%)</span> |
-| **11月** | -- | 109<br/><span style="color: #B22222;">(+12.90%)</span> | 96<br/><span style="color: #8B0000;">(+5.77%)</span> | 91<br/><span style="color: #FF6347;">(+45.00%)</span> | 62<br/><span style="color: #228B22;">(-38.60%)</span> |
+| **11月** | 97<br/><span style="color: #004225;">(-10.50%)</span> | 109<br/><span style="color: #B22222;">(+12.90%)</span> | 96<br/><span style="color: #8B0000;">(+5.77%)</span> | 91<br/><span style="color: #FF6347;">(+45.00%)</span> | 62<br/><span style="color: #228B22;">(-38.60%)</span> |
 | **10月** | 93<br/><span style="color: #B22222;">(+17.20%)</span> | 80<br/><span style="color: #004225;">(-14.20%)</span> | 93<br/><span style="color: #8B0000;">(+3.58%)</span> | 90<br/><span style="color: #8B0000;">(+7.76%)</span> | 83<br/><span style="color: #006400;">(-20.90%)</span> |
 | **9月** | 93<br/><span style="color: #8B0000;">(+2.36%)</span> | 91<br/><span style="color: #002818;">(-2.56%)</span> | 93<br/><span style="color: #004225;">(-15.20%)</span> | 110<br/><span style="color: #DC143C;">(+29.40%)</span> | 85<br/><span style="color: #006400;">(-23.40%)</span> |
 | **8月** | 85<br/><span style="color: #002818;">(-6.00%)</span> | 90<br/><span style="color: #002818;">(-1.69%)</span> | 92<br/><span style="color: #002818;">(-8.26%)</span> | 101<br/><span style="color: #DC143C;">(+25.50%)</span> | 80<br/><span style="color: #228B22;">(-34.50%)</span> |
@@ -79,6 +79,7 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **0.973** | <span style="color: #004225; font-weight: bold;">-10.5</span> | <span style="color: #002818; font-weight: bold;">-5.21</span> | **43.25** | N/A | N/A |
 | **2026/10** | **0.939** | <span style="color: #B22222; font-weight: bold;">+17.2</span> | <span style="color: #002818; font-weight: bold;">-4.59</span> | **52.3** | <span style="color: #002818; font-weight: bold;">56.8</span> | <span style="color: #8B0000; font-weight: bold;">50.3</span> |
 | **2026/09** | **0.933** | <span style="color: #8B0000; font-weight: bold;">+2.36</span> | <span style="color: #002818; font-weight: bold;">-6.66</span> | **55** | <span style="color: #002818; font-weight: bold;">55.8</span> | <span style="color: #002818; font-weight: bold;">45.6</span> |
 | **2026/08** | **0.854** | <span style="color: #002818; font-weight: bold;">-6</span> | <span style="color: #002818; font-weight: bold;">-7.75</span> | **48.6** | <span style="color: #004225; font-weight: bold;">52.5</span> | <span style="color: #002818; font-weight: bold;">45.85</span> |
@@ -274,7 +275,7 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-10 14:07:22 CST
+- **產生時間**: 2026-12-11 16:38:29 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

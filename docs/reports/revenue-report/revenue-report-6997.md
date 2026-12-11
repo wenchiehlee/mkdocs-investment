@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-10
+date: 2026-12-11
 categories:
   - 股票
   - 月營收
@@ -24,14 +24,14 @@ description: 月營收表 博弘 (6997) - 自動產生
 !!! info "基本資訊"
     **:building_construction: 公司名稱**: 博弘  
     **:identification_card: 股票代號**: 6997  
-    **:calendar: 最新資料**: 2026/10  
-    **:clock3: 更新時間**: 2026-12-10 14:07:22 CST
+    **:calendar: 最新資料**: 2026/11  
+    **:clock3: 更新時間**: 2026-12-11 16:38:29 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF4500; font-weight: bold;">+39</span> | <span style="color: #FF4500; font-weight: bold;">+30.4</span> | **39** 個月 | 2023/08 至 2026/10 |
+| N/A | N/A | **40** 個月 | 2023/08 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -79,6 +79,7 @@ description: 月營收表 博弘 (6997) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
+| **2026/11** | **-** | N/A | N/A | **66** | N/A | N/A |
 | **2026/10** | **5.54** | <span style="color: #FF4500; font-weight: bold;">+39</span> | <span style="color: #FF4500; font-weight: bold;">+30.4</span> | **69.7** | <span style="color: #006400; font-weight: bold;">69.3</span> | <span style="color: #006400; font-weight: bold;">66.0</span> |
 | **2026/09** | **4.72** | <span style="color: #DC143C; font-weight: bold;">+21.9</span> | <span style="color: #DC143C; font-weight: bold;">+29.4</span> | **67** | <span style="color: #006400; font-weight: bold;">69.3</span> | <span style="color: #006400; font-weight: bold;">66.5</span> |
 | **2026/08** | **4.74** | <span style="color: #DC143C; font-weight: bold;">+25.5</span> | <span style="color: #FF4500; font-weight: bold;">+30.4</span> | **68** | <span style="color: #006400; font-weight: bold;">76.6</span> | <span style="color: #006400; font-weight: bold;">68.0</span> |
@@ -213,7 +214,7 @@ description: 月營收表 博弘 (6997) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-10 14:07:22 CST
+- **產生時間**: 2026-12-11 16:38:29 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 
