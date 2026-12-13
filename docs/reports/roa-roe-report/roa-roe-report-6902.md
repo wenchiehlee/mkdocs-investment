@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-11
+date: 2026-12-13
 categories:
   - 股票
   - ROE/ROA
@@ -37,4 +37,4 @@ description: ROA/ROE 報告 GOGOLOOK (6902) - 資料不足
 
 ---
 *本報告由 Stock Analysis System 自動生成*
-*產生時間：2026-12-11 08:40:24 CST*
+*產生時間：2026-12-13 07:46:33 CST*
