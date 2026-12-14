@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-13
+date: 2026-12-14
 categories:
   - 股票
   - ROE/ROA
@@ -24,8 +24,8 @@ description: ROA/ROE 總覽 - 所有股票 - 自動產生
 # :chart: ROA/ROE 總覽 - 所有股票
 
 !!! info "報告概覽"
-    **:calendar: 產生時間**: 2026-12-13 07:46:28 CST  
-    **:building_construction: 分析股票總數**: 119 檔  
+    **:calendar: 產生時間**: 2026-12-14 06:41:06 CST  
+    **:building_construction: 分析股票總數**: 122 檔  
     **:chart_with_upwards_trend: 報告類型**: 各股盈利能力分析  
     **:file_folder: 資料來源**: Stage 1 raw_performance1.csv
 
@@ -43,7 +43,7 @@ description: ROA/ROE 總覽 - 所有股票 - 自動產生
 
 - :page_with_curl: **總處理股票**
     ---
-    **119** 檔
+    **122** 檔
 
 </div>
 
@@ -142,6 +142,9 @@ description: ROA/ROE 總覽 - 所有股票 - 自動產生
 | [**9914**](../roa-roe-report/roa-roe-report-9914/) | 美利達 | 運動休閒 | 0.79% | 0.45% | [報告](../roa-roe-report/roa-roe-report-9914/) |
 | [**9921**](../roa-roe-report/roa-roe-report-9921/) | 巨大 | 運動休閒 | 1.03% | 0.53% | [報告](../roa-roe-report/roa-roe-report-9921/) |
 | [**2851**](../roa-roe-report/roa-roe-report-2851/) | 中再保 | 金融保險業 | 2.59% | 1.08% | [報告](../roa-roe-report/roa-roe-report-2851/) |
+| [**2881**](../roa-roe-report/roa-roe-report-2881/) | 富邦金 | 金融保險業 | 2.28% | 0.22% | [報告](../roa-roe-report/roa-roe-report-2881/) |
+| [**2882**](../roa-roe-report/roa-roe-report-2882/) | 國泰金 | 金融保險業 | 2.54% | 0.19% | [報告](../roa-roe-report/roa-roe-report-2882/) |
+| [**2884**](../roa-roe-report/roa-roe-report-2884/) | 玉山金 | 金融保險業 | 3.53% | 0.19% | [報告](../roa-roe-report/roa-roe-report-2884/) |
 | [**2891**](../roa-roe-report/roa-roe-report-2891/) | 中信金 | 金融保險業 | 3.24% | 0.23% | [報告](../roa-roe-report/roa-roe-report-2891/) |
 | [**2347**](../roa-roe-report/roa-roe-report-2347/) | 聯強 | 電子通路業 | 5.45% | 1.61% | [報告](../roa-roe-report/roa-roe-report-2347/) |
 | [**3048**](../roa-roe-report/roa-roe-report-3048/) | 益登 | 電子通路業 | 6.34% | 1.22% | [報告](../roa-roe-report/roa-roe-report-3048/) |
