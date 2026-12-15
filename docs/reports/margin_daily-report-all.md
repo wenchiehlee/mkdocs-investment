@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-14
+date: 2026-12-15
 categories:
   - 股票
   - 融資餘額
@@ -19,7 +19,7 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 # 📈 融資餘額總覽 - 所有股票
 
 !!! info "報告概覽"
-    **:calendar: 產生時間**: 2026-12-14 14:44:56 CST  
+    **:calendar: 產生時間**: 2026-12-15 20:47:55 CST  
     **:building_construction: 分析股票總數**: 142 檔  
     **:chart_with_upwards_trend: 報告類型**: 融資餘額總覽  
     **:file_folder: 資料來源**: Stage 1 raw_margin_daily.csv + raw_margin_weekly.csv + raw_margin_monthly.csv
@@ -50,11 +50,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-21.02%</td>
 <td>-1.48%</td>
-<td>36814.39</td>
+<td>36102.06</td>
 <td>138.44 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**0050**](../margin_daily-report/margin_daily-report-0050/)</td>
@@ -62,11 +62,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+13.00%</td>
 <td>-18.70%</td>
-<td>86.15</td>
+<td>85.00</td>
 <td>2.30 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**0052**](../margin_daily-report/margin_daily-report-0052/)</td>
@@ -74,11 +74,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-33.47%</td>
 <td>-22.01%</td>
-<td>49.72</td>
+<td>49.19</td>
 <td>1581.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2301**](../margin_daily-report/margin_daily-report-2301/)</td>
@@ -86,11 +86,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-25.05%</td>
 <td>+2.79%</td>
-<td>196.50</td>
+<td>186.00</td>
 <td>6334.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2303**](../margin_daily-report/margin_daily-report-2303/)</td>
@@ -98,11 +98,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-29.46%</td>
 <td>-9.01%</td>
-<td>83.40</td>
+<td>79.70</td>
 <td>1.45 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2308**](../margin_daily-report/margin_daily-report-2308/)</td>
@@ -110,11 +110,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-25.19%</td>
 <td>-15.75%</td>
-<td>955.00</td>
+<td>919.00</td>
 <td>4.58 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2317**](../margin_daily-report/margin_daily-report-2317/)</td>
@@ -126,7 +126,7 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>3.44 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2324**](../margin_daily-report/margin_daily-report-2324/)</td>
@@ -134,11 +134,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-30.94%</td>
 <td>-2.89%</td>
-<td>24.20</td>
+<td>23.35</td>
 <td>1732.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2330**](../margin_daily-report/margin_daily-report-2330/)</td>
@@ -146,11 +146,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-27.88%</td>
 <td>-9.26%</td>
-<td>2010.00</td>
+<td>2000.00</td>
 <td>60.94 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2332**](../margin_daily-report/margin_daily-report-2332/)</td>
@@ -158,11 +158,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-23.61%</td>
 <td>+0.02%</td>
-<td>17.00</td>
+<td>17.45</td>
 <td>124.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2337**](../margin_daily-report/margin_daily-report-2337/)</td>
@@ -170,11 +170,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-29.27%</td>
 <td>-7.00%</td>
-<td>61.40</td>
+<td>56.60</td>
 <td>2357.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2344**](../margin_daily-report/margin_daily-report-2344/)</td>
@@ -182,11 +182,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-35.62%</td>
 <td>+1.30%</td>
-<td>101.00</td>
+<td>93.50</td>
 <td>7560.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2345**](../margin_daily-report/margin_daily-report-2345/)</td>
@@ -194,11 +194,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-26.44%</td>
 <td>-34.17%</td>
-<td>1535.00</td>
+<td>1585.00</td>
 <td>1.19 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2347**](../margin_daily-report/margin_daily-report-2347/)</td>
@@ -206,11 +206,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+2.81%</td>
 <td>+16.02%</td>
-<td>70.40</td>
+<td>72.00</td>
 <td>1439.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2353**](../margin_daily-report/margin_daily-report-2353/)</td>
@@ -230,11 +230,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-18.25%</td>
 <td>-5.55%</td>
-<td>45.00</td>
+<td>44.65</td>
 <td>860.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2356**](../margin_daily-report/margin_daily-report-2356/)</td>
@@ -242,11 +242,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-29.30%</td>
 <td>-12.43%</td>
-<td>39.95</td>
+<td>38.70</td>
 <td>2339.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2357**](../margin_daily-report/margin_daily-report-2357/)</td>
@@ -254,11 +254,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-18.56%</td>
 <td>-8.82%</td>
-<td>750.00</td>
+<td>713.00</td>
 <td>6870.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2359**](../margin_daily-report/margin_daily-report-2359/)</td>
@@ -266,11 +266,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-2.31%</td>
 <td>+68.99%</td>
-<td>102.00</td>
+<td>98.70</td>
 <td>276.1 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2360**](../margin_daily-report/margin_daily-report-2360/)</td>
@@ -278,11 +278,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-49.67%</td>
 <td>-13.53%</td>
-<td>1010.00</td>
+<td>941.00</td>
 <td>9015.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2376**](../margin_daily-report/margin_daily-report-2376/)</td>
@@ -290,11 +290,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-25.04%</td>
 <td>-11.90%</td>
-<td>226.00</td>
+<td>204.00</td>
 <td>2334.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2377**](../margin_daily-report/margin_daily-report-2377/)</td>
@@ -302,11 +302,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-17.78%</td>
 <td>-5.37%</td>
-<td>119.00</td>
+<td>114.00</td>
 <td>1237.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2379**](../margin_daily-report/margin_daily-report-2379/)</td>
@@ -314,11 +314,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-5.42%</td>
 <td>+6.49%</td>
-<td>643.00</td>
+<td>629.00</td>
 <td>3804.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2382**](../margin_daily-report/margin_daily-report-2382/)</td>
@@ -326,11 +326,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-25.61%</td>
 <td>-9.94%</td>
-<td>261.50</td>
+<td>258.50</td>
 <td>1.36 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2383**](../margin_daily-report/margin_daily-report-2383/)</td>
@@ -338,11 +338,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-47.73%</td>
 <td>-28.52%</td>
-<td>3590.00</td>
+<td>3550.00</td>
 <td>2.11 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2395**](../margin_daily-report/margin_daily-report-2395/)</td>
@@ -350,11 +350,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-4.12%</td>
 <td>+12.98%</td>
-<td>649.00</td>
+<td>660.00</td>
 <td>6025.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2405**](../margin_daily-report/margin_daily-report-2405/)</td>
@@ -362,11 +362,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-24.25%</td>
 <td>+4.81%</td>
-<td>12.40</td>
+<td>13.10</td>
 <td>52.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2408**](../margin_daily-report/margin_daily-report-2408/)</td>
@@ -374,11 +374,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-42.15%</td>
 <td>-5.02%</td>
-<td>303.00</td>
+<td>278.50</td>
 <td>1.49 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2412**](../margin_daily-report/margin_daily-report-2412/)</td>
@@ -386,11 +386,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-11.39%</td>
 <td>-46.32%</td>
-<td>168.50</td>
+<td>172.50</td>
 <td>1.06 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2449**](../margin_daily-report/margin_daily-report-2449/)</td>
@@ -398,11 +398,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-39.92%</td>
 <td>-18.01%</td>
-<td>163.50</td>
+<td>151.00</td>
 <td>3017.1 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2450**](../margin_daily-report/margin_daily-report-2450/)</td>
@@ -410,11 +410,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-22.13%</td>
 <td>+0.41%</td>
-<td>26.65</td>
+<td>26.60</td>
 <td>72.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2451**](../margin_daily-report/margin_daily-report-2451/)</td>
@@ -422,11 +422,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-32.76%</td>
 <td>-10.11%</td>
-<td>218.50</td>
+<td>219.00</td>
 <td>1212.1 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2454**](../margin_daily-report/margin_daily-report-2454/)</td>
@@ -434,11 +434,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-20.00%</td>
 <td>-6.85%</td>
-<td>3485.00</td>
+<td>3355.00</td>
 <td>6.17 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2458**](../margin_daily-report/margin_daily-report-2458/)</td>
@@ -446,11 +446,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-18.06%</td>
 <td>-3.68%</td>
-<td>103.00</td>
+<td>104.50</td>
 <td>442.1 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2474**](../margin_daily-report/margin_daily-report-2474/)</td>
@@ -458,11 +458,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-19.90%</td>
 <td>-1.62%</td>
-<td>200.50</td>
+<td>202.50</td>
 <td>1099.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2480**](../margin_daily-report/margin_daily-report-2480/)</td>
@@ -470,11 +470,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+33.64%</td>
 <td>+94.51%</td>
-<td>183.00</td>
+<td>186.50</td>
 <td>168.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2603**](../margin_daily-report/margin_daily-report-2603/)</td>
@@ -482,11 +482,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-27.74%</td>
 <td>-16.49%</td>
-<td>251.50</td>
+<td>247.00</td>
 <td>5206.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2646**](../margin_daily-report/margin_daily-report-2646/)</td>
@@ -506,11 +506,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-32.10%</td>
 <td>-20.80%</td>
-<td>42.90</td>
+<td>43.20</td>
 <td>321.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2881**](../margin_daily-report/margin_daily-report-2881/)</td>
@@ -518,11 +518,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-8.68%</td>
 <td>-1.87%</td>
-<td>118.50</td>
+<td>117.50</td>
 <td>1.80 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2882**](../margin_daily-report/margin_daily-report-2882/)</td>
@@ -530,11 +530,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+5.68%</td>
 <td>+6.38%</td>
-<td>93.10</td>
+<td>90.60</td>
 <td>1.44 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**2884**](../margin_daily-report/margin_daily-report-2884/)</td>
@@ -554,11 +554,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+84.83%</td>
 <td>+17.06%</td>
-<td>57.00</td>
+<td>55.30</td>
 <td>1.28 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3014**](../margin_daily-report/margin_daily-report-3014/)</td>
@@ -566,11 +566,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-27.61%</td>
 <td>-8.62%</td>
-<td>117.50</td>
+<td>113.50</td>
 <td>218.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3022**](../margin_daily-report/margin_daily-report-3022/)</td>
@@ -578,11 +578,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+1.17%</td>
 <td>+18.01%</td>
-<td>77.50</td>
+<td>77.90</td>
 <td>162.3 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3026**](../margin_daily-report/margin_daily-report-3026/)</td>
@@ -590,11 +590,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-48.54%</td>
 <td>+3.03%</td>
-<td>353.00</td>
+<td>328.00</td>
 <td>1144.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3029**](../margin_daily-report/margin_daily-report-3029/)</td>
@@ -602,11 +602,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+18.40%</td>
 <td>+103.21%</td>
-<td>145.00</td>
+<td>147.50</td>
 <td>183.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3034**](../margin_daily-report/margin_daily-report-3034/)</td>
@@ -614,11 +614,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-9.20%</td>
 <td>-4.30%</td>
-<td>429.50</td>
+<td>427.00</td>
 <td>3249.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3035**](../margin_daily-report/margin_daily-report-3035/)</td>
@@ -626,11 +626,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-15.29%</td>
 <td>-13.50%</td>
-<td>170.50</td>
+<td>168.50</td>
 <td>449.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3045**](../margin_daily-report/margin_daily-report-3045/)</td>
@@ -638,11 +638,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-34.68%</td>
 <td>-50.41%</td>
-<td>128.00</td>
+<td>131.00</td>
 <td>4225.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3048**](../margin_daily-report/margin_daily-report-3048/)</td>
@@ -650,11 +650,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-33.74%</td>
 <td>-3.25%</td>
-<td>36.50</td>
+<td>35.95</td>
 <td>153.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3150**](../margin_daily-report/margin_daily-report-3150/)</td>
@@ -674,11 +674,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>84.50</td>
+<td>86.30</td>
 <td>25.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3231**](../margin_daily-report/margin_daily-report-3231/)</td>
@@ -686,11 +686,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-15.80%</td>
 <td>-11.53%</td>
-<td>149.00</td>
+<td>141.00</td>
 <td>5787.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3260**](../margin_daily-report/margin_daily-report-3260/)</td>
@@ -698,11 +698,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-36.92%</td>
 <td>-10.02%</td>
-<td>256.50</td>
+<td>264.50</td>
 <td>1318.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3293**](../margin_daily-report/margin_daily-report-3293/)</td>
@@ -710,11 +710,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-13.26%</td>
 <td>+7.45%</td>
-<td>785.00</td>
+<td>789.00</td>
 <td>2110.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3356**](../margin_daily-report/margin_daily-report-3356/)</td>
@@ -722,11 +722,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-1.90%</td>
 <td>+11.73%</td>
-<td>57.40</td>
+<td>56.20</td>
 <td>50.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3443**](../margin_daily-report/margin_daily-report-3443/)</td>
@@ -734,11 +734,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-59.52%</td>
 <td>+6.18%</td>
-<td>5915.00</td>
+<td>6005.00</td>
 <td>7095.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3467**](../margin_daily-report/margin_daily-report-3467/)</td>
@@ -746,11 +746,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-59.20%</td>
 <td>-30.00%</td>
-<td>47.25</td>
+<td>45.15</td>
 <td>14.3 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3479**](../margin_daily-report/margin_daily-report-3479/)</td>
@@ -758,11 +758,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-10.78%</td>
 <td>+8.78%</td>
-<td>102.50</td>
+<td>101.50</td>
 <td>95.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3558**](../margin_daily-report/margin_daily-report-3558/)</td>
@@ -770,11 +770,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-29.73%</td>
 <td>+1.71%</td>
-<td>89.50</td>
+<td>93.90</td>
 <td>72.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3653**](../margin_daily-report/margin_daily-report-3653/)</td>
@@ -782,11 +782,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-63.85%</td>
 <td>-27.17%</td>
-<td>4720.00</td>
+<td>4800.00</td>
 <td>8011.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3661**](../margin_daily-report/margin_daily-report-3661/)</td>
@@ -794,11 +794,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-19.09%</td>
 <td>-5.48%</td>
-<td>3765.00</td>
+<td>4090.00</td>
 <td>3129.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3665**](../margin_daily-report/margin_daily-report-3665/)</td>
@@ -806,23 +806,23 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-42.22%</td>
 <td>-21.43%</td>
-<td>1295.00</td>
+<td>1230.00</td>
 <td>4291.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**3711**](../margin_daily-report/margin_daily-report-3711/)</td>
 <td>日月光投控</td>
-<td>47.5</td>
+<td>0.0</td>
 <td>-36.52%</td>
 <td>-14.15%</td>
-<td>527.00</td>
+<td>482.50</td>
 <td>2.63 兆元</td>
-<td>0.18%</td>
-<td>🟢</td>
-<td>2026-12-09</td>
+<td>N/A</td>
+<td>-</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**4114**](../margin_daily-report/margin_daily-report-4114/)</td>
@@ -842,11 +842,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-27.33%</td>
 <td>-3.37%</td>
-<td>583.00</td>
+<td>553.00</td>
 <td>719.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**4938**](../margin_daily-report/margin_daily-report-4938/)</td>
@@ -854,11 +854,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-36.31%</td>
 <td>-14.74%</td>
-<td>80.10</td>
+<td>78.80</td>
 <td>2397.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**4953**](../margin_daily-report/margin_daily-report-4953/)</td>
@@ -866,11 +866,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+2.84%</td>
 <td>+8.79%</td>
-<td>112.50</td>
+<td>113.00</td>
 <td>90.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**5203**](../margin_daily-report/margin_daily-report-5203/)</td>
@@ -878,11 +878,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+22.88%</td>
 <td>+35.01%</td>
-<td>57.20</td>
+<td>66.40</td>
 <td>46.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**5269**](../margin_daily-report/margin_daily-report-5269/)</td>
@@ -890,11 +890,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-16.67%</td>
 <td>-5.61%</td>
-<td>1025.00</td>
+<td>1070.00</td>
 <td>1082.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**5274**](../margin_daily-report/margin_daily-report-5274/)</td>
@@ -902,11 +902,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-16.28%</td>
 <td>+18.25%</td>
-<td>10725.00</td>
+<td>10600.00</td>
 <td>6582.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**5347**](../margin_daily-report/margin_daily-report-5347/)</td>
@@ -914,11 +914,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-35.93%</td>
 <td>+5.16%</td>
-<td>113.50</td>
+<td>106.00</td>
 <td>2847.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**5434**](../margin_daily-report/margin_daily-report-5434/)</td>
@@ -926,11 +926,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-26.16%</td>
 <td>-1.46%</td>
-<td>394.50</td>
+<td>394.00</td>
 <td>1026.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**5536**](../margin_daily-report/margin_daily-report-5536/)</td>
@@ -938,11 +938,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-22.87%</td>
 <td>-1.52%</td>
-<td>687.00</td>
+<td>634.00</td>
 <td>1083.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**5904**](../margin_daily-report/margin_daily-report-5904/)</td>
@@ -950,11 +950,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-34.54%</td>
 <td>-10.05%</td>
-<td>67.50</td>
+<td>60.90</td>
 <td>830.3 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6035**](../margin_daily-report/margin_daily-report-6035/)</td>
@@ -962,11 +962,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>48.50</td>
+<td>48.15</td>
 <td>36.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-10</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6123**](../margin_daily-report/margin_daily-report-6123/)</td>
@@ -986,11 +986,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-29.14%</td>
 <td>+6.14%</td>
-<td>34.30</td>
+<td>33.10</td>
 <td>134.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6166**](../margin_daily-report/margin_daily-report-6166/)</td>
@@ -998,11 +998,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+13.90%</td>
 <td>+29.50%</td>
-<td>95.80</td>
+<td>102.50</td>
 <td>269.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6182**](../margin_daily-report/margin_daily-report-6182/)</td>
@@ -1010,11 +1010,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-44.85%</td>
 <td>-7.67%</td>
-<td>59.10</td>
+<td>54.20</td>
 <td>687.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6214**](../margin_daily-report/margin_daily-report-6214/)</td>
@@ -1022,11 +1022,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-19.24%</td>
 <td>+28.06%</td>
-<td>176.00</td>
+<td>183.00</td>
 <td>485.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6231**](../margin_daily-report/margin_daily-report-6231/)</td>
@@ -1034,11 +1034,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-39.45%</td>
 <td>+26.98%</td>
-<td>167.50</td>
+<td>198.00</td>
 <td>97.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6245**](../margin_daily-report/margin_daily-report-6245/)</td>
@@ -1058,11 +1058,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-6.50%</td>
 <td>-5.57%</td>
-<td>198.00</td>
+<td>211.50</td>
 <td>1139.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6414**](../margin_daily-report/margin_daily-report-6414/)</td>
@@ -1082,11 +1082,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-9.81%</td>
 <td>+20.91%</td>
-<td>74.30</td>
+<td>69.00</td>
 <td>29.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6442**](../margin_daily-report/margin_daily-report-6442/)</td>
@@ -1094,11 +1094,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-33.23%</td>
 <td>-4.36%</td>
-<td>898.00</td>
+<td>826.00</td>
 <td>1230.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6462**](../margin_daily-report/margin_daily-report-6462/)</td>
@@ -1106,11 +1106,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-32.98%</td>
 <td>+0.15%</td>
-<td>66.70</td>
+<td>68.20</td>
 <td>88.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6506**](../margin_daily-report/margin_daily-report-6506/)</td>
@@ -1118,11 +1118,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-15.16%</td>
 <td>-4.64%</td>
-<td>17.95</td>
+<td>17.80</td>
 <td>14.1 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6510**](../margin_daily-report/margin_daily-report-6510/)</td>
@@ -1130,11 +1130,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-28.88%</td>
 <td>+5.78%</td>
-<td>2130.00</td>
+<td>2040.00</td>
 <td>875.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6526**](../margin_daily-report/margin_daily-report-6526/)</td>
@@ -1142,11 +1142,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-35.01%</td>
 <td>-3.95%</td>
-<td>691.00</td>
+<td>702.00</td>
 <td>971.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6561**](../margin_daily-report/margin_daily-report-6561/)</td>
@@ -1154,11 +1154,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-4.68%</td>
 <td>+8.81%</td>
-<td>332.50</td>
+<td>347.00</td>
 <td>249.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6579**](../margin_daily-report/margin_daily-report-6579/)</td>
@@ -1166,11 +1166,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-12.88%</td>
 <td>-9.74%</td>
-<td>140.00</td>
+<td>142.00</td>
 <td>255.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6597**](../margin_daily-report/margin_daily-report-6597/)</td>
@@ -1178,11 +1178,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>59.10</td>
+<td>54.10</td>
 <td>21.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6613**](../margin_daily-report/margin_daily-report-6613/)</td>
@@ -1190,11 +1190,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-5.53%</td>
 <td>+20.89%</td>
-<td>223.50</td>
+<td>207.00</td>
 <td>195.3 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6669**](../margin_daily-report/margin_daily-report-6669/)</td>
@@ -1202,11 +1202,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-20.72%</td>
 <td>-0.91%</td>
-<td>1400.00</td>
+<td>1370.00</td>
 <td>1.18 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6690**](../margin_daily-report/margin_daily-report-6690/)</td>
@@ -1214,11 +1214,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+258.07%</td>
 <td>+232.45%</td>
-<td>298.00</td>
+<td>345.00</td>
 <td>48.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6695**](../margin_daily-report/margin_daily-report-6695/)</td>
@@ -1226,11 +1226,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-21.24%</td>
 <td>+2.38%</td>
-<td>44.40</td>
+<td>42.30</td>
 <td>50.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6720**](../margin_daily-report/margin_daily-report-6720/)</td>
@@ -1250,11 +1250,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-51.50%</td>
 <td>+13.45%</td>
-<td>66.80</td>
+<td>76.70</td>
 <td>9.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6757**](../margin_daily-report/margin_daily-report-6757/)</td>
@@ -1262,11 +1262,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-29.72%</td>
 <td>-12.95%</td>
-<td>50.60</td>
+<td>54.60</td>
 <td>261.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6763**](../margin_daily-report/margin_daily-report-6763/)</td>
@@ -1274,11 +1274,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-33.89%</td>
 <td>+1.91%</td>
-<td>30.70</td>
+<td>34.00</td>
 <td>77.1 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6770**](../margin_daily-report/margin_daily-report-6770/)</td>
@@ -1286,11 +1286,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-32.43%</td>
 <td>-9.67%</td>
-<td>47.25</td>
+<td>44.20</td>
 <td>3136.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6811**](../margin_daily-report/margin_daily-report-6811/)</td>
@@ -1298,11 +1298,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+58.19%</td>
 <td>+125.46%</td>
-<td>243.50</td>
+<td>276.00</td>
 <td>93.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6850**](../margin_daily-report/margin_daily-report-6850/)</td>
@@ -1346,11 +1346,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+49.95%</td>
 <td>+12.31%</td>
-<td>104.00</td>
+<td>116.50</td>
 <td>10.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6962**](../margin_daily-report/margin_daily-report-6962/)</td>
@@ -1358,23 +1358,23 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-25.58%</td>
 <td>-5.39%</td>
-<td>25.90</td>
+<td>25.10</td>
 <td>150.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6996**](../margin_daily-report/margin_daily-report-6996/)</td>
 <td>力領科技</td>
-<td>0.3</td>
+<td>0.0</td>
 <td>-22.51%</td>
 <td>+8.67%</td>
-<td>150.00</td>
+<td>140.50</td>
 <td>74.5 億元</td>
-<td>0.41%</td>
-<td>🟡</td>
-<td>2026-12-09</td>
+<td>N/A</td>
+<td>-</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**6997**](../margin_daily-report/margin_daily-report-6997/)</td>
@@ -1386,7 +1386,7 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>15.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7547**](../margin_daily-report/margin_daily-report-7547/)</td>
@@ -1394,11 +1394,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-16.30%</td>
 <td>+4.78%</td>
-<td>48.00</td>
+<td>54.10</td>
 <td>18.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7703**](../margin_daily-report/margin_daily-report-7703/)</td>
@@ -1406,11 +1406,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-14.92%</td>
 <td>+13.08%</td>
-<td>149.00</td>
+<td>129.50</td>
 <td>61.5 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7704**](../margin_daily-report/margin_daily-report-7704/)</td>
@@ -1418,11 +1418,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-67.45%</td>
 <td>-2.80%</td>
-<td>55.20</td>
+<td>53.10</td>
 <td>21.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7705**](../margin_daily-report/margin_daily-report-7705/)</td>
@@ -1454,11 +1454,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+10.43%</td>
 <td>+55.97%</td>
-<td>73.60</td>
+<td>71.70</td>
 <td>27.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7712**](../margin_daily-report/margin_daily-report-7712/)</td>
@@ -1466,11 +1466,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-30.00%</td>
 <td>-6.34%</td>
-<td>110.00</td>
+<td>105.00</td>
 <td>46.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7713**](../margin_daily-report/margin_daily-report-7713/)</td>
@@ -1490,11 +1490,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-24.11%</td>
 <td>-9.10%</td>
-<td>205.00</td>
+<td>185.50</td>
 <td>185.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7728**](../margin_daily-report/margin_daily-report-7728/)</td>
@@ -1502,11 +1502,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-24.08%</td>
 <td>-5.92%</td>
-<td>415.00</td>
+<td>395.00</td>
 <td>81.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7732**](../margin_daily-report/margin_daily-report-7732/)</td>
@@ -1514,11 +1514,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-22.39%</td>
 <td>-13.40%</td>
-<td>30.20</td>
+<td>30.00</td>
 <td>22.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7734**](../margin_daily-report/margin_daily-report-7734/)</td>
@@ -1526,11 +1526,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-22.07%</td>
 <td>+19.90%</td>
-<td>1525.00</td>
+<td>1570.00</td>
 <td>813.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7736**](../margin_daily-report/margin_daily-report-7736/)</td>
@@ -1538,11 +1538,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-50.35%</td>
 <td>+13.87%</td>
-<td>67.60</td>
+<td>66.20</td>
 <td>52.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7737**](../margin_daily-report/margin_daily-report-7737/)</td>
@@ -1562,11 +1562,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>122.50</td>
+<td>123.00</td>
 <td>34.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7749**](../margin_daily-report/margin_daily-report-7749/)</td>
@@ -1586,11 +1586,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+421.94%</td>
 <td>+181.63%</td>
-<td>416.00</td>
+<td>464.00</td>
 <td>90.3 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7769**](../margin_daily-report/margin_daily-report-7769/)</td>
@@ -1598,11 +1598,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-34.12%</td>
 <td>-3.95%</td>
-<td>2750.00</td>
+<td>2585.00</td>
 <td>1.16 兆元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7794**](../margin_daily-report/margin_daily-report-7794/)</td>
@@ -1610,11 +1610,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+54.20%</td>
 <td>-37.25%</td>
-<td>25.35</td>
+<td>25.20</td>
 <td>7.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**7805**](../margin_daily-report/margin_daily-report-7805/)</td>
@@ -1622,11 +1622,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+5.79%</td>
 <td>+20.28%</td>
-<td>351.50</td>
+<td>336.00</td>
 <td>229.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**8016**](../margin_daily-report/margin_daily-report-8016/)</td>
@@ -1634,11 +1634,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-11.68%</td>
 <td>-9.42%</td>
-<td>240.50</td>
+<td>243.00</td>
 <td>355.6 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**8045**](../margin_daily-report/margin_daily-report-8045/)</td>
@@ -1646,11 +1646,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-18.12%</td>
 <td>-4.99%</td>
-<td>36.40</td>
+<td>44.00</td>
 <td>48.3 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**8050**](../margin_daily-report/margin_daily-report-8050/)</td>
@@ -1658,11 +1658,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-1.99%</td>
 <td>+6.34%</td>
-<td>51.70</td>
+<td>54.90</td>
 <td>116.3 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**8234**](../margin_daily-report/margin_daily-report-8234/)</td>
@@ -1670,11 +1670,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+33.28%</td>
 <td>+85.53%</td>
-<td>63.70</td>
+<td>67.70</td>
 <td>99.7 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**8272**](../margin_daily-report/margin_daily-report-8272/)</td>
@@ -1682,11 +1682,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>125.50</td>
+<td>131.00</td>
 <td>11.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**8299**](../margin_daily-report/margin_daily-report-8299/)</td>
@@ -1694,11 +1694,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-25.83%</td>
 <td>-6.69%</td>
-<td>1540.00</td>
+<td>1420.00</td>
 <td>4345.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**8454**](../margin_daily-report/margin_daily-report-8454/)</td>
@@ -1710,7 +1710,7 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>685.0 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**9914**](../margin_daily-report/margin_daily-report-9914/)</td>
@@ -1718,11 +1718,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-14.71%</td>
 <td>-1.06%</td>
-<td>58.50</td>
+<td>57.10</td>
 <td>264.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**9917**](../margin_daily-report/margin_daily-report-9917/)</td>
@@ -1734,7 +1734,7 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>487.3 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 <tr>
 <td markdown="span">[**9921**](../margin_daily-report/margin_daily-report-9921/)</td>
@@ -1742,11 +1742,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-21.67%</td>
 <td>-0.24%</td>
-<td>78.10</td>
+<td>76.20</td>
 <td>407.8 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-11</td>
+<td>2026-12-15</td>
 </tr>
 
 </tbody>

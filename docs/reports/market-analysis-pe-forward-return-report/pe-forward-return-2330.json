@@ -3,7 +3,7 @@
     "stock_code": "2330",
     "company_name": "台積電",
     "industry": "半導體業",
-    "generated_at": "2026-12-14T06:42:12.318394",
+    "generated_at": "2026-12-15T12:44:20.733985",
     "horizons": [
       "0.25y",
       "0.5y",
@@ -20967,6 +20967,10 @@
     {
       "date": "2026-10-16",
       "revenue_yoy": 59.7
+    },
+    {
+      "date": "2026-11-15",
+      "revenue_yoy": 63.5
     }
   ]
 }

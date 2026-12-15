@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-14
+date: 2026-12-15
 categories:
   - 股票
   - ROE/ROA
@@ -37,4 +37,4 @@ description: ROA/ROE 報告 意騰-KY (7749) - 資料不足
 
 ---
 *本報告由 Stock Analysis System 自動生成*
-*產生時間：2026-12-14 06:41:10 CST*
+*產生時間：2026-12-15 12:43:01 CST*

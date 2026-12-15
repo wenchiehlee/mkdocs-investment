@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-14
+date: 2026-12-15
 categories:
   - 股票
   - 月營收
@@ -23,7 +23,7 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 # :bar_chart: 月營收總覽 - 所有股票
 
 !!! info "報告概覽"
-    **:calendar: 產生時間**: 2026-12-14 14:39:46 CST  
+    **:calendar: 產生時間**: 2026-12-15 20:41:14 CST  
     **:building_construction: 分析股票總數**: 139 檔  
     **:chart_with_upwards_trend: 報告類型**: 各股完整歷史資料  
     **:file_folder: 資料來源**: raw_revenue.csv + raw_monthly_flow.csv
@@ -36,13 +36,13 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 
     ---
 
-    **111** 檔 (79.9%)
+    **118** 檔 (84.9%)
 
 - :chart_with_downwards_trend: **負成長股票**
 
     ---
 
-    **28** 檔 (20.1%)
+    **21** 檔 (15.1%)
 
 - :page_with_curl: **總處理股票**
 
@@ -72,7 +72,7 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 | [**2308**](../revenue-report/revenue-report-2308/) | 台達電 | **240** | 2026/11 | <span style="color: #FF6347; font-weight: bold;">+42.4</span> | 2006/12 ~ 2026/11 |
 | [**2317**](../revenue-report/revenue-report-2317/) | 鴻海 | **239** | 2026/11 | <span style="color: #FF6347; font-weight: bold;">+49.3</span> | 2007/01 ~ 2026/11 |
 | [**2324**](../revenue-report/revenue-report-2324/) | 仁寶 | **239** | 2026/11 | <span style="color: #DC143C; font-weight: bold;">+21.4</span> | 2007/01 ~ 2026/11 |
-| [**2330**](../revenue-report/revenue-report-2330/) | 台積電 | **239** | 2026/10 | <span style="color: #FF7F7F; font-weight: bold;">+59.7</span> | 2006/12 ~ 2026/10 |
+| [**2330**](../revenue-report/revenue-report-2330/) | 台積電 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+63.5</span> | 2006/12 ~ 2026/11 |
 | [**2332**](../revenue-report/revenue-report-2332/) | 友訊 | **240** | 2026/11 | <span style="color: #002818; font-weight: bold;">-6.68</span> | 2006/12 ~ 2026/11 |
 | [**2337**](../revenue-report/revenue-report-2337/) | 旺宏 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+226.5</span> | 2006/12 ~ 2026/11 |
 | [**2344**](../revenue-report/revenue-report-2344/) | 華邦電 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+253.7</span> | 2006/12 ~ 2026/11 |
@@ -104,9 +104,9 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 | [**2646**](../revenue-report/revenue-report-2646/) | 星宇航空 | **49** | 2026/07 | <span style="color: #FF6347; font-weight: bold;">+42.8</span> | 2022/07 ~ 2026/07 |
 | [**2851**](../revenue-report/revenue-report-2851/) | 中再保 | **239** | 2026/10 | <span style="color: #32CD32; font-weight: bold;">-47.9</span> | 2006/12 ~ 2026/10 |
 | [**2881**](../revenue-report/revenue-report-2881/) | 富邦金 | **239** | 2026/10 | <span style="color: #90EE90; font-weight: bold;">-83.4</span> | 2006/12 ~ 2026/10 |
-| [**2882**](../revenue-report/revenue-report-2882/) | 國泰金 | **239** | 2026/10 | <span style="color: #90EE90; font-weight: bold;">-61.4</span> | 2006/12 ~ 2026/10 |
+| [**2882**](../revenue-report/revenue-report-2882/) | 國泰金 | **240** | 2026/11 | <span style="color: #90EE90; font-weight: bold;">-73.8</span> | 2006/12 ~ 2026/11 |
 | [**2884**](../revenue-report/revenue-report-2884/) | 玉山金 | **239** | 2026/10 | <span style="color: #004225; font-weight: bold;">-16</span> | 2006/12 ~ 2026/10 |
-| [**2891**](../revenue-report/revenue-report-2891/) | 中信金 | **239** | 2026/10 | <span style="color: #228B22; font-weight: bold;">-35.4</span> | 2006/12 ~ 2026/10 |
+| [**2891**](../revenue-report/revenue-report-2891/) | 中信金 | **240** | 2026/11 | <span style="color: #228B22; font-weight: bold;">-37.8</span> | 2006/12 ~ 2026/11 |
 | [**3014**](../revenue-report/revenue-report-3014/) | 聯陽 | **240** | 2026/11 | <span style="color: #004225; font-weight: bold;">-13.6</span> | 2006/12 ~ 2026/11 |
 | [**3022**](../revenue-report/revenue-report-3022/) | 威強電 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+98.6</span> | 2006/12 ~ 2026/11 |
 | [**3026**](../revenue-report/revenue-report-3026/) | 禾伸堂 | **238** | 2026/11 | <span style="color: #DC143C; font-weight: bold;">+29.4</span> | 2006/12 ~ 2026/11 |
@@ -122,7 +122,7 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 | [**3293**](../revenue-report/revenue-report-3293/) | 鈊象 | **240** | 2026/11 | <span style="color: #DC143C; font-weight: bold;">+20.4</span> | 2006/12 ~ 2026/11 |
 | [**3356**](../revenue-report/revenue-report-3356/) | 奇偶 | **240** | 2026/11 | <span style="color: #FF4500; font-weight: bold;">+36.1</span> | 2006/12 ~ 2026/11 |
 | [**3443**](../revenue-report/revenue-report-3443/) | 創意 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+118.5</span> | 2006/12 ~ 2026/11 |
-| [**3467**](../revenue-report/revenue-report-3467/) | 台灣精材 | **40** | 2026/11 | N/A | 2023/08 ~ 2026/11 |
+| [**3467**](../revenue-report/revenue-report-3467/) | 台灣精材 | **40** | 2026/11 | <span style="color: #FF4500; font-weight: bold;">+39.7</span> | 2023/08 ~ 2026/11 |
 | [**3479**](../revenue-report/revenue-report-3479/) | 安勤 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+53.4</span> | 2006/12 ~ 2026/11 |
 | [**3558**](../revenue-report/revenue-report-3558/) | 神準 | **236** | 2026/11 | <span style="color: #FF6347; font-weight: bold;">+47.9</span> | 2007/04 ~ 2026/11 |
 | [**3653**](../revenue-report/revenue-report-3653/) | 健策 | **213** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+103.9</span> | 2008/10 ~ 2026/11 |
@@ -139,7 +139,7 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 | [**5347**](../revenue-report/revenue-report-5347/) | 世界 | **240** | 2026/11 | <span style="color: #FF6347; font-weight: bold;">+41.2</span> | 2006/12 ~ 2026/11 |
 | [**5434**](../revenue-report/revenue-report-5434/) | 崇越 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+50.1</span> | 2006/12 ~ 2026/11 |
 | [**5536**](../revenue-report/revenue-report-5536/) | 聖暉 | **207** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+134.1</span> | 2009/09 ~ 2026/11 |
-| [**5904**](../revenue-report/revenue-report-5904/) | 寶雅 | **240** | 2026/11 | N/A | 2006/12 ~ 2026/11 |
+| [**5904**](../revenue-report/revenue-report-5904/) | 寶雅 | **240** | 2026/11 | <span style="color: #8B0000; font-weight: bold;">+5.03</span> | 2006/12 ~ 2026/11 |
 | [**6035**](../revenue-report/revenue-report-6035/) | 悠遊卡 | **54** | 2026/11 | <span style="color: #8B0000; font-weight: bold;">+2.4</span> | 2022/06 ~ 2026/11 |
 | [**6123**](../revenue-report/revenue-report-6123/) | 上奇 | **240** | 2026/07 | <span style="color: #002818; font-weight: bold;">-1.28</span> | 2006/08 ~ 2026/07 |
 | [**6125**](../revenue-report/revenue-report-6125/) | 廣運 | **240** | 2026/11 | <span style="color: #8B0000; font-weight: bold;">+0.94</span> | 2006/12 ~ 2026/11 |
@@ -150,9 +150,9 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 | [**6245**](../revenue-report/revenue-report-6245/) | 立端 | **240** | 2026/07 | <span style="color: #FF7F7F; font-weight: bold;">+102.5</span> | 2006/08 ~ 2026/07 |
 | [**6285**](../revenue-report/revenue-report-6285/) | 啟碁 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+98.2</span> | 2006/12 ~ 2026/11 |
 | [**6414**](../revenue-report/revenue-report-6414/) | 樺漢 | **165** | 2026/07 | <span style="color: #FF7F7F; font-weight: bold;">+55.1</span> | 2012/11 ~ 2026/07 |
-| [**6425**](../revenue-report/revenue-report-6425/) | 易發 | **163** | 2026/11 | N/A | 2013/05 ~ 2026/11 |
+| [**6425**](../revenue-report/revenue-report-6425/) | 易發 | **163** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+423.7</span> | 2013/05 ~ 2026/11 |
 | [**6442**](../revenue-report/revenue-report-6442/) | 光聖 | **157** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+100.9</span> | 2013/11 ~ 2026/11 |
-| [**6462**](../revenue-report/revenue-report-6462/) | 神盾 | **152** | 2026/11 | N/A | 2014/04 ~ 2026/11 |
+| [**6462**](../revenue-report/revenue-report-6462/) | 神盾 | **152** | 2026/11 | <span style="color: #228B22; font-weight: bold;">-31.3</span> | 2014/04 ~ 2026/11 |
 | [**6506**](../revenue-report/revenue-report-6506/) | 雙邦 | **240** | 2026/11 | <span style="color: #FF4500; font-weight: bold;">+33</span> | 2006/12 ~ 2026/11 |
 | [**6510**](../revenue-report/revenue-report-6510/) | 精測 | **144** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+101</span> | 2014/10 ~ 2026/11 |
 | [**6526**](../revenue-report/revenue-report-6526/) | 達發 | **84** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+58.6</span> | 2015/04 ~ 2026/11 |
@@ -172,22 +172,22 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 | [**6850**](../revenue-report/revenue-report-6850/) | 光鼎生技 | **60** | 2026/07 | <span style="color: #FF4500; font-weight: bold;">+37.6</span> | 2021/08 ~ 2026/07 |
 | [**6902**](../revenue-report/revenue-report-6902/) | GOGOLOOK | **40** | 2026/07 | <span style="color: #FF4500; font-weight: bold;">+30.8</span> | 2023/04 ~ 2026/07 |
 | [**6918**](../revenue-report/revenue-report-6918/) | 愛派司 | **48** | 2026/07 | <span style="color: #DC143C; font-weight: bold;">+20.1</span> | 2022/08 ~ 2026/07 |
-| [**6925**](../revenue-report/revenue-report-6925/) | 意藍 | **50** | 2026/11 | N/A | 2022/10 ~ 2026/11 |
+| [**6925**](../revenue-report/revenue-report-6925/) | 意藍 | **50** | 2026/11 | <span style="color: #004225; font-weight: bold;">-10.3</span> | 2022/10 ~ 2026/11 |
 | [**6962**](../revenue-report/revenue-report-6962/) | 奕力-KY | **27** | 2026/11 | <span style="color: #B22222; font-weight: bold;">+18</span> | 2024/09 ~ 2026/11 |
 | [**6996**](../revenue-report/revenue-report-6996/) | 力領科技 | **40** | 2026/11 | <span style="color: #8B0000; font-weight: bold;">+8.95</span> | 2023/08 ~ 2026/11 |
-| [**6997**](../revenue-report/revenue-report-6997/) | 博弘 | **40** | 2026/11 | N/A | 2023/08 ~ 2026/11 |
+| [**6997**](../revenue-report/revenue-report-6997/) | 博弘 | **40** | 2026/11 | <span style="color: #B22222; font-weight: bold;">+14.7</span> | 2023/08 ~ 2026/11 |
 | [**7547**](../revenue-report/revenue-report-7547/) | 碩網 | **78** | 2026/11 | <span style="color: #002818; font-weight: bold;">-4.56</span> | 2020/06 ~ 2026/11 |
 | [**7703**](../revenue-report/revenue-report-7703/) | 銳澤 | **39** | 2026/11 | <span style="color: #FF6347; font-weight: bold;">+47.6</span> | 2023/09 ~ 2026/11 |
 | [**7704**](../revenue-report/revenue-report-7704/) | 明遠精密 | **39** | 2026/11 | <span style="color: #FF4500; font-weight: bold;">+30.2</span> | 2023/09 ~ 2026/11 |
 | [**7705**](../revenue-report/revenue-report-7705/) | 三商餐飲 | **35** | 2026/07 | <span style="color: #002818; font-weight: bold;">-4.65</span> | 2023/09 ~ 2026/07 |
 | [**7708**](../revenue-report/revenue-report-7708/) | 全家餐飲 | **35** | 2026/07 | <span style="color: #8B0000; font-weight: bold;">+9.38</span> | 2023/09 ~ 2026/07 |
 | [**7709**](../revenue-report/revenue-report-7709/) | 榮田 | **39** | 2026/11 | <span style="color: #FF4500; font-weight: bold;">+31.7</span> | 2023/09 ~ 2026/11 |
-| [**7712**](../revenue-report/revenue-report-7712/) | 博盛半導體 | **37** | 2026/11 | N/A | 2023/11 ~ 2026/11 |
+| [**7712**](../revenue-report/revenue-report-7712/) | 博盛半導體 | **37** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+99.4</span> | 2023/11 ~ 2026/11 |
 | [**7713**](../revenue-report/revenue-report-7713/) | 威力德生醫 | **34** | 2026/07 | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | 2023/10 ~ 2026/07 |
 | [**7722**](../revenue-report/revenue-report-7722/) | LINEPAY | **37** | 2026/11 | <span style="color: #8B0000; font-weight: bold;">+0.79</span> | 2023/11 ~ 2026/11 |
 | [**7728**](../revenue-report/revenue-report-7728/) | 光焱科技 | **37** | 2026/11 | <span style="color: #DC143C; font-weight: bold;">+27.3</span> | 2023/11 ~ 2026/11 |
 | [**7732**](../revenue-report/revenue-report-7732/) | 金興精密 | **36** | 2026/11 | <span style="color: #8B0000; font-weight: bold;">+3.07</span> | 2023/12 ~ 2026/11 |
-| [**7734**](../revenue-report/revenue-report-7734/) | 印能科技 | **36** | 2026/11 | N/A | 2023/12 ~ 2026/11 |
+| [**7734**](../revenue-report/revenue-report-7734/) | 印能科技 | **36** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+257.8</span> | 2023/12 ~ 2026/11 |
 | [**7736**](../revenue-report/revenue-report-7736/) | 虎山 | **35** | 2026/11 | <span style="color: #B22222; font-weight: bold;">+12.5</span> | 2024/01 ~ 2026/11 |
 | [**7737**](../revenue-report/revenue-report-7737/) | 凱鈿 | **19** | 2026/07 | <span style="color: #8B0000; font-weight: bold;">+1.29</span> | 2025/01 ~ 2026/07 |
 | [**7747**](../revenue-report/revenue-report-7747/) | 昕奇雲端 | **31** | 2026/11 | <span style="color: #DC143C; font-weight: bold;">+24.6</span> | 2024/05 ~ 2026/11 |
@@ -198,7 +198,7 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 | [**7805**](../revenue-report/revenue-report-7805/) | 威聯通 | **25** | 2026/11 | <span style="color: #FF4500; font-weight: bold;">+32.2</span> | 2024/11 ~ 2026/11 |
 | [**8016**](../revenue-report/revenue-report-8016/) | 矽創 | **240** | 2026/11 | <span style="color: #DC143C; font-weight: bold;">+24.9</span> | 2006/12 ~ 2026/11 |
 | [**8045**](../revenue-report/revenue-report-8045/) | 達運光電 | **237** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+225.7</span> | 2006/12 ~ 2026/11 |
-| [**8050**](../revenue-report/revenue-report-8050/) | 廣積 | **240** | 2026/11 | N/A | 2006/12 ~ 2026/11 |
+| [**8050**](../revenue-report/revenue-report-8050/) | 廣積 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+235.3</span> | 2006/12 ~ 2026/11 |
 | [**8234**](../revenue-report/revenue-report-8234/) | 新漢 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+95.5</span> | 2006/12 ~ 2026/11 |
 | [**8272**](../revenue-report/revenue-report-8272/) | 全景軟體 | **57** | 2026/11 | <span style="color: #002818; font-weight: bold;">-3.21</span> | 2006/12 ~ 2026/11 |
 | [**8299**](../revenue-report/revenue-report-8299/) | 群聯 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+330.3</span> | 2006/12 ~ 2026/11 |
@@ -260,13 +260,13 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 ## :material-chart-timeline-variant: 趨勢分析
 
 !!! success "正向指標"
-    - **79.9%** 的股票呈現正成長
-    - 共有 **111** 檔股票營收增長
+    - **84.9%** 的股票呈現正成長
+    - 共有 **118** 檔股票營收增長
     - 反映整體市場樂觀氣氛
 
 !!! note "市場概況"
-    - **20.1%** 的股票出現負成長
-    - 共有 **28** 檔股票營收下滑
+    - **15.1%** 的股票出現負成長
+    - 共有 **21** 檔股票營收下滑
     - 建議關注產業別和個股基本面
 
 ---
@@ -275,7 +275,7 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-**產生時間**: 2026-12-14 14:39:46 CST  
+**產生時間**: 2026-12-15 20:41:14 CST  
 **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 **報告版本**: Material for MkDocs 增強版 with EPS/P-E Integration (Asymmetric Statistics)  
 **處理模式**: 完整資料模式

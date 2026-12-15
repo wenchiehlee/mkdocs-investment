@@ -2,7 +2,7 @@
 title: "6763 綠界科技 - 本益比與未來報酬率分析 (互動式)"
 authors:
   - Stock Analysis System
-date: "2026-12-14"
+date: "2026-12-15"
 categories:
   - 市場分析
   - 估值分析
@@ -23,7 +23,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
     - **產業別**: 數位雲端
     - **報告類型**: 互動式多期間分析
     - **可選期間**: 3個月, 6個月, 1年, 2年, 3年, 4年
-    - **報告生成時間**: 2026-12-14 06:44:22 CST
+    - **報告生成時間**: 2026-12-15 12:47:11 CST
 
 ## 📈 互動式圖表
 
@@ -472,7 +472,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "3個月",
         "start_date": "2026-03-16",
         "pe_ratio": 46.15,
-        "forward_return": -14.78,
+        "forward_return": -10.02,
         "start_price": 46.15,
         "start_year": 2026
       },
@@ -481,7 +481,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "3個月",
         "start_date": "2026-04-15",
         "pe_ratio": 46.4,
-        "forward_return": -30.49,
+        "forward_return": -25.25,
         "start_price": 47.9,
         "start_year": 2026
       },
@@ -490,7 +490,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "3個月",
         "start_date": "2026-05-16",
         "pe_ratio": 42.6,
-        "forward_return": 12.48,
+        "forward_return": 20.71,
         "start_price": 43.25,
         "start_year": 2026
       },
@@ -499,7 +499,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "3個月",
         "start_date": "2026-06-15",
         "pe_ratio": 42.75,
-        "forward_return": -23.87,
+        "forward_return": -18.26,
         "start_price": 47.45,
         "start_year": 2026
       },
@@ -922,7 +922,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "6個月",
         "start_date": "2025-12-16",
         "pe_ratio": 56.3,
-        "forward_return": -37.55,
+        "forward_return": -35.57,
         "start_price": 57.5,
         "start_year": 2025
       },
@@ -931,7 +931,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "6個月",
         "start_date": "2026-01-16",
         "pe_ratio": 52.6,
-        "forward_return": -32.09,
+        "forward_return": -29.56,
         "start_price": 53.0,
         "start_year": 2026
       },
@@ -940,7 +940,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "6個月",
         "start_date": "2026-02-14",
         "pe_ratio": 51.2,
-        "forward_return": -29.96,
+        "forward_return": -27.41,
         "start_price": 53.2,
         "start_year": 2026
       },
@@ -949,7 +949,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "6個月",
         "start_date": "2026-03-16",
         "pe_ratio": 46.15,
-        "forward_return": -5.84,
+        "forward_return": -2.94,
         "start_price": 46.15,
         "start_year": 2026
       },
@@ -958,7 +958,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "6個月",
         "start_date": "2026-04-15",
         "pe_ratio": 46.4,
-        "forward_return": -13.47,
+        "forward_return": -10.34,
         "start_price": 47.9,
         "start_year": 2026
       },
@@ -1327,7 +1327,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "1年",
         "start_date": "2025-07-16",
         "pe_ratio": 60.3,
-        "forward_return": -27.58,
+        "forward_return": -26.26,
         "start_price": 60.4,
         "start_year": 2025
       },
@@ -1336,7 +1336,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "1年",
         "start_date": "2025-08-16",
         "pe_ratio": 58.3,
-        "forward_return": -27.1,
+        "forward_return": -25.79,
         "start_price": 61.1,
         "start_year": 2025
       },
@@ -1345,7 +1345,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "1年",
         "start_date": "2025-09-15",
         "pe_ratio": 56.0,
-        "forward_return": -23.37,
+        "forward_return": -21.99,
         "start_price": 57.8,
         "start_year": 2025
       },
@@ -1354,7 +1354,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "1年",
         "start_date": "2025-10-16",
         "pe_ratio": 57.6,
-        "forward_return": -25.27,
+        "forward_return": -23.92,
         "start_price": 59.6,
         "start_year": 2025
       },
@@ -1615,7 +1615,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "2年",
         "start_date": "2024-07-16",
         "pe_ratio": 408.5,
-        "forward_return": -66.87,
+        "forward_return": -66.58,
         "start_price": 412.5,
         "start_year": 2024
       },
@@ -1624,7 +1624,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "2年",
         "start_date": "2024-08-16",
         "pe_ratio": 365.0,
-        "forward_return": -69.37,
+        "forward_return": -69.1,
         "start_price": 491.0,
         "start_year": 2024
       },
@@ -1633,7 +1633,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "2年",
         "start_date": "2024-09-15",
         "pe_ratio": 41.05,
-        "forward_return": 2.72,
+        "forward_return": 3.62,
         "start_price": 43.5,
         "start_year": 2024
       },
@@ -1642,7 +1642,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "2年",
         "start_date": "2024-10-16",
         "pe_ratio": 41.75,
-        "forward_return": -24.99,
+        "forward_return": -24.35,
         "start_price": 82.0,
         "start_year": 2024
       },
@@ -1795,7 +1795,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "3年",
         "start_date": "2023-07-16",
         "pe_ratio": 450.0,
-        "forward_return": -48.86,
+        "forward_return": -48.65,
         "start_price": 475.5,
         "start_year": 2023
       },
@@ -1804,7 +1804,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "3年",
         "start_date": "2023-08-16",
         "pe_ratio": 408.0,
-        "forward_return": -46.05,
+        "forward_return": -45.83,
         "start_price": 410.0,
         "start_year": 2023
       },
@@ -1813,7 +1813,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "3年",
         "start_date": "2023-09-15",
         "pe_ratio": 409.5,
-        "forward_return": -46.64,
+        "forward_return": -46.42,
         "start_price": 422.0,
         "start_year": 2023
       },
@@ -1822,7 +1822,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "3年",
         "start_date": "2023-10-16",
         "pe_ratio": 382.5,
-        "forward_return": -45.12,
+        "forward_return": -44.89,
         "start_price": 389.5,
         "start_year": 2023
       },
@@ -1867,7 +1867,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "4年",
         "start_date": "2022-07-16",
         "pe_ratio": 401.5,
-        "forward_return": -33.62,
+        "forward_return": -33.45,
         "start_price": 405.0,
         "start_year": 2022
       },
@@ -1876,7 +1876,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "4年",
         "start_date": "2022-08-16",
         "pe_ratio": 391.5,
-        "forward_return": -36.8,
+        "forward_return": -36.64,
         "start_price": 498.0,
         "start_year": 2022
       },
@@ -1885,7 +1885,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "4年",
         "start_date": "2022-09-15",
         "pe_ratio": 368.5,
-        "forward_return": -32.12,
+        "forward_return": -31.95,
         "start_price": 373.0,
         "start_year": 2022
       },
@@ -1894,7 +1894,7 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
         "horizon_label": "4年",
         "start_date": "2022-10-16",
         "pe_ratio": 330.0,
-        "forward_return": -30.95,
+        "forward_return": -30.78,
         "start_price": 349.5,
         "start_year": 2022
       }
@@ -2889,12 +2889,12 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
 
 | 期間 | 平均PE | 平均報酬 | R² | 最佳買點 | 最差買點 |
 |:---:|:---:|:---:|:---:|:---|:---|
-| 3個月 | 263.6 | -2.6% | 0.003 | 2024-09 (+291.1%) | 2024-06 (-100.0%) |
-| 6個月 | 276.9 | -16.6% | 0.010 | 2022-10 (+95.7%) | 2024-08 (-97.6%) |
-| 1年 | 307.6 | -26.8% | 0.034 | 2024-09 (+36.6%) | 2024-08 (-87.2%) |
-| 2年 | 401.6 | -44.6% | 0.026 | 2022-07 (+4.9%) | 2024-08 (-69.4%) |
-| 3年 | 437.2 | -42.8% | 0.376 | 2022-10 (-35.3%) | 2023-07 (-48.9%) |
-| 4年 | 451.3 | -34.8% | 0.714 | 2022-10 (-30.9%) | 2022-03 (-40.4%) |
+| 3個月 | 263.6 | -2.1% | 0.004 | 2024-09 (+291.1%) | 2024-06 (-100.0%) |
+| 6個月 | 276.9 | -16.3% | 0.011 | 2022-10 (+95.7%) | 2024-08 (-97.6%) |
+| 1年 | 307.6 | -26.6% | 0.036 | 2024-09 (+36.6%) | 2024-08 (-87.2%) |
+| 2年 | 401.6 | -44.5% | 0.029 | 2022-07 (+4.9%) | 2024-08 (-69.1%) |
+| 3年 | 437.2 | -42.8% | 0.388 | 2022-10 (-35.3%) | 2023-07 (-48.6%) |
+| 4年 | 451.3 | -34.8% | 0.728 | 2022-10 (-30.8%) | 2022-03 (-40.4%) |
 
 
 ## 🎯 使用說明
@@ -2913,4 +2913,4 @@ description: "6763 綠界科技 (數位雲端) 本益比與未來報酬率關係
 ---
 
 *本報告由 Stock Analysis System v1.9.0 自動生成*
-*數據更新時間: 2026-12-14 06:44:22 CST*
+*數據更新時間: 2026-12-15 12:47:11 CST*
