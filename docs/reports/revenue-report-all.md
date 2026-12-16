@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-15
+date: 2026-12-17
 categories:
   - 股票
   - 月營收
@@ -23,7 +23,7 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 # :bar_chart: 月營收總覽 - 所有股票
 
 !!! info "報告概覽"
-    **:calendar: 產生時間**: 2026-12-15 20:41:14 CST  
+    **:calendar: 產生時間**: 2026-12-17 07:30:18 CST  
     **:building_construction: 分析股票總數**: 139 檔  
     **:chart_with_upwards_trend: 報告類型**: 各股完整歷史資料  
     **:file_folder: 資料來源**: raw_revenue.csv + raw_monthly_flow.csv
@@ -102,10 +102,10 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 | [**2480**](../revenue-report/revenue-report-2480/) | 敦陽科 | **240** | 2026/11 | <span style="color: #FF6347; font-weight: bold;">+41.5</span> | 2006/12 ~ 2026/11 |
 | [**2603**](../revenue-report/revenue-report-2603/) | 長榮 | **239** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+83.6</span> | 2007/01 ~ 2026/11 |
 | [**2646**](../revenue-report/revenue-report-2646/) | 星宇航空 | **49** | 2026/07 | <span style="color: #FF6347; font-weight: bold;">+42.8</span> | 2022/07 ~ 2026/07 |
-| [**2851**](../revenue-report/revenue-report-2851/) | 中再保 | **239** | 2026/10 | <span style="color: #32CD32; font-weight: bold;">-47.9</span> | 2006/12 ~ 2026/10 |
-| [**2881**](../revenue-report/revenue-report-2881/) | 富邦金 | **239** | 2026/10 | <span style="color: #90EE90; font-weight: bold;">-83.4</span> | 2006/12 ~ 2026/10 |
+| [**2851**](../revenue-report/revenue-report-2851/) | 中再保 | **240** | 2026/11 | <span style="color: #006400; font-weight: bold;">-29</span> | 2006/12 ~ 2026/11 |
+| [**2881**](../revenue-report/revenue-report-2881/) | 富邦金 | **240** | 2026/11 | <span style="color: #90EE90; font-weight: bold;">-71</span> | 2006/12 ~ 2026/11 |
 | [**2882**](../revenue-report/revenue-report-2882/) | 國泰金 | **240** | 2026/11 | <span style="color: #90EE90; font-weight: bold;">-73.8</span> | 2006/12 ~ 2026/11 |
-| [**2884**](../revenue-report/revenue-report-2884/) | 玉山金 | **239** | 2026/10 | <span style="color: #004225; font-weight: bold;">-16</span> | 2006/12 ~ 2026/10 |
+| [**2884**](../revenue-report/revenue-report-2884/) | 玉山金 | **240** | 2026/11 | <span style="color: #228B22; font-weight: bold;">-39.4</span> | 2006/12 ~ 2026/11 |
 | [**2891**](../revenue-report/revenue-report-2891/) | 中信金 | **240** | 2026/11 | <span style="color: #228B22; font-weight: bold;">-37.8</span> | 2006/12 ~ 2026/11 |
 | [**3014**](../revenue-report/revenue-report-3014/) | 聯陽 | **240** | 2026/11 | <span style="color: #004225; font-weight: bold;">-13.6</span> | 2006/12 ~ 2026/11 |
 | [**3022**](../revenue-report/revenue-report-3022/) | 威強電 | **240** | 2026/11 | <span style="color: #FF7F7F; font-weight: bold;">+98.6</span> | 2006/12 ~ 2026/11 |
@@ -275,7 +275,7 @@ description: 月營收總覽 - 所有 139 檔股票 - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-**產生時間**: 2026-12-15 20:41:14 CST  
+**產生時間**: 2026-12-17 07:30:18 CST  
 **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 **報告版本**: Material for MkDocs 增強版 with EPS/P-E Integration (Asymmetric Statistics)  
 **處理模式**: 完整資料模式
