@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-16
+date: 2026-12-20
 categories:
   - 股票
   - ROE/ROA
@@ -37,4 +37,4 @@ description: ROA/ROE 報告 威力德生醫 (7713) - 資料不足
 
 ---
 *本報告由 Stock Analysis System 自動生成*
-*產生時間：2026-12-16 23:32:17 CST*
+*產生時間：2026-12-20 20:28:59 CST*
