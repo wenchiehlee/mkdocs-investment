@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-20
+date: 2026-12-22
 categories:
   - 股票
   - ROE/ROA
@@ -37,4 +37,4 @@ description: ROA/ROE 報告 宏碁 (2353) - 資料不足
 
 ---
 *本報告由 Stock Analysis System 自動生成*
-*產生時間：2026-12-20 20:28:55 CST*
+*產生時間：2026-12-22 21:32:26 CST*
