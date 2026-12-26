@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-25
+date: 2026-12-26
 categories:
   - 股票
   - ROE/ROA
@@ -37,4 +37,4 @@ description: ROA/ROE 報告 凱鈿 (7737) - 資料不足
 
 ---
 *本報告由 Stock Analysis System 自動生成*
-*產生時間：2026-12-25 21:04:46 CST*
+*產生時間：2026-12-26 20:11:25 CST*
