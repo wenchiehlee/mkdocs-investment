@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-28
+date: 2026-12-30
 categories:
   - 股票
   - 融資餘額
@@ -19,7 +19,7 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 # 📈 融資餘額總覽 - 所有股票
 
 !!! info "報告概覽"
-    **:calendar: 產生時間**: 2026-12-28 04:57:49 CST  
+    **:calendar: 產生時間**: 2026-12-30 06:44:55 CST  
     **:building_construction: 分析股票總數**: 142 檔  
     **:chart_with_upwards_trend: 報告類型**: 融資餘額總覽  
     **:file_folder: 資料來源**: Stage 1 raw_margin_daily.csv + raw_margin_weekly.csv + raw_margin_monthly.csv
@@ -47,26 +47,26 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**0000**](../margin_daily-report/margin_daily-report-0000/)</td>
 <td>台灣加權指數</td>
-<td>4203.9</td>
+<td>4185.2</td>
 <td>-2.27%</td>
 <td>-0.81%</td>
-<td>38040.02</td>
-<td>110.51 兆元</td>
-<td>0.38%</td>
+<td>38774.44</td>
+<td>138.44 兆元</td>
+<td>0.30%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**0050**](../margin_daily-report/margin_daily-report-0050/)</td>
 <td>元大台灣50</td>
-<td>45.5</td>
+<td>45.7</td>
 <td>-14.11%</td>
 <td>+5.65%</td>
-<td>89.25</td>
+<td>90.80</td>
 <td>2.30 兆元</td>
 <td>0.20%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**0052**](../margin_daily-report/margin_daily-report-0052/)</td>
@@ -74,47 +74,47 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>4.7</td>
 <td>-20.92%</td>
 <td>+1.39%</td>
-<td>52.20</td>
+<td>53.25</td>
 <td>1581.0 億元</td>
 <td>0.29%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2301**](../margin_daily-report/margin_daily-report-2301/)</td>
 <td>光寶科</td>
-<td>20.2</td>
+<td>20.4</td>
 <td>+13.12%</td>
 <td>+8.39%</td>
-<td>215.00</td>
+<td>230.00</td>
 <td>6334.6 億元</td>
 <td>0.32%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2303**](../margin_daily-report/margin_daily-report-2303/)</td>
 <td>聯電</td>
-<td>88.2</td>
+<td>89.5</td>
 <td>-8.01%</td>
 <td>-0.38%</td>
-<td>82.30</td>
+<td>84.80</td>
 <td>1.45 兆元</td>
-<td>0.61%</td>
+<td>0.62%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2308**](../margin_daily-report/margin_daily-report-2308/)</td>
 <td>台達電</td>
-<td>89.9</td>
+<td>96.6</td>
 <td>-14.85%</td>
 <td>+1.52%</td>
-<td>1035.00</td>
+<td>1100.00</td>
 <td>4.58 兆元</td>
-<td>0.20%</td>
+<td>0.21%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2317**](../margin_daily-report/margin_daily-report-2317/)</td>
@@ -122,35 +122,35 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>94.7</td>
 <td>-8.92%</td>
 <td>+2.24%</td>
-<td>225.00</td>
+<td>229.00</td>
 <td>3.44 兆元</td>
 <td>0.28%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2324**](../margin_daily-report/margin_daily-report-2324/)</td>
 <td>仁寶</td>
-<td>12.1</td>
+<td>12.4</td>
 <td>+3.72%</td>
 <td>+8.02%</td>
-<td>26.00</td>
+<td>26.75</td>
 <td>1732.0 億元</td>
-<td>0.70%</td>
+<td>0.72%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2330**](../margin_daily-report/margin_daily-report-2330/)</td>
 <td>台積電</td>
-<td>584.5</td>
+<td>582.9</td>
 <td>-4.89%</td>
 <td>+6.52%</td>
-<td>2120.00</td>
+<td>2140.00</td>
 <td>60.94 兆元</td>
 <td>0.10%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2332**](../margin_daily-report/margin_daily-report-2332/)</td>
@@ -160,57 +160,57 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>+16.42%</td>
 <td>19.70</td>
 <td>124.7 億元</td>
-<td>2.82%</td>
+<td>2.83%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2337**](../margin_daily-report/margin_daily-report-2337/)</td>
 <td>旺宏</td>
-<td>44.1</td>
+<td>45.0</td>
 <td>-1.95%</td>
 <td>+5.75%</td>
-<td>59.40</td>
+<td>60.60</td>
 <td>2357.8 億元</td>
-<td>1.87%</td>
+<td>1.91%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2344**](../margin_daily-report/margin_daily-report-2344/)</td>
 <td>華邦電</td>
-<td>78.9</td>
+<td>81.6</td>
 <td>+2.17%</td>
 <td>+1.35%</td>
-<td>98.10</td>
+<td>101.50</td>
 <td>7560.0 億元</td>
-<td>1.04%</td>
+<td>1.08%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2345**](../margin_daily-report/margin_daily-report-2345/)</td>
 <td>智邦</td>
-<td>34.2</td>
+<td>37.0</td>
 <td>-21.76%</td>
 <td>+14.08%</td>
-<td>1590.00</td>
+<td>1710.00</td>
 <td>1.19 兆元</td>
-<td>0.29%</td>
-<td>🟢</td>
-<td>2026-12-24</td>
+<td>0.31%</td>
+<td>🟡</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2347**](../margin_daily-report/margin_daily-report-2347/)</td>
 <td>聯強</td>
-<td>0.9</td>
+<td>1.0</td>
 <td>+8.40%</td>
 <td>-6.57%</td>
-<td>73.90</td>
+<td>74.10</td>
 <td>1439.4 億元</td>
-<td>0.06%</td>
+<td>0.07%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2353**](../margin_daily-report/margin_daily-report-2353/)</td>
@@ -227,134 +227,134 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**2354**](../margin_daily-report/margin_daily-report-2354/)</td>
 <td>鴻準</td>
-<td>9.2</td>
+<td>9.3</td>
 <td>-4.56%</td>
 <td>+1.05%</td>
-<td>47.30</td>
+<td>48.05</td>
 <td>860.0 億元</td>
-<td>1.07%</td>
+<td>1.08%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2356**](../margin_daily-report/margin_daily-report-2356/)</td>
 <td>英業達</td>
-<td>8.0</td>
+<td>8.3</td>
 <td>-13.12%</td>
 <td>-0.79%</td>
-<td>40.00</td>
+<td>41.50</td>
 <td>2339.0 億元</td>
-<td>0.34%</td>
+<td>0.36%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2357**](../margin_daily-report/margin_daily-report-2357/)</td>
 <td>華碩</td>
-<td>9.4</td>
+<td>9.1</td>
 <td>-6.28%</td>
 <td>+2.78%</td>
-<td>785.00</td>
+<td>808.00</td>
 <td>6870.5 億元</td>
-<td>0.14%</td>
+<td>0.13%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2359**](../margin_daily-report/margin_daily-report-2359/)</td>
 <td>所羅門</td>
-<td>6.6</td>
+<td>7.7</td>
 <td>+168.24%</td>
 <td>+55.83%</td>
-<td>122.00</td>
+<td>125.00</td>
 <td>276.1 億元</td>
-<td>2.38%</td>
+<td>2.79%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2360**](../margin_daily-report/margin_daily-report-2360/)</td>
 <td>致茂</td>
-<td>8.8</td>
+<td>9.3</td>
 <td>-16.79%</td>
 <td>-5.96%</td>
-<td>894.00</td>
+<td>934.00</td>
 <td>9015.2 億元</td>
 <td>0.10%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2376**](../margin_daily-report/margin_daily-report-2376/)</td>
 <td>技嘉</td>
-<td>15.3</td>
+<td>16.6</td>
 <td>-4.65%</td>
 <td>+8.22%</td>
-<td>241.00</td>
+<td>260.00</td>
 <td>2334.6 億元</td>
-<td>0.65%</td>
+<td>0.71%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2377**](../margin_daily-report/margin_daily-report-2377/)</td>
 <td>微星</td>
-<td>12.2</td>
+<td>12.3</td>
 <td>-5.35%</td>
 <td>+1.58%</td>
-<td>128.00</td>
+<td>127.50</td>
 <td>1237.7 億元</td>
-<td>0.99%</td>
+<td>1.00%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2379**](../margin_daily-report/margin_daily-report-2379/)</td>
 <td>瑞昱</td>
-<td>23.6</td>
+<td>30.0</td>
 <td>+65.92%</td>
 <td>+61.14%</td>
-<td>830.00</td>
+<td>910.00</td>
 <td>3804.5 億元</td>
-<td>0.62%</td>
+<td>0.79%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2382**](../margin_daily-report/margin_daily-report-2382/)</td>
 <td>廣達</td>
-<td>33.0</td>
+<td>32.5</td>
 <td>-9.56%</td>
 <td>-0.65%</td>
-<td>296.00</td>
+<td>292.00</td>
 <td>1.36 兆元</td>
 <td>0.24%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2383**](../margin_daily-report/margin_daily-report-2383/)</td>
 <td>台光電</td>
-<td>79.0</td>
+<td>85.8</td>
 <td>-32.84%</td>
 <td>-7.45%</td>
-<td>3250.00</td>
+<td>3465.00</td>
 <td>2.11 兆元</td>
-<td>0.37%</td>
+<td>0.41%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2395**](../margin_daily-report/margin_daily-report-2395/)</td>
 <td>研華</td>
-<td>18.4</td>
+<td>18.5</td>
 <td>+224.13%</td>
 <td>+192.74%</td>
-<td>807.00</td>
+<td>838.00</td>
 <td>6025.7 億元</td>
 <td>0.31%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2405**](../margin_daily-report/margin_daily-report-2405/)</td>
@@ -362,47 +362,47 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.9</td>
 <td>+23.18%</td>
 <td>+17.04%</td>
-<td>14.30</td>
+<td>14.65</td>
 <td>52.9 億元</td>
-<td>1.71%</td>
+<td>1.73%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2408**](../margin_daily-report/margin_daily-report-2408/)</td>
 <td>南亞科</td>
-<td>112.8</td>
+<td>116.7</td>
 <td>-6.55%</td>
 <td>-0.97%</td>
-<td>270.00</td>
+<td>287.50</td>
 <td>1.49 兆元</td>
-<td>0.76%</td>
+<td>0.78%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2412**](../margin_daily-report/margin_daily-report-2412/)</td>
 <td>中華電</td>
-<td>1.5</td>
+<td>1.2</td>
 <td>-35.00%</td>
 <td>+20.36%</td>
-<td>170.00</td>
+<td>172.00</td>
 <td>1.06 兆元</td>
 <td>0.01%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2449**](../margin_daily-report/margin_daily-report-2449/)</td>
 <td>京元電子</td>
-<td>31.7</td>
+<td>33.3</td>
 <td>-17.13%</td>
 <td>-1.07%</td>
-<td>162.00</td>
+<td>171.00</td>
 <td>3017.1 億元</td>
-<td>1.05%</td>
+<td>1.10%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2450**](../margin_daily-report/margin_daily-report-2450/)</td>
@@ -410,47 +410,47 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+0.80%</td>
 <td>+0.94%</td>
-<td>26.90</td>
+<td>26.95</td>
 <td>72.4 億元</td>
 <td>0.01%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2451**](../margin_daily-report/margin_daily-report-2451/)</td>
 <td>創見</td>
-<td>8.3</td>
+<td>8.1</td>
 <td>-6.44%</td>
 <td>+4.96%</td>
-<td>297.50</td>
+<td>301.50</td>
 <td>1212.1 億元</td>
-<td>0.69%</td>
+<td>0.67%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2454**](../margin_daily-report/margin_daily-report-2454/)</td>
 <td>聯發科</td>
-<td>374.7</td>
+<td>384.5</td>
 <td>-8.98%</td>
 <td>-2.94%</td>
-<td>3515.00</td>
+<td>3675.00</td>
 <td>6.17 兆元</td>
-<td>0.61%</td>
+<td>0.62%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2458**](../margin_daily-report/margin_daily-report-2458/)</td>
 <td>義隆</td>
-<td>4.5</td>
+<td>4.0</td>
 <td>+21.53%</td>
 <td>+26.17%</td>
-<td>105.50</td>
+<td>99.40</td>
 <td>442.1 億元</td>
-<td>1.01%</td>
-<td>🔴</td>
-<td>2026-12-24</td>
+<td>0.90%</td>
+<td>🟠</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2474**](../margin_daily-report/margin_daily-report-2474/)</td>
@@ -460,9 +460,9 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>+5.61%</td>
 <td>200.50</td>
 <td>1099.2 億元</td>
-<td>0.72%</td>
+<td>0.71%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2480**](../margin_daily-report/margin_daily-report-2480/)</td>
@@ -470,11 +470,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>1.9</td>
 <td>+137.89%</td>
 <td>+21.96%</td>
-<td>203.00</td>
+<td>211.50</td>
 <td>168.6 億元</td>
-<td>1.12%</td>
+<td>1.15%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2603**](../margin_daily-report/margin_daily-report-2603/)</td>
@@ -482,11 +482,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>14.8</td>
 <td>-9.38%</td>
 <td>+6.38%</td>
-<td>256.00</td>
+<td>261.00</td>
 <td>5206.9 億元</td>
-<td>0.29%</td>
+<td>0.28%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2646**](../margin_daily-report/margin_daily-report-2646/)</td>
@@ -503,14 +503,14 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**2851**](../margin_daily-report/margin_daily-report-2851/)</td>
 <td>中再保</td>
-<td>0.7</td>
+<td>0.8</td>
 <td>-60.89%</td>
 <td>-50.67%</td>
-<td>46.10</td>
+<td>49.50</td>
 <td>321.8 億元</td>
-<td>0.21%</td>
+<td>0.24%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2881**](../margin_daily-report/margin_daily-report-2881/)</td>
@@ -518,131 +518,131 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>6.7</td>
 <td>-11.25%</td>
 <td>-8.59%</td>
-<td>124.50</td>
+<td>126.50</td>
 <td>1.80 兆元</td>
 <td>0.04%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2882**](../margin_daily-report/margin_daily-report-2882/)</td>
 <td>國泰金</td>
-<td>4.5</td>
+<td>4.4</td>
 <td>+9.67%</td>
 <td>+0.63%</td>
-<td>95.50</td>
+<td>94.30</td>
 <td>1.44 兆元</td>
 <td>0.03%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2884**](../margin_daily-report/margin_daily-report-2884/)</td>
 <td>玉山金</td>
-<td>5.2</td>
+<td>5.1</td>
 <td>+15.47%</td>
 <td>-3.44%</td>
-<td>36.70</td>
+<td>36.20</td>
 <td>6120.6 億元</td>
 <td>0.08%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**2891**](../margin_daily-report/margin_daily-report-2891/)</td>
 <td>中信金</td>
-<td>4.1</td>
+<td>4.0</td>
 <td>+75.06%</td>
 <td>+49.55%</td>
-<td>56.40</td>
+<td>57.40</td>
 <td>1.28 兆元</td>
 <td>0.03%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3014**](../margin_daily-report/margin_daily-report-3014/)</td>
 <td>聯陽</td>
-<td>2.4</td>
+<td>2.6</td>
 <td>-15.82%</td>
 <td>-7.87%</td>
-<td>123.50</td>
+<td>135.00</td>
 <td>218.2 億元</td>
-<td>1.11%</td>
+<td>1.20%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3022**](../margin_daily-report/margin_daily-report-3022/)</td>
 <td>威強電</td>
-<td>4.9</td>
+<td>6.1</td>
 <td>+47.57%</td>
 <td>+24.12%</td>
-<td>94.20</td>
+<td>102.50</td>
 <td>162.3 億元</td>
-<td>3.02%</td>
+<td>3.75%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3026**](../margin_daily-report/margin_daily-report-3026/)</td>
 <td>禾伸堂</td>
-<td>20.1</td>
+<td>20.9</td>
 <td>-3.23%</td>
 <td>-8.92%</td>
-<td>313.00</td>
+<td>325.00</td>
 <td>1144.6 億元</td>
-<td>1.75%</td>
+<td>1.82%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3029**](../margin_daily-report/margin_daily-report-3029/)</td>
 <td>零壹</td>
-<td>7.6</td>
+<td>7.4</td>
 <td>+143.57%</td>
 <td>+20.94%</td>
-<td>165.50</td>
+<td>170.50</td>
 <td>183.7 億元</td>
-<td>4.16%</td>
+<td>4.02%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3034**](../margin_daily-report/margin_daily-report-3034/)</td>
 <td>聯詠</td>
-<td>8.9</td>
+<td>9.1</td>
 <td>+4.68%</td>
 <td>+8.65%</td>
-<td>437.00</td>
+<td>448.00</td>
 <td>3249.4 億元</td>
-<td>0.27%</td>
+<td>0.28%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3035**](../margin_daily-report/margin_daily-report-3035/)</td>
 <td>智原</td>
-<td>15.5</td>
+<td>15.9</td>
 <td>-3.45%</td>
 <td>+7.43%</td>
-<td>185.50</td>
+<td>190.00</td>
 <td>449.4 億元</td>
-<td>3.44%</td>
+<td>3.53%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3045**](../margin_daily-report/margin_daily-report-3045/)</td>
 <td>台灣大</td>
-<td>0.5</td>
+<td>0.4</td>
 <td>-14.12%</td>
 <td>+71.78%</td>
-<td>125.50</td>
+<td>126.00</td>
 <td>4225.9 億元</td>
 <td>0.01%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3048**](../margin_daily-report/margin_daily-report-3048/)</td>
@@ -650,11 +650,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>2.1</td>
 <td>+27.39%</td>
 <td>+29.82%</td>
-<td>42.45</td>
+<td>41.70</td>
 <td>153.8 億元</td>
-<td>1.39%</td>
+<td>1.35%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3150**](../margin_daily-report/margin_daily-report-3150/)</td>
@@ -674,35 +674,35 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>101.00</td>
+<td>91.20</td>
 <td>25.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3231**](../margin_daily-report/margin_daily-report-3231/)</td>
 <td>緯創</td>
-<td>53.4</td>
+<td>54.9</td>
 <td>-21.91%</td>
 <td>-14.38%</td>
-<td>147.00</td>
+<td>151.00</td>
 <td>5787.7 億元</td>
-<td>0.92%</td>
+<td>0.95%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3260**](../margin_daily-report/margin_daily-report-3260/)</td>
 <td>威剛</td>
-<td>37.4</td>
+<td>35.5</td>
 <td>+3.76%</td>
 <td>+15.30%</td>
-<td>338.00</td>
+<td>313.00</td>
 <td>1318.5 億元</td>
-<td>2.83%</td>
+<td>2.69%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3293**](../margin_daily-report/margin_daily-report-3293/)</td>
@@ -710,35 +710,35 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>10.4</td>
 <td>+0.27%</td>
 <td>-6.68%</td>
-<td>803.00</td>
+<td>818.00</td>
 <td>2110.7 億元</td>
 <td>0.49%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3356**](../margin_daily-report/margin_daily-report-3356/)</td>
 <td>奇偶</td>
-<td>1.0</td>
+<td>0.9</td>
 <td>+19.06%</td>
 <td>+4.51%</td>
-<td>60.40</td>
+<td>59.90</td>
 <td>50.7 億元</td>
-<td>1.90%</td>
+<td>1.87%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3443**](../margin_daily-report/margin_daily-report-3443/)</td>
 <td>創意</td>
-<td>135.7</td>
+<td>141.3</td>
 <td>+12.47%</td>
 <td>+0.03%</td>
-<td>6445.00</td>
+<td>6625.00</td>
 <td>7095.9 億元</td>
-<td>1.91%</td>
+<td>1.99%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3467**](../margin_daily-report/margin_daily-report-3467/)</td>
@@ -746,11 +746,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.2</td>
 <td>-15.36%</td>
 <td>+20.90%</td>
-<td>51.50</td>
+<td>51.60</td>
 <td>14.3 億元</td>
-<td>1.21%</td>
+<td>1.31%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3479**](../margin_daily-report/margin_daily-report-3479/)</td>
@@ -758,71 +758,71 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>3.2</td>
 <td>+25.32%</td>
 <td>+15.20%</td>
-<td>113.50</td>
+<td>114.50</td>
 <td>95.2 億元</td>
-<td>3.35%</td>
+<td>3.39%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3558**](../margin_daily-report/margin_daily-report-3558/)</td>
 <td>神準</td>
-<td>1.5</td>
+<td>1.6</td>
 <td>+119.28%</td>
 <td>+115.59%</td>
-<td>131.50</td>
+<td>126.50</td>
 <td>72.9 億元</td>
-<td>2.11%</td>
+<td>2.15%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3653**](../margin_daily-report/margin_daily-report-3653/)</td>
 <td>健策</td>
-<td>66.8</td>
+<td>70.5</td>
 <td>-35.70%</td>
 <td>-5.92%</td>
-<td>4925.00</td>
+<td>5515.00</td>
 <td>8011.6 億元</td>
-<td>0.83%</td>
+<td>0.88%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3661**](../margin_daily-report/margin_daily-report-3661/)</td>
 <td>世芯-KY</td>
-<td>149.9</td>
+<td>140.1</td>
 <td>+4.40%</td>
 <td>+6.31%</td>
-<td>4125.00</td>
+<td>3855.00</td>
 <td>3129.2 億元</td>
-<td>4.79%</td>
+<td>4.48%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3665**](../margin_daily-report/margin_daily-report-3665/)</td>
 <td>貿聯-KY</td>
-<td>30.8</td>
+<td>32.5</td>
 <td>-23.92%</td>
 <td>-9.12%</td>
-<td>1150.00</td>
+<td>1205.00</td>
 <td>4291.7 億元</td>
-<td>0.72%</td>
+<td>0.76%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**3711**](../margin_daily-report/margin_daily-report-3711/)</td>
 <td>日月光投控</td>
-<td>49.2</td>
+<td>50.3</td>
 <td>-5.98%</td>
 <td>+10.15%</td>
-<td>508.00</td>
+<td>520.00</td>
 <td>2.63 兆元</td>
 <td>0.19%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**4114**](../margin_daily-report/margin_daily-report-4114/)</td>
@@ -839,110 +839,110 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**4749**](../margin_daily-report/margin_daily-report-4749/)</td>
 <td>新應材</td>
-<td>16.3</td>
+<td>15.6</td>
 <td>+4.44%</td>
 <td>+8.08%</td>
-<td>636.00</td>
+<td>598.00</td>
 <td>719.0 億元</td>
-<td>2.27%</td>
+<td>2.16%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**4938**](../margin_daily-report/margin_daily-report-4938/)</td>
 <td>和碩</td>
-<td>2.1</td>
+<td>2.6</td>
 <td>-18.23%</td>
 <td>-4.87%</td>
-<td>83.80</td>
+<td>93.20</td>
 <td>2397.8 億元</td>
-<td>0.09%</td>
+<td>0.11%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**4953**](../margin_daily-report/margin_daily-report-4953/)</td>
 <td>緯軟</td>
-<td>1.1</td>
+<td>1.0</td>
 <td>-37.54%</td>
 <td>-42.59%</td>
-<td>121.00</td>
+<td>122.00</td>
 <td>90.0 億元</td>
-<td>1.20%</td>
+<td>1.14%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**5203**](../margin_daily-report/margin_daily-report-5203/)</td>
 <td>訊連</td>
-<td>0.9</td>
+<td>0.8</td>
 <td>+99.63%</td>
 <td>+45.04%</td>
-<td>64.80</td>
+<td>64.30</td>
 <td>46.4 億元</td>
-<td>1.94%</td>
+<td>1.74%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**5269**](../margin_daily-report/margin_daily-report-5269/)</td>
 <td>祥碩</td>
-<td>18.2</td>
+<td>17.4</td>
 <td>+22.25%</td>
 <td>+28.94%</td>
-<td>1345.00</td>
+<td>1210.00</td>
 <td>1082.7 億元</td>
-<td>1.68%</td>
+<td>1.61%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**5274**](../margin_daily-report/margin_daily-report-5274/)</td>
 <td>信驊</td>
-<td>17.2</td>
+<td>17.5</td>
 <td>+16.19%</td>
 <td>-1.74%</td>
-<td>9650.00</td>
+<td>9995.00</td>
 <td>6582.6 億元</td>
-<td>0.26%</td>
+<td>0.27%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**5347**](../margin_daily-report/margin_daily-report-5347/)</td>
 <td>世界</td>
-<td>7.8</td>
+<td>8.4</td>
 <td>+11.20%</td>
 <td>+5.74%</td>
-<td>113.00</td>
+<td>120.50</td>
 <td>2847.5 億元</td>
-<td>0.27%</td>
+<td>0.30%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**5434**](../margin_daily-report/margin_daily-report-5434/)</td>
 <td>崇越</td>
-<td>3.1</td>
+<td>3.3</td>
 <td>+6.86%</td>
 <td>+7.07%</td>
-<td>397.00</td>
+<td>417.50</td>
 <td>1026.4 億元</td>
-<td>0.30%</td>
+<td>0.33%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**5536**](../margin_daily-report/margin_daily-report-5536/)</td>
 <td>聖暉</td>
-<td>6.0</td>
+<td>6.4</td>
 <td>+1.16%</td>
 <td>+2.72%</td>
-<td>709.00</td>
+<td>783.00</td>
 <td>1083.2 億元</td>
-<td>0.55%</td>
+<td>0.59%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**5904**](../margin_daily-report/margin_daily-report-5904/)</td>
@@ -950,11 +950,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>1.9</td>
 <td>-21.22%</td>
 <td>-12.43%</td>
-<td>60.30</td>
+<td>61.30</td>
 <td>830.3 億元</td>
 <td>0.23%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6035**](../margin_daily-report/margin_daily-report-6035/)</td>
@@ -962,11 +962,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>47.50</td>
+<td>47.00</td>
 <td>36.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6123**](../margin_daily-report/margin_daily-report-6123/)</td>
@@ -983,62 +983,62 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**6125**](../margin_daily-report/margin_daily-report-6125/)</td>
 <td>廣運</td>
-<td>1.9</td>
+<td>2.0</td>
 <td>+10.80%</td>
 <td>+4.39%</td>
-<td>36.10</td>
+<td>37.30</td>
 <td>134.4 億元</td>
-<td>1.41%</td>
+<td>1.46%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6166**](../margin_daily-report/margin_daily-report-6166/)</td>
 <td>凌華</td>
-<td>6.2</td>
+<td>7.6</td>
 <td>+177.34%</td>
 <td>+111.54%</td>
-<td>130.50</td>
+<td>140.50</td>
 <td>269.0 億元</td>
-<td>2.29%</td>
+<td>2.84%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6182**](../margin_daily-report/margin_daily-report-6182/)</td>
 <td>合晶</td>
-<td>17.4</td>
+<td>18.4</td>
 <td>-14.01%</td>
 <td>-6.86%</td>
-<td>56.30</td>
+<td>60.80</td>
 <td>687.8 億元</td>
-<td>2.53%</td>
+<td>2.67%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6214**](../margin_daily-report/margin_daily-report-6214/)</td>
 <td>精誠</td>
-<td>2.4</td>
+<td>1.6</td>
 <td>+253.06%</td>
 <td>+172.51%</td>
-<td>235.50</td>
+<td>215.50</td>
 <td>485.9 億元</td>
-<td>0.49%</td>
+<td>0.33%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6231**](../margin_daily-report/margin_daily-report-6231/)</td>
 <td>系微</td>
-<td>6.3</td>
+<td>6.2</td>
 <td>+182.32%</td>
 <td>+122.33%</td>
-<td>281.00</td>
+<td>287.00</td>
 <td>97.5 億元</td>
-<td>6.47%</td>
+<td>6.38%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6245**](../margin_daily-report/margin_daily-report-6245/)</td>
@@ -1055,14 +1055,14 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**6285**](../margin_daily-report/margin_daily-report-6285/)</td>
 <td>啟碁</td>
-<td>36.1</td>
+<td>33.8</td>
 <td>+33.36%</td>
 <td>+47.07%</td>
-<td>278.50</td>
+<td>265.00</td>
 <td>1139.0 億元</td>
-<td>3.17%</td>
+<td>2.97%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6414**](../margin_daily-report/margin_daily-report-6414/)</td>
@@ -1079,38 +1079,38 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**6425**](../margin_daily-report/margin_daily-report-6425/)</td>
 <td>易發</td>
-<td>1.9</td>
+<td>2.1</td>
 <td>+12.81%</td>
 <td>-6.70%</td>
-<td>68.10</td>
+<td>74.50</td>
 <td>29.7 億元</td>
-<td>6.50%</td>
+<td>7.07%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6442**](../margin_daily-report/margin_daily-report-6442/)</td>
 <td>光聖</td>
-<td>24.9</td>
+<td>28.6</td>
 <td>-11.69%</td>
 <td>-10.87%</td>
-<td>893.00</td>
+<td>995.00</td>
 <td>1230.9 億元</td>
-<td>2.02%</td>
+<td>2.32%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6462**](../margin_daily-report/margin_daily-report-6462/)</td>
 <td>神盾</td>
-<td>2.4</td>
+<td>2.3</td>
 <td>+11.61%</td>
 <td>+11.44%</td>
-<td>75.60</td>
+<td>76.10</td>
 <td>88.5 億元</td>
-<td>2.75%</td>
+<td>2.55%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6506**](../margin_daily-report/margin_daily-report-6506/)</td>
@@ -1118,35 +1118,35 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-12.62%</td>
 <td>-8.37%</td>
-<td>18.45</td>
+<td>19.35</td>
 <td>14.1 億元</td>
-<td>0.20%</td>
+<td>0.21%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6510**](../margin_daily-report/margin_daily-report-6510/)</td>
 <td>精測</td>
-<td>13.9</td>
+<td>15.4</td>
 <td>-7.11%</td>
 <td>-12.18%</td>
-<td>1675.00</td>
+<td>1745.00</td>
 <td>875.9 億元</td>
-<td>1.59%</td>
+<td>1.76%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6526**](../margin_daily-report/margin_daily-report-6526/)</td>
 <td>達發</td>
-<td>11.7</td>
+<td>13.1</td>
 <td>+64.57%</td>
 <td>+66.45%</td>
-<td>871.00</td>
+<td>916.00</td>
 <td>971.5 億元</td>
-<td>1.20%</td>
+<td>1.35%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6561**](../margin_daily-report/margin_daily-report-6561/)</td>
@@ -1154,23 +1154,23 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.9</td>
 <td>+36.35%</td>
 <td>+25.31%</td>
-<td>389.00</td>
+<td>392.50</td>
 <td>249.5 億元</td>
-<td>0.35%</td>
+<td>0.38%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6579**](../margin_daily-report/margin_daily-report-6579/)</td>
 <td>研揚</td>
-<td>1.5</td>
+<td>1.4</td>
 <td>+8.11%</td>
 <td>+20.69%</td>
 <td>168.00</td>
 <td>255.9 億元</td>
-<td>0.57%</td>
+<td>0.54%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6597**](../margin_daily-report/margin_daily-report-6597/)</td>
@@ -1178,11 +1178,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>60.70</td>
+<td>62.40</td>
 <td>21.9 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6613**](../margin_daily-report/margin_daily-report-6613/)</td>
@@ -1190,47 +1190,47 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>1.0</td>
 <td>+3.95%</td>
 <td>-14.02%</td>
-<td>222.00</td>
+<td>226.00</td>
 <td>195.3 億元</td>
-<td>0.51%</td>
+<td>0.52%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6669**](../margin_daily-report/margin_daily-report-6669/)</td>
 <td>緯穎</td>
-<td>55.1</td>
+<td>52.9</td>
 <td>-8.01%</td>
 <td>-1.25%</td>
-<td>1675.00</td>
+<td>1640.00</td>
 <td>1.18 兆元</td>
-<td>0.47%</td>
+<td>0.45%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6690**](../margin_daily-report/margin_daily-report-6690/)</td>
 <td>安碁資訊</td>
-<td>5.3</td>
+<td>4.7</td>
 <td>+491.71%</td>
 <td>+77.99%</td>
-<td>376.00</td>
+<td>372.00</td>
 <td>48.8 億元</td>
-<td>10.84%</td>
+<td>9.59%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6695**](../margin_daily-report/margin_daily-report-6695/)</td>
 <td>芯鼎</td>
-<td>1.2</td>
+<td>1.1</td>
 <td>+1.90%</td>
 <td>-2.57%</td>
-<td>44.15</td>
+<td>42.45</td>
 <td>50.6 億元</td>
-<td>2.37%</td>
+<td>2.27%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6720**](../margin_daily-report/margin_daily-report-6720/)</td>
@@ -1247,26 +1247,26 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**6751**](../margin_daily-report/margin_daily-report-6751/)</td>
 <td>智聯服務</td>
-<td>0.7</td>
+<td>0.6</td>
 <td>+62.22%</td>
 <td>+42.99%</td>
-<td>82.60</td>
+<td>74.00</td>
 <td>9.2 億元</td>
-<td>7.26%</td>
+<td>6.58%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6757**](../margin_daily-report/margin_daily-report-6757/)</td>
 <td>台灣虎航</td>
-<td>1.5</td>
+<td>1.4</td>
 <td>-9.14%</td>
 <td>+2.38%</td>
-<td>52.90</td>
+<td>51.80</td>
 <td>261.9 億元</td>
 <td>0.55%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6763**](../margin_daily-report/margin_daily-report-6763/)</td>
@@ -1274,35 +1274,35 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.5</td>
 <td>+29.66%</td>
 <td>+27.23%</td>
-<td>37.85</td>
+<td>37.40</td>
 <td>77.1 億元</td>
-<td>0.70%</td>
+<td>0.71%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6770**](../margin_daily-report/margin_daily-report-6770/)</td>
 <td>力積電</td>
-<td>47.7</td>
+<td>48.6</td>
 <td>-7.65%</td>
 <td>+0.24%</td>
-<td>46.65</td>
+<td>47.90</td>
 <td>3136.9 億元</td>
-<td>1.52%</td>
+<td>1.55%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6811**](../margin_daily-report/margin_daily-report-6811/)</td>
 <td>宏碁資訊</td>
-<td>2.0</td>
+<td>2.3</td>
 <td>+418.17%</td>
 <td>+129.83%</td>
-<td>277.50</td>
+<td>294.00</td>
 <td>93.5 億元</td>
-<td>2.16%</td>
+<td>2.43%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6850**](../margin_daily-report/margin_daily-report-6850/)</td>
@@ -1343,14 +1343,14 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**6925**](../margin_daily-report/margin_daily-report-6925/)</td>
 <td>意藍</td>
-<td>1.5</td>
+<td>1.4</td>
 <td>+38.26%</td>
 <td>+23.11%</td>
-<td>114.50</td>
+<td>106.50</td>
 <td>10.0 億元</td>
-<td>15.43%</td>
+<td>13.50%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6962**](../margin_daily-report/margin_daily-report-6962/)</td>
@@ -1358,11 +1358,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>1.9</td>
 <td>-8.75%</td>
 <td>-5.51%</td>
-<td>26.90</td>
+<td>27.10</td>
 <td>150.9 億元</td>
-<td>1.23%</td>
+<td>1.24%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6996**](../margin_daily-report/margin_daily-report-6996/)</td>
@@ -1370,11 +1370,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.3</td>
 <td>+6.37%</td>
 <td>-2.12%</td>
-<td>147.00</td>
+<td>145.50</td>
 <td>74.5 億元</td>
-<td>0.39%</td>
+<td>0.38%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**6997**](../margin_daily-report/margin_daily-report-6997/)</td>
@@ -1382,23 +1382,23 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>83.20</td>
+<td>72.50</td>
 <td>15.2 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7547**](../margin_daily-report/margin_daily-report-7547/)</td>
 <td>碩網</td>
-<td>0.4</td>
+<td>0.3</td>
 <td>+205.60%</td>
 <td>+191.65%</td>
-<td>73.00</td>
+<td>64.90</td>
 <td>18.0 億元</td>
-<td>2.46%</td>
+<td>1.82%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7703**](../margin_daily-report/margin_daily-report-7703/)</td>
@@ -1406,11 +1406,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.5</td>
 <td>+0.00%</td>
 <td>-11.56%</td>
-<td>134.50</td>
+<td>138.00</td>
 <td>61.5 億元</td>
-<td>0.84%</td>
+<td>0.86%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7704**](../margin_daily-report/margin_daily-report-7704/)</td>
@@ -1418,11 +1418,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.2</td>
 <td>-3.15%</td>
 <td>-0.35%</td>
-<td>58.50</td>
+<td>60.10</td>
 <td>21.2 億元</td>
 <td>1.00%</td>
-<td>🔴</td>
-<td>2026-12-24</td>
+<td>🟠</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7705**](../margin_daily-report/margin_daily-report-7705/)</td>
@@ -1454,23 +1454,23 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.3</td>
 <td>+85.37%</td>
 <td>+18.86%</td>
-<td>79.30</td>
+<td>78.70</td>
 <td>27.8 億元</td>
-<td>1.01%</td>
+<td>1.04%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7712**](../margin_daily-report/margin_daily-report-7712/)</td>
 <td>博盛半導體</td>
-<td>0.8</td>
+<td>0.9</td>
 <td>-8.33%</td>
 <td>-2.12%</td>
-<td>108.50</td>
+<td>110.00</td>
 <td>46.9 億元</td>
-<td>1.81%</td>
+<td>1.83%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7713**](../margin_daily-report/margin_daily-report-7713/)</td>
@@ -1490,11 +1490,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.5</td>
 <td>-14.32%</td>
 <td>-6.96%</td>
-<td>202.00</td>
+<td>202.50</td>
 <td>185.6 億元</td>
 <td>0.29%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7728**](../margin_daily-report/margin_daily-report-7728/)</td>
@@ -1502,11 +1502,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>1.9</td>
 <td>-1.00%</td>
 <td>+5.23%</td>
-<td>413.50</td>
+<td>415.00</td>
 <td>81.0 億元</td>
 <td>2.31%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7732**](../margin_daily-report/margin_daily-report-7732/)</td>
@@ -1514,23 +1514,23 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-21.81%</td>
 <td>-9.26%</td>
-<td>32.20</td>
+<td>32.50</td>
 <td>22.2 億元</td>
-<td>0.06%</td>
+<td>0.05%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7734**](../margin_daily-report/margin_daily-report-7734/)</td>
 <td>印能科技</td>
-<td>9.6</td>
+<td>9.3</td>
 <td>+36.88%</td>
 <td>+14.16%</td>
-<td>1525.00</td>
+<td>1580.00</td>
 <td>813.4 億元</td>
-<td>1.18%</td>
+<td>1.14%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7736**](../margin_daily-report/margin_daily-report-7736/)</td>
@@ -1538,11 +1538,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>+37.36%</td>
 <td>+19.76%</td>
-<td>67.00</td>
+<td>68.50</td>
 <td>52.7 億元</td>
-<td>0.07%</td>
+<td>0.08%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7737**](../margin_daily-report/margin_daily-report-7737/)</td>
@@ -1562,11 +1562,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-</td>
 <td>-</td>
-<td>132.50</td>
+<td>134.50</td>
 <td>34.4 億元</td>
 <td>N/A</td>
 <td>-</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7749**](../margin_daily-report/margin_daily-report-7749/)</td>
@@ -1583,26 +1583,26 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <tr>
 <td markdown="span">[**7765**](../margin_daily-report/margin_daily-report-7765/)</td>
 <td>中華資安</td>
-<td>12.7</td>
+<td>13.6</td>
 <td>+364.72%</td>
 <td>+61.95%</td>
-<td>688.00</td>
+<td>707.00</td>
 <td>90.3 億元</td>
-<td>14.03%</td>
+<td>15.01%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7769**](../margin_daily-report/margin_daily-report-7769/)</td>
 <td>鴻勁</td>
-<td>16.8</td>
+<td>17.6</td>
 <td>-0.08%</td>
 <td>+0.89%</td>
-<td>2450.00</td>
+<td>2555.00</td>
 <td>1.16 兆元</td>
-<td>0.14%</td>
+<td>0.15%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7794**](../margin_daily-report/margin_daily-report-7794/)</td>
@@ -1610,35 +1610,35 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.0</td>
 <td>-24.26%</td>
 <td>+20.71%</td>
-<td>25.50</td>
+<td>25.65</td>
 <td>7.8 億元</td>
 <td>0.02%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**7805**](../margin_daily-report/margin_daily-report-7805/)</td>
 <td>威聯通</td>
-<td>0.9</td>
+<td>1.2</td>
 <td>+251.00%</td>
 <td>+191.82%</td>
-<td>453.00</td>
+<td>469.00</td>
 <td>229.6 億元</td>
-<td>0.39%</td>
-<td>🟡</td>
-<td>2026-12-24</td>
+<td>0.51%</td>
+<td>🟠</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**8016**](../margin_daily-report/margin_daily-report-8016/)</td>
 <td>矽創</td>
-<td>2.6</td>
+<td>2.7</td>
 <td>+2.18%</td>
 <td>+12.57%</td>
-<td>256.50</td>
+<td>261.00</td>
 <td>355.6 億元</td>
-<td>0.74%</td>
+<td>0.75%</td>
 <td>🟠</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**8045**](../margin_daily-report/margin_daily-report-8045/)</td>
@@ -1646,71 +1646,71 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>1.9</td>
 <td>+3.83%</td>
 <td>+12.38%</td>
-<td>41.10</td>
+<td>41.30</td>
 <td>48.3 億元</td>
-<td>3.97%</td>
+<td>3.99%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**8050**](../margin_daily-report/margin_daily-report-8050/)</td>
 <td>廣積</td>
-<td>3.6</td>
+<td>5.1</td>
 <td>+128.02%</td>
 <td>+114.42%</td>
-<td>69.00</td>
+<td>78.50</td>
 <td>116.3 億元</td>
-<td>3.11%</td>
+<td>4.36%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**8234**](../margin_daily-report/margin_daily-report-8234/)</td>
 <td>新漢</td>
-<td>4.3</td>
+<td>3.7</td>
 <td>+237.50%</td>
 <td>+81.91%</td>
-<td>83.00</td>
+<td>83.10</td>
 <td>99.7 億元</td>
-<td>4.30%</td>
+<td>3.76%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**8272**](../margin_daily-report/margin_daily-report-8272/)</td>
 <td>全景軟體</td>
-<td>1.0</td>
+<td>1.2</td>
 <td>-</td>
 <td>-</td>
-<td>221.50</td>
+<td>228.00</td>
 <td>11.9 億元</td>
-<td>8.40%</td>
+<td>9.76%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**8299**](../margin_daily-report/margin_daily-report-8299/)</td>
 <td>群聯</td>
-<td>113.1</td>
+<td>121.6</td>
 <td>-2.53%</td>
 <td>+4.46%</td>
-<td>1610.00</td>
+<td>1785.00</td>
 <td>4345.9 億元</td>
-<td>2.60%</td>
+<td>2.80%</td>
 <td>🔴</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**8454**](../margin_daily-report/margin_daily-report-8454/)</td>
 <td>富邦媒</td>
-<td>2.3</td>
+<td>2.6</td>
 <td>+16.43%</td>
 <td>+14.76%</td>
-<td>218.50</td>
+<td>223.00</td>
 <td>685.0 億元</td>
-<td>0.34%</td>
+<td>0.38%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**9914**](../margin_daily-report/margin_daily-report-9914/)</td>
@@ -1718,11 +1718,11 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>1.3</td>
 <td>+6.28%</td>
 <td>+5.20%</td>
-<td>63.70</td>
+<td>64.50</td>
 <td>264.9 億元</td>
-<td>0.47%</td>
+<td>0.50%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**9917**](../margin_daily-report/margin_daily-report-9917/)</td>
@@ -1730,23 +1730,23 @@ description: 融資餘額總覽 - 包含所有股票的融資餘額分析報告
 <td>0.1</td>
 <td>-3.39%</td>
 <td>-7.00%</td>
-<td>105.00</td>
+<td>107.00</td>
 <td>487.3 億元</td>
 <td>0.01%</td>
 <td>🟢</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td markdown="span">[**9921**](../margin_daily-report/margin_daily-report-9921/)</td>
 <td>巨大</td>
-<td>1.5</td>
+<td>1.4</td>
 <td>+51.61%</td>
 <td>+50.02%</td>
-<td>92.50</td>
+<td>92.70</td>
 <td>407.8 億元</td>
-<td>0.36%</td>
+<td>0.35%</td>
 <td>🟡</td>
-<td>2026-12-24</td>
+<td>2026-12-29</td>
 </tr>
 
 </tbody>
