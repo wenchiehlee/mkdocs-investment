@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 鴻準 (2354) - 自動產生
     **:building_construction: 公司名稱**: 鴻準  
     **:identification_card: 股票代號**: 2354  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #004225; font-weight: bold;">-12.7</span> | <span style="color: #002818; font-weight: bold;">-3.43</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #004225; font-weight: bold;">-12.7</span> | <span style="color: #002818; font-weight: bold;">-3.43</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 鴻準 (2354) - 自動產生
 | **2007/03** | **92.14** | <span style="color: #FF7F7F; font-weight: bold;">+107.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+165.6</span> | **375.5** | <span style="color: #FF4500; font-weight: bold;">380.0</span> | <span style="color: #FF4500; font-weight: bold;">286.5</span> |
 | **2007/02** | **76.02** | <span style="color: #FF7F7F; font-weight: bold;">+196.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+211.7</span> | **369** | <span style="color: #FF6347; font-weight: bold;">402.5</span> | <span style="color: #FF6347; font-weight: bold;">343.0</span> |
 | **2007/01** | **99.23** | <span style="color: #FF7F7F; font-weight: bold;">+224.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+224.6</span> | **393** | <span style="color: #FF6347; font-weight: bold;">440.5</span> | <span style="color: #FF6347; font-weight: bold;">383.0</span> |
-| **2006/12** | **130** | <span style="color: #FF7F7F; font-weight: bold;">+290.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+67.2</span> | **390.5** | <span style="color: #FF6347; font-weight: bold;">393.5</span> | <span style="color: #FF6347; font-weight: bold;">318.5</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 鴻準 (2354) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

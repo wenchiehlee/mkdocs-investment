@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 神腦 (2450) - 自動產生
     **:building_construction: 公司名稱**: 神腦  
     **:identification_card: 股票代號**: 2450  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #8B0000; font-weight: bold;">+3.79</span> | <span style="color: #B22222; font-weight: bold;">+14</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #8B0000; font-weight: bold;">+3.79</span> | <span style="color: #B22222; font-weight: bold;">+14</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 神腦 (2450) - 自動產生
 | **2007/03** | **15.41** | <span style="color: #8B0000; font-weight: bold;">+6.53</span> | <span style="color: #8B0000; font-weight: bold;">+2.1</span> | **49** | <span style="color: #002818; font-weight: bold;">51.4</span> | <span style="color: #004225; font-weight: bold;">37.05</span> |
 | **2007/02** | **13.39** | <span style="color: #8B0000; font-weight: bold;">+2.15</span> | <span style="color: #002818; font-weight: bold;">-0.26</span> | **38.5** | <span style="color: #004225; font-weight: bold;">41.0</span> | <span style="color: #004225; font-weight: bold;">37.0</span> |
 | **2007/01** | **13.78** | <span style="color: #002818; font-weight: bold;">-2.49</span> | <span style="color: #002818; font-weight: bold;">-2.49</span> | **38** | <span style="color: #004225; font-weight: bold;">43.2</span> | <span style="color: #006400; font-weight: bold;">28.0</span> |
-| **2006/12** | **13.6** | <span style="color: #004225; font-weight: bold;">-15.5</span> | <span style="color: #8B0000; font-weight: bold;">+1.51</span> | **27.95** | <span style="color: #228B22; font-weight: bold;">28.45</span> | <span style="color: #228B22; font-weight: bold;">22.9</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 神腦 (2450) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

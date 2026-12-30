@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 輔信 (2405) - 自動產生
     **:building_construction: 公司名稱**: 輔信  
     **:identification_card: 股票代號**: 2405  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #B22222; font-weight: bold;">+10.9</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #B22222; font-weight: bold;">+10.9</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 輔信 (2405) - 自動產生
 | **2007/03** | **-** | N/A | N/A | **14.8** | <span style="color: #002818; font-weight: bold;">14.95</span> | <span style="color: #002818; font-weight: bold;">12.3</span> |
 | **2007/02** | **-** | N/A | N/A | **12.9** | <span style="color: #002818; font-weight: bold;">13.7</span> | <span style="color: #002818; font-weight: bold;">12.1</span> |
 | **2007/01** | **-** | N/A | N/A | **12.65** | <span style="color: #8B0000; font-weight: bold;">15.3</span> | <span style="color: #002818; font-weight: bold;">12.4</span> |
-| **2006/12** | **-** | N/A | N/A | **14.7** | <span style="color: #8B0000; font-weight: bold;">16.4</span> | <span style="color: #8B0000; font-weight: bold;">13.85</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 輔信 (2405) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 致茂 (2360) - 自動產生
     **:building_construction: 公司名稱**: 致茂  
     **:identification_card: 股票代號**: 2360  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+108.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+122.6</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #FF7F7F; font-weight: bold;">+108.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+122.6</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 致茂 (2360) - 自動產生
 | **2007/03** | **3.27** | <span style="color: #32CD32; font-weight: bold;">-47.7</span> | <span style="color: #32CD32; font-weight: bold;">-48.4</span> | **49.3** | <span style="color: #006400; font-weight: bold;">50.2</span> | <span style="color: #006400; font-weight: bold;">41.55</span> |
 | **2007/02** | **2.69** | <span style="color: #32CD32; font-weight: bold;">-49.1</span> | <span style="color: #32CD32; font-weight: bold;">-48.7</span> | **46.75** | <span style="color: #006400; font-weight: bold;">47.6</span> | <span style="color: #006400; font-weight: bold;">40.2</span> |
 | **2007/01** | **3.02** | <span style="color: #32CD32; font-weight: bold;">-48.4</span> | <span style="color: #32CD32; font-weight: bold;">-48.4</span> | **40.3** | <span style="color: #006400; font-weight: bold;">42.35</span> | <span style="color: #006400; font-weight: bold;">36.05</span> |
-| **2006/12** | **2.15** | <span style="color: #90EE90; font-weight: bold;">-60.2</span> | <span style="color: #32CD32; font-weight: bold;">-47.8</span> | **37.8** | <span style="color: #006400; font-weight: bold;">39.9</span> | <span style="color: #006400; font-weight: bold;">36.8</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 致茂 (2360) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

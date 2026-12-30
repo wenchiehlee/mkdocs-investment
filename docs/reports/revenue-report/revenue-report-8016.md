@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 矽創 (8016) - 自動產生
     **:building_construction: 公司名稱**: 矽創  
     **:identification_card: 股票代號**: 8016  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #DC143C; font-weight: bold;">+24.9</span> | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #DC143C; font-weight: bold;">+24.9</span> | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 矽創 (8016) - 自動產生
 | **2007/03** | **-** | N/A | N/A | **114** | <span style="color: #002818; font-weight: bold;">120.0</span> | <span style="color: #002818; font-weight: bold;">98.5</span> |
 | **2007/02** | **-** | N/A | N/A | **108.5** | <span style="color: #002818; font-weight: bold;">112.5</span> | <span style="color: #002818; font-weight: bold;">105.0</span> |
 | **2007/01** | **-** | N/A | N/A | **106** | <span style="color: #002818; font-weight: bold;">114.0</span> | <span style="color: #004225; font-weight: bold;">88.9</span> |
-| **2006/12** | **-** | N/A | N/A | **88.8** | <span style="color: #004225; font-weight: bold;">91.0</span> | <span style="color: #004225; font-weight: bold;">84.1</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 矽創 (8016) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 創見 (2451) - 自動產生
     **:building_construction: 公司名稱**: 創見  
     **:identification_card: 股票代號**: 2451  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+93.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+308.4</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #FF7F7F; font-weight: bold;">+93.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+308.4</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 創見 (2451) - 自動產生
 | **2007/03** | **43.67** | <span style="color: #FF7F7F; font-weight: bold;">+166.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+114.3</span> | **125** | <span style="color: #8B0000; font-weight: bold;">130.0</span> | <span style="color: #8B0000; font-weight: bold;">89.1</span> |
 | **2007/02** | **23.63** | <span style="color: #FF7F7F; font-weight: bold;">+96.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+84.2</span> | **91** | <span style="color: #002818; font-weight: bold;">91.6</span> | <span style="color: #002818; font-weight: bold;">86.0</span> |
 | **2007/01** | **28.69** | <span style="color: #FF7F7F; font-weight: bold;">+75.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+75.1</span> | **87.6** | <span style="color: #002818; font-weight: bold;">94.1</span> | <span style="color: #002818; font-weight: bold;">84.0</span> |
-| **2006/12** | **24.26** | <span style="color: #FF7F7F; font-weight: bold;">+51.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+58</span> | **86** | <span style="color: #002818; font-weight: bold;">91.3</span> | <span style="color: #002818; font-weight: bold;">82.0</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 創見 (2451) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

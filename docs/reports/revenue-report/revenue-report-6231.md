@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 系微 (6231) - 自動產生
     **:building_construction: 公司名稱**: 系微  
     **:identification_card: 股票代號**: 6231  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #B22222; font-weight: bold;">+10.6</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #B22222; font-weight: bold;">+10.6</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 系微 (6231) - 自動產生
 | **2007/03** | **-** | N/A | N/A | **39.25** | <span style="color: #006400; font-weight: bold;">39.6</span> | <span style="color: #006400; font-weight: bold;">34.0</span> |
 | **2007/02** | **-** | N/A | N/A | **35.3** | <span style="color: #006400; font-weight: bold;">42.0</span> | <span style="color: #006400; font-weight: bold;">34.8</span> |
 | **2007/01** | **-** | N/A | N/A | **39** | <span style="color: #006400; font-weight: bold;">51.9</span> | <span style="color: #006400; font-weight: bold;">36.0</span> |
-| **2006/12** | **-** | N/A | N/A | **37.2** | <span style="color: #006400; font-weight: bold;">41.05</span> | <span style="color: #006400; font-weight: bold;">33.8</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 系微 (6231) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

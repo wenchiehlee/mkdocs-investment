@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 瑞昱 (2379) - 自動產生
     **:building_construction: 公司名稱**: 瑞昱  
     **:identification_card: 股票代號**: 2379  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #FF7F7F; font-weight: bold;">+55.1</span> | <span style="color: #DC143C; font-weight: bold;">+20.2</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #FF7F7F; font-weight: bold;">+55.1</span> | <span style="color: #DC143C; font-weight: bold;">+20.2</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 瑞昱 (2379) - 自動產生
 | **2007/03** | **12.71** | <span style="color: #FF6347; font-weight: bold;">+42.3</span> | <span style="color: #DC143C; font-weight: bold;">+21.2</span> | **72.7** | <span style="color: #006400; font-weight: bold;">77.5</span> | <span style="color: #006400; font-weight: bold;">53.5</span> |
 | **2007/02** | **8.26** | <span style="color: #002818; font-weight: bold;">-2.39</span> | <span style="color: #B22222; font-weight: bold;">+10.6</span> | **55** | <span style="color: #006400; font-weight: bold;">58.0</span> | <span style="color: #006400; font-weight: bold;">52.6</span> |
 | **2007/01** | **11.47** | <span style="color: #DC143C; font-weight: bold;">+22.4</span> | <span style="color: #DC143C; font-weight: bold;">+22.4</span> | **52.8** | <span style="color: #006400; font-weight: bold;">63.0</span> | <span style="color: #006400; font-weight: bold;">52.0</span> |
-| **2006/12** | **7.55** | <span style="color: #006400; font-weight: bold;">-24.9</span> | <span style="color: #B22222; font-weight: bold;">+16.8</span> | **56.1** | <span style="color: #006400; font-weight: bold;">59.6</span> | <span style="color: #006400; font-weight: bold;">48.05</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 瑞昱 (2379) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

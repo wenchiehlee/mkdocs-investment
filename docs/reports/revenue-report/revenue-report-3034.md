@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 聯詠 (3034) - 自動產生
     **:building_construction: 公司名稱**: 聯詠  
     **:identification_card: 股票代號**: 3034  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #DC143C; font-weight: bold;">+26.4</span> | <span style="color: #8B0000; font-weight: bold;">+9.76</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #DC143C; font-weight: bold;">+26.4</span> | <span style="color: #8B0000; font-weight: bold;">+9.76</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 聯詠 (3034) - 自動產生
 | **2007/03** | **26.44** | <span style="color: #8B0000; font-weight: bold;">+1.61</span> | <span style="color: #002818; font-weight: bold;">-4.14</span> | **143** | <span style="color: #004225; font-weight: bold;">162.0</span> | <span style="color: #004225; font-weight: bold;">137.0</span> |
 | **2007/02** | **22.53** | <span style="color: #004225; font-weight: bold;">-11.8</span> | <span style="color: #002818; font-weight: bold;">-6.94</span> | **163** | <span style="color: #004225; font-weight: bold;">169.0</span> | <span style="color: #004225; font-weight: bold;">153.5</span> |
 | **2007/01** | **27.23** | <span style="color: #002818; font-weight: bold;">-2.46</span> | <span style="color: #002818; font-weight: bold;">-2.46</span> | **162.5** | <span style="color: #004225; font-weight: bold;">173.0</span> | <span style="color: #004225; font-weight: bold;">147.0</span> |
-| **2006/12** | **23.59** | <span style="color: #002818; font-weight: bold;">-6.6</span> | <span style="color: #DC143C; font-weight: bold;">+21</span> | **147.5** | <span style="color: #004225; font-weight: bold;">149.0</span> | <span style="color: #004225; font-weight: bold;">137.0</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 聯詠 (3034) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2026-12-31
 categories:
   - 股票
   - 月營收
@@ -25,13 +25,13 @@ description: 月營收表 聯電 (2303) - 自動產生
     **:building_construction: 公司名稱**: 聯電  
     **:identification_card: 股票代號**: 2303  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2026-12-30 06:34:58 CST
+    **:clock3: 更新時間**: 2026-12-31 05:47:17 CST
 
 ## :bar_chart: 績效概覽
 
 | 最新年增率 | 累計年增率 | 資料筆數 | 資料區間 |
 |:----------:|:----------:|:--------:|:--------:|
-| <span style="color: #B22222; font-weight: bold;">+17.5</span> | <span style="color: #B22222; font-weight: bold;">+16.4</span> | **240** 個月 | 2006/12 至 2026/11 |
+| <span style="color: #B22222; font-weight: bold;">+17.5</span> | <span style="color: #B22222; font-weight: bold;">+16.4</span> | **239** 個月 | 2007/01 至 2026/11 |
 
 
 ## :calendar: 月營收表 (年度比較)
@@ -318,7 +318,6 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2007/03** | **75.49** | <span style="color: #004225; font-weight: bold;">-10.7</span> | <span style="color: #002818; font-weight: bold;">-5.57</span> | **19.1** | <span style="color: #004225; font-weight: bold;">19.9</span> | <span style="color: #004225; font-weight: bold;">18.5</span> |
 | **2007/02** | **72.39** | <span style="color: #002818; font-weight: bold;">-3.74</span> | <span style="color: #002818; font-weight: bold;">-2.84</span> | **20.2** | <span style="color: #004225; font-weight: bold;">20.9</span> | <span style="color: #002818; font-weight: bold;">19.95</span> |
 | **2007/01** | **82.37** | <span style="color: #002818; font-weight: bold;">-2.03</span> | <span style="color: #002818; font-weight: bold;">-2.03</span> | **20.65** | <span style="color: #002818; font-weight: bold;">22.4</span> | <span style="color: #002818; font-weight: bold;">19.25</span> |
-| **2006/12** | **83.72** | <span style="color: #002818; font-weight: bold;">-7.17</span> | <span style="color: #B22222; font-weight: bold;">+14.7</span> | **20.25** | <span style="color: #004225; font-weight: bold;">21.15</span> | <span style="color: #004225; font-weight: bold;">18.9</span> |
 
 </div>
 
@@ -414,7 +413,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2026-12-30 06:34:58 CST
+- **產生時間**: 2026-12-31 05:47:17 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 
