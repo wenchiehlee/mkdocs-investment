@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2027-01-01
 categories:
   - 股票
   - ROE/ROA

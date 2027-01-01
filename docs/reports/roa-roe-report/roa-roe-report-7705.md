@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2026-12-30
+date: 2027-01-01
 categories:
   - 股票
   - ROE/ROA
@@ -37,4 +37,4 @@ description: ROA/ROE 報告 三商餐飲 (7705) - 資料不足
 
 ---
 *本報告由 Stock Analysis System 自動生成*
-*產生時間：2026-12-30 21:49:30 CST*
+*產生時間：2027-01-01 22:45:22 CST*
