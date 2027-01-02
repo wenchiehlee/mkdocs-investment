@@ -25,7 +25,7 @@ description: 月營收表 世芯-KY (3661) - 自動產生
     **:building_construction: 公司名稱**: 世芯-KY  
     **:identification_card: 股票代號**: 3661  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 世芯-KY (3661) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **274.05** | **1281.04** | **3576.98** |
-| **P/E倍數** | **212.53** | **973.77** | **2774.38** |
+| **EPS(元)** | **277.10** | **1324.19** | **3626.30** |
+| **P/E倍數** | **214.66** | **1001.74** | **2790.21** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 世芯-KY 歷史平均獲利能力 (σup=2295.94, σlo=1006.99)
-    - **P/Ebase**: 世芯-KY 歷史平均估值水準 (σup=1800.61, σlo=761.23)
+    - **EPSbase**: 世芯-KY 歷史平均獲利能力 (σup=2302.11, σlo=1047.09)
+    - **P/Ebase**: 世芯-KY 歷史平均估值水準 (σup=1788.46, σlo=787.08)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 世芯-KY (3661) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **105.4** | <span style="color: #FF7F7F; font-weight: bold;">+520.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+97.8</span> | **3950** | N/A | N/A |
-| **2026/10** | **102.6** | <span style="color: #FF7F7F; font-weight: bold;">+515.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+72.6</span> | **3425** | <span style="color: #DC143C; font-weight: bold;">4490.0</span> | <span style="color: #FF4500; font-weight: bold;">3735.0</span> |
+| **2026/11** | **105.4** | <span style="color: #FF7F7F; font-weight: bold;">+520.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+97.8</span> | **3950** | <span style="color: #DC143C; font-weight: bold;">4085.0</span> | <span style="color: #B22222; font-weight: bold;">2665.0</span> |
+| **2026/10** | **102.6** | <span style="color: #FF7F7F; font-weight: bold;">+515.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+72.6</span> | **3425** | <span style="color: #DC143C; font-weight: bold;">4490.0</span> | <span style="color: #DC143C; font-weight: bold;">3400.0</span> |
 | **2026/09** | **99.79** | <span style="color: #FF7F7F; font-weight: bold;">+496</span> | <span style="color: #FF6347; font-weight: bold;">+44.6</span> | **3740** | <span style="color: #DC143C; font-weight: bold;">4350.0</span> | <span style="color: #DC143C; font-weight: bold;">3260.0</span> |
 | **2026/08** | **87.76** | <span style="color: #FF7F7F; font-weight: bold;">+273.6</span> | <span style="color: #B22222; font-weight: bold;">+13.6</span> | **4075** | <span style="color: #DC143C; font-weight: bold;">4530.0</span> | <span style="color: #DC143C; font-weight: bold;">3050.0</span> |
 | **2026/07** | **74.33** | <span style="color: #FF7F7F; font-weight: bold;">+181.8</span> | <span style="color: #004225; font-weight: bold;">-13.8</span> | **3060** | <span style="color: #FF4500; font-weight: bold;">4895.0</span> | <span style="color: #B22222; font-weight: bold;">2630.0</span> |
@@ -101,12 +101,12 @@ description: 月營收表 世芯-KY (3661) - 自動產生
 | **2025/04** | **31.51** | <span style="color: #006400; font-weight: bold;">-21.5</span> | <span style="color: #002818; font-weight: bold;">-5.93</span> | **2125** | <span style="color: #B22222; font-weight: bold;">2805.0</span> | <span style="color: #B22222; font-weight: bold;">1945.0</span> |
 | **2025/03** | **36.19** | <span style="color: #002818; font-weight: bold;">-6.63</span> | <span style="color: #002818; font-weight: bold;">-0.03</span> | **2740** | <span style="color: #B22222; font-weight: bold;">3165.0</span> | <span style="color: #B22222; font-weight: bold;">2705.0</span> |
 | **2025/02** | **36.06** | <span style="color: #B22222; font-weight: bold;">+11.2</span> | <span style="color: #8B0000; font-weight: bold;">+3.76</span> | **3285** | <span style="color: #DC143C; font-weight: bold;">3785.0</span> | <span style="color: #DC143C; font-weight: bold;">2825.0</span> |
-| **2025/01** | **32.61** | <span style="color: #002818; font-weight: bold;">-3.37</span> | <span style="color: #002818; font-weight: bold;">-3.37</span> | **3130** | <span style="color: #B22222; font-weight: bold;">3295.0</span> | <span style="color: #DC143C; font-weight: bold;">2775.0</span> |
+| **2025/01** | **32.61** | <span style="color: #002818; font-weight: bold;">-3.37</span> | <span style="color: #002818; font-weight: bold;">-3.37</span> | **3130** | <span style="color: #B22222; font-weight: bold;">3295.0</span> | <span style="color: #B22222; font-weight: bold;">2775.0</span> |
 | **2024/12** | **44.86** | <span style="color: #DC143C; font-weight: bold;">+27.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+70.5</span> | **3280** | <span style="color: #B22222; font-weight: bold;">3375.0</span> | <span style="color: #B22222; font-weight: bold;">2190.0</span> |
 | **2024/11** | **43.95** | <span style="color: #FF7F7F; font-weight: bold;">+50.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+76.1</span> | **2215** | <span style="color: #B22222; font-weight: bold;">2490.0</span> | <span style="color: #B22222; font-weight: bold;">1965.0</span> |
 | **2024/10** | **41.93** | <span style="color: #FF6347; font-weight: bold;">+47.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+79</span> | **2040** | <span style="color: #8B0000; font-weight: bold;">2070.0</span> | <span style="color: #8B0000; font-weight: bold;">1805.0</span> |
 | **2024/09** | **53.01** | <span style="color: #FF7F7F; font-weight: bold;">+82.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+83.1</span> | **1975** | <span style="color: #B22222; font-weight: bold;">2710.0</span> | <span style="color: #B22222; font-weight: bold;">1945.0</span> |
-| **2024/08** | **46.69** | <span style="color: #FF7F7F; font-weight: bold;">+89.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+83</span> | **2650** | <span style="color: #B22222; font-weight: bold;">2750.0</span> | <span style="color: #B22222; font-weight: bold;">1895.0</span> |
+| **2024/08** | **46.69** | <span style="color: #FF7F7F; font-weight: bold;">+89.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+83</span> | **2650** | <span style="color: #B22222; font-weight: bold;">2750.0</span> | <span style="color: #8B0000; font-weight: bold;">1895.0</span> |
 | **2024/07** | **48.78** | <span style="color: #FF7F7F; font-weight: bold;">+116.3</span> | <span style="color: #FF7F7F; font-weight: bold;">+82</span> | **2620** | <span style="color: #B22222; font-weight: bold;">3010.0</span> | <span style="color: #B22222; font-weight: bold;">2425.0</span> |
 | **2024/06** | **52.36** | <span style="color: #FF7F7F; font-weight: bold;">+100.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+76.4</span> | **2455** | <span style="color: #B22222; font-weight: bold;">2995.0</span> | <span style="color: #B22222; font-weight: bold;">2410.0</span> |
 | **2024/05** | **43.73** | <span style="color: #FF7F7F; font-weight: bold;">+60.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+70.8</span> | **2870** | <span style="color: #B22222; font-weight: bold;">3270.0</span> | <span style="color: #B22222; font-weight: bold;">2500.0</span> |
@@ -130,7 +130,7 @@ description: 月營收表 世芯-KY (3661) - 自動產生
 | **2022/11** | **17.65** | <span style="color: #FF7F7F; font-weight: bold;">+108.1</span> | <span style="color: #DC143C; font-weight: bold;">+25.5</span> | **927** | <span style="color: #002818; font-weight: bold;">943.0</span> | <span style="color: #002818; font-weight: bold;">639.0</span> |
 | **2022/10** | **12.3** | <span style="color: #FF6347; font-weight: bold;">+46.1</span> | <span style="color: #B22222; font-weight: bold;">+17.9</span> | **649** | <span style="color: #002818; font-weight: bold;">926.0</span> | <span style="color: #004225; font-weight: bold;">557.0</span> |
 | **2022/09** | **14.64** | <span style="color: #FF7F7F; font-weight: bold;">+61.8</span> | <span style="color: #B22222; font-weight: bold;">+15</span> | **867** | <span style="color: #002818; font-weight: bold;">1005.0</span> | <span style="color: #002818; font-weight: bold;">796.0</span> |
-| **2022/08** | **11.66** | <span style="color: #FF4500; font-weight: bold;">+38.7</span> | <span style="color: #8B0000; font-weight: bold;">+9.38</span> | **857** | <span style="color: #002818; font-weight: bold;">882.0</span> | <span style="color: #002818; font-weight: bold;">608.0</span> |
+| **2022/08** | **11.66** | <span style="color: #FF4500; font-weight: bold;">+38.7</span> | <span style="color: #8B0000; font-weight: bold;">+9.38</span> | **857** | <span style="color: #002818; font-weight: bold;">882.0</span> | <span style="color: #004225; font-weight: bold;">608.0</span> |
 | **2022/07** | **9.51** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #8B0000; font-weight: bold;">+5.51</span> | **706** | <span style="color: #004225; font-weight: bold;">720.0</span> | <span style="color: #004225; font-weight: bold;">546.0</span> |
 | **2022/06** | **10.57** | <span style="color: #FF4500; font-weight: bold;">+32.5</span> | <span style="color: #8B0000; font-weight: bold;">+3.75</span> | **694** | <span style="color: #002818; font-weight: bold;">964.0</span> | <span style="color: #002818; font-weight: bold;">658.0</span> |
 | **2022/05** | **10.06** | <span style="color: #8B0000; font-weight: bold;">+9.35</span> | <span style="color: #002818; font-weight: bold;">-1.18</span> | **935** | <span style="color: #002818; font-weight: bold;">991.0</span> | <span style="color: #002818; font-weight: bold;">821.0</span> |
@@ -143,7 +143,7 @@ description: 月營收表 世芯-KY (3661) - 自動產生
 | **2021/10** | **8.42** | <span style="color: #FF6347; font-weight: bold;">+46.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+53.1</span> | **1030** | <span style="color: #002818; font-weight: bold;">1070.0</span> | <span style="color: #002818; font-weight: bold;">764.0</span> |
 | **2021/09** | **9.05** | <span style="color: #FF4500; font-weight: bold;">+38.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+53.8</span> | **928** | <span style="color: #002818; font-weight: bold;">928.0</span> | <span style="color: #002818; font-weight: bold;">691.0</span> |
 | **2021/08** | **8.41** | <span style="color: #DC143C; font-weight: bold;">+22.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+56</span> | **699** | <span style="color: #004225; font-weight: bold;">708.0</span> | <span style="color: #004225; font-weight: bold;">536.0</span> |
-| **2021/07** | **8.13** | <span style="color: #DC143C; font-weight: bold;">+23.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+62.1</span> | **633** | <span style="color: #004225; font-weight: bold;">713.0</span> | <span style="color: #002818; font-weight: bold;">605.0</span> |
+| **2021/07** | **8.13** | <span style="color: #DC143C; font-weight: bold;">+23.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+62.1</span> | **633** | <span style="color: #004225; font-weight: bold;">713.0</span> | <span style="color: #004225; font-weight: bold;">605.0</span> |
 | **2021/06** | **7.98** | <span style="color: #FF6347; font-weight: bold;">+43</span> | <span style="color: #FF7F7F; font-weight: bold;">+70.2</span> | **611** | <span style="color: #004225; font-weight: bold;">662.0</span> | <span style="color: #004225; font-weight: bold;">519.0</span> |
 | **2021/05** | **9.2** | <span style="color: #FF7F7F; font-weight: bold;">+65.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+76</span> | **583** | <span style="color: #004225; font-weight: bold;">583.0</span> | <span style="color: #004225; font-weight: bold;">363.5</span> |
 | **2021/04** | **10.09** | <span style="color: #FF7F7F; font-weight: bold;">+90.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+78.9</span> | **497** | <span style="color: #002818; font-weight: bold;">947.0</span> | <span style="color: #004225; font-weight: bold;">410.0</span> |
@@ -161,7 +161,7 @@ description: 月營收表 世芯-KY (3661) - 自動產生
 | **2020/04** | **5.3** | <span style="color: #FF7F7F; font-weight: bold;">+57.3</span> | <span style="color: #FF6347; font-weight: bold;">+41</span> | **294** | <span style="color: #004225; font-weight: bold;">295.5</span> | <span style="color: #006400; font-weight: bold;">195.5</span> |
 | **2020/03** | **6.22** | <span style="color: #DC143C; font-weight: bold;">+24.3</span> | <span style="color: #FF4500; font-weight: bold;">+36.1</span> | **197** | <span style="color: #006400; font-weight: bold;">246.0</span> | <span style="color: #006400; font-weight: bold;">148.5</span> |
 | **2020/02** | **5.01** | <span style="color: #FF7F7F; font-weight: bold;">+75.5</span> | <span style="color: #FF6347; font-weight: bold;">+45.6</span> | **218** | <span style="color: #006400; font-weight: bold;">234.5</span> | <span style="color: #006400; font-weight: bold;">190.5</span> |
-| **2020/01** | **3.97** | <span style="color: #DC143C; font-weight: bold;">+20</span> | <span style="color: #DC143C; font-weight: bold;">+20</span> | **230.5** | <span style="color: #006400; font-weight: bold;">266.0</span> | <span style="color: #004225; font-weight: bold;">214.0</span> |
+| **2020/01** | **3.97** | <span style="color: #DC143C; font-weight: bold;">+20</span> | <span style="color: #DC143C; font-weight: bold;">+20</span> | **230.5** | <span style="color: #006400; font-weight: bold;">266.0</span> | <span style="color: #006400; font-weight: bold;">214.0</span> |
 | **2019/12** | **5.74** | <span style="color: #FF7F7F; font-weight: bold;">+75.8</span> | <span style="color: #DC143C; font-weight: bold;">+25.3</span> | **234.5** | <span style="color: #006400; font-weight: bold;">255.5</span> | <span style="color: #006400; font-weight: bold;">204.0</span> |
 | **2019/11** | **4.4** | <span style="color: #FF7F7F; font-weight: bold;">+106.2</span> | <span style="color: #B22222; font-weight: bold;">+19.8</span> | **219** | <span style="color: #006400; font-weight: bold;">243.5</span> | <span style="color: #006400; font-weight: bold;">184.5</span> |
 | **2019/10** | **4.17** | <span style="color: #FF7F7F; font-weight: bold;">+65.5</span> | <span style="color: #B22222; font-weight: bold;">+13.5</span> | **186.5** | <span style="color: #006400; font-weight: bold;">198.0</span> | <span style="color: #006400; font-weight: bold;">147.0</span> |
@@ -366,7 +366,7 @@ description: 月營收表 世芯-KY (3661) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

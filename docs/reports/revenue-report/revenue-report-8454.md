@@ -25,7 +25,7 @@ description: 月營收表 富邦媒 (8454) - 自動產生
     **:building_construction: 公司名稱**: 富邦媒  
     **:identification_card: 股票代號**: 8454  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 富邦媒 (8454) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **268.48** | **506.77** | **1189.59** |
-| **P/E倍數** | **233.85** | **415.58** | **907.27** |
+| **EPS(元)** | **267.97** | **503.27** | **1188.61** |
+| **P/E倍數** | **231.74** | **412.46** | **901.16** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 富邦媒 歷史平均獲利能力 (σup=682.82, σlo=238.29)
-    - **P/Ebase**: 富邦媒 歷史平均估值水準 (σup=491.69, σlo=181.73)
+    - **EPSbase**: 富邦媒 歷史平均獲利能力 (σup=685.34, σlo=235.30)
+    - **P/Ebase**: 富邦媒 歷史平均估值水準 (σup=488.70, σlo=180.72)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,9 +79,9 @@ description: 月營收表 富邦媒 (8454) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **145.5** | <span style="color: #002818; font-weight: bold;">-0.86</span> | <span style="color: #8B0000; font-weight: bold;">+3.17</span> | **209** | N/A | N/A |
-| **2026/10** | **80.93** | <span style="color: #8B0000; font-weight: bold;">+3.76</span> | <span style="color: #8B0000; font-weight: bold;">+3.87</span> | **247** | <span style="color: #006400; font-weight: bold;">245.0</span> | <span style="color: #004225; font-weight: bold;">234.0</span> |
-| **2026/09** | **85.92** | <span style="color: #8B0000; font-weight: bold;">+8.24</span> | <span style="color: #8B0000; font-weight: bold;">+3.88</span> | **240.5** | <span style="color: #006400; font-weight: bold;">252.0</span> | <span style="color: #006400; font-weight: bold;">233.5</span> |
+| **2026/11** | **145.5** | <span style="color: #002818; font-weight: bold;">-0.86</span> | <span style="color: #8B0000; font-weight: bold;">+3.17</span> | **209** | <span style="color: #006400; font-weight: bold;">247.5</span> | <span style="color: #006400; font-weight: bold;">189.0</span> |
+| **2026/10** | **80.93** | <span style="color: #8B0000; font-weight: bold;">+3.76</span> | <span style="color: #8B0000; font-weight: bold;">+3.87</span> | **247** | <span style="color: #006400; font-weight: bold;">258.0</span> | <span style="color: #004225; font-weight: bold;">234.0</span> |
+| **2026/09** | **85.92** | <span style="color: #8B0000; font-weight: bold;">+8.24</span> | <span style="color: #8B0000; font-weight: bold;">+3.88</span> | **240.5** | <span style="color: #006400; font-weight: bold;">252.0</span> | <span style="color: #004225; font-weight: bold;">233.5</span> |
 | **2026/08** | **91.5** | <span style="color: #8B0000; font-weight: bold;">+7.79</span> | <span style="color: #8B0000; font-weight: bold;">+3.38</span> | **247** | <span style="color: #004225; font-weight: bold;">295.5</span> | <span style="color: #004225; font-weight: bold;">236.5</span> |
 | **2026/07** | **85.55** | <span style="color: #8B0000; font-weight: bold;">+5.22</span> | <span style="color: #8B0000; font-weight: bold;">+2.76</span> | **245.5** | <span style="color: #004225; font-weight: bold;">299.5</span> | <span style="color: #006400; font-weight: bold;">230.0</span> |
 | **2026/06** | **98.25** | <span style="color: #8B0000; font-weight: bold;">+6.49</span> | <span style="color: #8B0000; font-weight: bold;">+2.38</span> | **297.5** | <span style="color: #002818; font-weight: bold;">467.0</span> | <span style="color: #006400; font-weight: bold;">231.0</span> |
@@ -109,7 +109,7 @@ description: 月營收表 富邦媒 (8454) - 自動產生
 | **2024/08** | **87.62** | <span style="color: #8B0000; font-weight: bold;">+1.65</span> | <span style="color: #8B0000; font-weight: bold;">+3.55</span> | **390** | <span style="color: #002818; font-weight: bold;">421.0</span> | <span style="color: #002818; font-weight: bold;">373.5</span> |
 | **2024/07** | **85.46** | <span style="color: #8B0000; font-weight: bold;">+1.02</span> | <span style="color: #8B0000; font-weight: bold;">+3.82</span> | **418** | <span style="color: #002818; font-weight: bold;">433.0</span> | <span style="color: #002818; font-weight: bold;">392.0</span> |
 | **2024/06** | **95.59** | <span style="color: #8B0000; font-weight: bold;">+3.05</span> | <span style="color: #8B0000; font-weight: bold;">+4.29</span> | **429.5** | <span style="color: #002818; font-weight: bold;">458.0</span> | <span style="color: #8B0000; font-weight: bold;">422.0</span> |
-| **2024/05** | **89.78** | <span style="color: #8B0000; font-weight: bold;">+0.01</span> | <span style="color: #8B0000; font-weight: bold;">+4.56</span> | **439** | <span style="color: #002818; font-weight: bold;">450.0</span> | <span style="color: #002818; font-weight: bold;">412.5</span> |
+| **2024/05** | **89.78** | <span style="color: #8B0000; font-weight: bold;">+0.01</span> | <span style="color: #8B0000; font-weight: bold;">+4.56</span> | **439** | <span style="color: #002818; font-weight: bold;">450.0</span> | <span style="color: #8B0000; font-weight: bold;">412.5</span> |
 | **2024/04** | **81.2** | <span style="color: #8B0000; font-weight: bold;">+2</span> | <span style="color: #8B0000; font-weight: bold;">+5.79</span> | **442** | <span style="color: #002818; font-weight: bold;">448.0</span> | <span style="color: #002818; font-weight: bold;">376.0</span> |
 | **2024/03** | **90.24** | <span style="color: #8B0000; font-weight: bold;">+6.55</span> | <span style="color: #8B0000; font-weight: bold;">+6.99</span> | **387** | <span style="color: #002818; font-weight: bold;">445.0</span> | <span style="color: #002818; font-weight: bold;">380.5</span> |
 | **2024/02** | **81.89** | <span style="color: #8B0000; font-weight: bold;">+3.66</span> | <span style="color: #8B0000; font-weight: bold;">+7.22</span> | **444.5** | <span style="color: #002818; font-weight: bold;">454.5</span> | <span style="color: #002818; font-weight: bold;">399.5</span> |
@@ -152,8 +152,8 @@ description: 月營收表 富邦媒 (8454) - 自動產生
 | **2021/01** | **67.48** | <span style="color: #FF4500; font-weight: bold;">+36.9</span> | <span style="color: #FF4500; font-weight: bold;">+36.9</span> | **788** | <span style="color: #B22222; font-weight: bold;">870.0</span> | <span style="color: #8B0000; font-weight: bold;">633.0</span> |
 | **2020/12** | **64.82** | <span style="color: #DC143C; font-weight: bold;">+25.6</span> | <span style="color: #DC143C; font-weight: bold;">+29.6</span> | **637** | <span style="color: #8B0000; font-weight: bold;">655.0</span> | <span style="color: #8B0000; font-weight: bold;">580.0</span> |
 | **2020/11** | **92.65** | <span style="color: #FF4500; font-weight: bold;">+38.7</span> | <span style="color: #FF4500; font-weight: bold;">+30.1</span> | **620** | <span style="color: #8B0000; font-weight: bold;">698.0</span> | <span style="color: #8B0000; font-weight: bold;">605.0</span> |
-| **2020/10** | **49.29** | <span style="color: #DC143C; font-weight: bold;">+21.2</span> | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | **684** | <span style="color: #8B0000; font-weight: bold;">737.0</span> | <span style="color: #8B0000; font-weight: bold;">660.0</span> |
-| **2020/09** | **49.6** | <span style="color: #DC143C; font-weight: bold;">+22.3</span> | <span style="color: #DC143C; font-weight: bold;">+29.5</span> | **703** | <span style="color: #8B0000; font-weight: bold;">775.0</span> | <span style="color: #8B0000; font-weight: bold;">660.0</span> |
+| **2020/10** | **49.29** | <span style="color: #DC143C; font-weight: bold;">+21.2</span> | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | **684** | <span style="color: #8B0000; font-weight: bold;">737.0</span> | <span style="color: #B22222; font-weight: bold;">660.0</span> |
+| **2020/09** | **49.6** | <span style="color: #DC143C; font-weight: bold;">+22.3</span> | <span style="color: #DC143C; font-weight: bold;">+29.5</span> | **703** | <span style="color: #8B0000; font-weight: bold;">775.0</span> | <span style="color: #B22222; font-weight: bold;">660.0</span> |
 | **2020/08** | **54.84** | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | <span style="color: #FF4500; font-weight: bold;">+30.4</span> | **729** | <span style="color: #8B0000; font-weight: bold;">745.0</span> | <span style="color: #8B0000; font-weight: bold;">579.0</span> |
 | **2020/07** | **51.39** | <span style="color: #DC143C; font-weight: bold;">+26.7</span> | <span style="color: #FF4500; font-weight: bold;">+30.7</span> | **650** | <span style="color: #8B0000; font-weight: bold;">818.0</span> | <span style="color: #8B0000; font-weight: bold;">633.0</span> |
 | **2020/06** | **54.67** | <span style="color: #FF4500; font-weight: bold;">+35.5</span> | <span style="color: #FF4500; font-weight: bold;">+31.4</span> | **716** | <span style="color: #8B0000; font-weight: bold;">737.0</span> | <span style="color: #8B0000; font-weight: bold;">565.0</span> |
@@ -330,7 +330,7 @@ description: 月營收表 富邦媒 (8454) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

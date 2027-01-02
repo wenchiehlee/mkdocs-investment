@@ -25,7 +25,7 @@ description: 月營收表 智原 (3035) - 自動產生
     **:building_construction: 公司名稱**: 智原  
     **:identification_card: 股票代號**: 3035  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 智原 (3035) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **49.73** | **106.81** | **262.43** |
-| **P/E倍數** | **40.82** | **84.46** | **206.53** |
+| **EPS(元)** | **49.55** | **108.22** | **261.57** |
+| **P/E倍數** | **40.83** | **85.39** | **206.24** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 智原 歷史平均獲利能力 (σup=155.62, σlo=57.08)
-    - **P/Ebase**: 智原 歷史平均估值水準 (σup=122.07, σlo=43.64)
+    - **EPSbase**: 智原 歷史平均獲利能力 (σup=153.35, σlo=58.66)
+    - **P/Ebase**: 智原 歷史平均估值水準 (σup=120.84, σlo=44.56)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 智原 (3035) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **14.28** | <span style="color: #FF6347; font-weight: bold;">+40.5</span> | <span style="color: #006400; font-weight: bold;">-28.2</span> | **174.5** | N/A | N/A |
-| **2026/10** | **12.41** | <span style="color: #FF6347; font-weight: bold;">+48.9</span> | <span style="color: #228B22; font-weight: bold;">-32.5</span> | **213.5** | <span style="color: #B22222; font-weight: bold;">223.5</span> | <span style="color: #B22222; font-weight: bold;">196.0</span> |
+| **2026/11** | **14.28** | <span style="color: #FF6347; font-weight: bold;">+40.5</span> | <span style="color: #006400; font-weight: bold;">-28.2</span> | **174.5** | <span style="color: #B22222; font-weight: bold;">213.5</span> | <span style="color: #B22222; font-weight: bold;">147.5</span> |
+| **2026/10** | **12.41** | <span style="color: #FF6347; font-weight: bold;">+48.9</span> | <span style="color: #228B22; font-weight: bold;">-32.5</span> | **213.5** | <span style="color: #B22222; font-weight: bold;">231.5</span> | <span style="color: #B22222; font-weight: bold;">186.0</span> |
 | **2026/09** | **14.18** | <span style="color: #8B0000; font-weight: bold;">+4.41</span> | <span style="color: #228B22; font-weight: bold;">-37</span> | **210.5** | <span style="color: #B22222; font-weight: bold;">217.0</span> | <span style="color: #B22222; font-weight: bold;">165.0</span> |
 | **2026/08** | **11.84** | <span style="color: #DC143C; font-weight: bold;">+29.9</span> | <span style="color: #32CD32; font-weight: bold;">-41.1</span> | **175** | <span style="color: #8B0000; font-weight: bold;">184.5</span> | <span style="color: #B22222; font-weight: bold;">146.5</span> |
 | **2026/07** | **10.62** | <span style="color: #8B0000; font-weight: bold;">+9.96</span> | <span style="color: #32CD32; font-weight: bold;">-46.1</span> | **149.5** | <span style="color: #B22222; font-weight: bold;">225.0</span> | <span style="color: #B22222; font-weight: bold;">148.5</span> |
@@ -111,14 +111,14 @@ description: 月營收表 智原 (3035) - 自動產生
 | **2024/06** | **9.17** | <span style="color: #002818; font-weight: bold;">-6.98</span> | <span style="color: #004225; font-weight: bold;">-15.4</span> | **336** | <span style="color: #FF4500; font-weight: bold;">343.5</span> | <span style="color: #FF4500; font-weight: bold;">291.5</span> |
 | **2024/05** | **8.71** | <span style="color: #004225; font-weight: bold;">-10.3</span> | <span style="color: #004225; font-weight: bold;">-17</span> | **297.5** | <span style="color: #DC143C; font-weight: bold;">307.5</span> | <span style="color: #FF4500; font-weight: bold;">269.0</span> |
 | **2024/04** | **8.61** | <span style="color: #004225; font-weight: bold;">-10.3</span> | <span style="color: #004225; font-weight: bold;">-18.5</span> | **294** | <span style="color: #FF4500; font-weight: bold;">354.0</span> | <span style="color: #FF4500; font-weight: bold;">277.5</span> |
-| **2024/03** | **8.45** | <span style="color: #006400; font-weight: bold;">-23.9</span> | <span style="color: #006400; font-weight: bold;">-21</span> | **344** | <span style="color: #FF4500; font-weight: bold;">416.0</span> | <span style="color: #FF6347; font-weight: bold;">333.5</span> |
+| **2024/03** | **8.45** | <span style="color: #006400; font-weight: bold;">-23.9</span> | <span style="color: #006400; font-weight: bold;">-21</span> | **344** | <span style="color: #FF6347; font-weight: bold;">416.0</span> | <span style="color: #FF6347; font-weight: bold;">333.5</span> |
 | **2024/02** | **8.23** | <span style="color: #006400; font-weight: bold;">-23.6</span> | <span style="color: #004225; font-weight: bold;">-19.4</span> | **387** | <span style="color: #FF6347; font-weight: bold;">459.5</span> | <span style="color: #FF6347; font-weight: bold;">375.0</span> |
 | **2024/01** | **9.11** | <span style="color: #004225; font-weight: bold;">-15.3</span> | <span style="color: #004225; font-weight: bold;">-15.3</span> | **416.5** | <span style="color: #FF6347; font-weight: bold;">448.0</span> | <span style="color: #FF6347; font-weight: bold;">350.5</span> |
 | **2023/12** | **9.64** | <span style="color: #004225; font-weight: bold;">-11.3</span> | <span style="color: #002818; font-weight: bold;">-8.41</span> | **357** | <span style="color: #FF4500; font-weight: bold;">396.0</span> | <span style="color: #FF6347; font-weight: bold;">348.5</span> |
 | **2023/11** | **9.33** | <span style="color: #004225; font-weight: bold;">-12.2</span> | <span style="color: #002818; font-weight: bold;">-8.15</span> | **385.5** | <span style="color: #FF4500; font-weight: bold;">388.0</span> | <span style="color: #FF4500; font-weight: bold;">296.0</span> |
 | **2023/10** | **9.27** | <span style="color: #004225; font-weight: bold;">-15.7</span> | <span style="color: #002818; font-weight: bold;">-7.75</span> | **302** | <span style="color: #FF4500; font-weight: bold;">367.0</span> | <span style="color: #FF4500; font-weight: bold;">297.5</span> |
 | **2023/09** | **9.85** | <span style="color: #002818; font-weight: bold;">-7.71</span> | <span style="color: #002818; font-weight: bold;">-6.86</span> | **306** | <span style="color: #FF4500; font-weight: bold;">374.0</span> | <span style="color: #FF4500; font-weight: bold;">291.5</span> |
-| **2023/08** | **9.9** | <span style="color: #002818; font-weight: bold;">-8.86</span> | <span style="color: #002818; font-weight: bold;">-6.75</span> | **345** | <span style="color: #FF4500; font-weight: bold;">373.0</span> | <span style="color: #DC143C; font-weight: bold;">267.0</span> |
+| **2023/08** | **9.9** | <span style="color: #002818; font-weight: bold;">-8.86</span> | <span style="color: #002818; font-weight: bold;">-6.75</span> | **345** | <span style="color: #FF4500; font-weight: bold;">373.0</span> | <span style="color: #FF4500; font-weight: bold;">267.0</span> |
 | **2023/07** | **9.87** | <span style="color: #002818; font-weight: bold;">-9.41</span> | <span style="color: #002818; font-weight: bold;">-6.45</span> | **326** | <span style="color: #FF4500; font-weight: bold;">403.0</span> | <span style="color: #DC143C; font-weight: bold;">215.0</span> |
 | **2023/06** | **9.86** | <span style="color: #004225; font-weight: bold;">-11.7</span> | <span style="color: #002818; font-weight: bold;">-5.96</span> | **211** | <span style="color: #B22222; font-weight: bold;">217.0</span> | <span style="color: #B22222; font-weight: bold;">167.0</span> |
 | **2023/05** | **9.71** | <span style="color: #004225; font-weight: bold;">-13.8</span> | <span style="color: #002818; font-weight: bold;">-4.78</span> | **171.5** | <span style="color: #8B0000; font-weight: bold;">176.5</span> | <span style="color: #B22222; font-weight: bold;">161.5</span> |
@@ -142,7 +142,7 @@ description: 月營收表 智原 (3035) - 自動產生
 | **2021/11** | **8.85** | <span style="color: #FF7F7F; font-weight: bold;">+82.8</span> | <span style="color: #FF6347; font-weight: bold;">+42.3</span> | **186** | <span style="color: #B22222; font-weight: bold;">219.0</span> | <span style="color: #B22222; font-weight: bold;">171.5</span> |
 | **2021/10** | **8.26** | <span style="color: #FF7F7F; font-weight: bold;">+73.6</span> | <span style="color: #FF4500; font-weight: bold;">+38</span> | **201** | <span style="color: #B22222; font-weight: bold;">215.5</span> | <span style="color: #8B0000; font-weight: bold;">102.5</span> |
 | **2021/09** | **8.4** | <span style="color: #FF7F7F; font-weight: bold;">+67.6</span> | <span style="color: #FF4500; font-weight: bold;">+33.8</span> | **115** | <span style="color: #8B0000; font-weight: bold;">122.5</span> | <span style="color: #8B0000; font-weight: bold;">93.4</span> |
-| **2021/08** | **7.31** | <span style="color: #FF6347; font-weight: bold;">+45.7</span> | <span style="color: #DC143C; font-weight: bold;">+29.1</span> | **99.2** | <span style="color: #8B0000; font-weight: bold;">117.5</span> | <span style="color: #8B0000; font-weight: bold;">84.8</span> |
+| **2021/08** | **7.31** | <span style="color: #FF6347; font-weight: bold;">+45.7</span> | <span style="color: #DC143C; font-weight: bold;">+29.1</span> | **99.2** | <span style="color: #8B0000; font-weight: bold;">117.5</span> | <span style="color: #002818; font-weight: bold;">84.8</span> |
 | **2021/07** | **6.47** | <span style="color: #FF4500; font-weight: bold;">+31.8</span> | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | **112.5** | <span style="color: #8B0000; font-weight: bold;">123.0</span> | <span style="color: #002818; font-weight: bold;">73.3</span> |
 | **2021/06** | **5.7** | <span style="color: #B22222; font-weight: bold;">+12.4</span> | <span style="color: #DC143C; font-weight: bold;">+25.3</span> | **76.1** | <span style="color: #002818; font-weight: bold;">80.5</span> | <span style="color: #002818; font-weight: bold;">67.5</span> |
 | **2021/05** | **5.6** | <span style="color: #DC143C; font-weight: bold;">+29.5</span> | <span style="color: #DC143C; font-weight: bold;">+28.5</span> | **68.4** | <span style="color: #004225; font-weight: bold;">74.6</span> | <span style="color: #004225; font-weight: bold;">52.3</span> |
@@ -184,7 +184,7 @@ description: 月營收表 智原 (3035) - 自動產生
 | **2018/05** | **3.63** | <span style="color: #006400; font-weight: bold;">-21.2</span> | <span style="color: #006400; font-weight: bold;">-29.9</span> | **63.4** | <span style="color: #004225; font-weight: bold;">69.8</span> | <span style="color: #004225; font-weight: bold;">61.1</span> |
 | **2018/04** | **3.21** | <span style="color: #32CD32; font-weight: bold;">-43.8</span> | <span style="color: #228B22; font-weight: bold;">-31.9</span> | **67** | <span style="color: #004225; font-weight: bold;">73.7</span> | <span style="color: #004225; font-weight: bold;">56.7</span> |
 | **2018/03** | **3.62** | <span style="color: #32CD32; font-weight: bold;">-42.7</span> | <span style="color: #006400; font-weight: bold;">-27.2</span> | **69.4** | <span style="color: #002818; font-weight: bold;">80.3</span> | <span style="color: #002818; font-weight: bold;">65.8</span> |
-| **2018/02** | **3.24** | <span style="color: #006400; font-weight: bold;">-20.2</span> | <span style="color: #004225; font-weight: bold;">-14.9</span> | **67.9** | <span style="color: #002818; font-weight: bold;">82.8</span> | <span style="color: #002818; font-weight: bold;">63.1</span> |
+| **2018/02** | **3.24** | <span style="color: #006400; font-weight: bold;">-20.2</span> | <span style="color: #004225; font-weight: bold;">-14.9</span> | **67.9** | <span style="color: #002818; font-weight: bold;">82.8</span> | <span style="color: #004225; font-weight: bold;">63.1</span> |
 | **2018/01** | **3.57** | <span style="color: #002818; font-weight: bold;">-9.44</span> | <span style="color: #002818; font-weight: bold;">-9.44</span> | **81.8** | <span style="color: #002818; font-weight: bold;">83.4</span> | <span style="color: #004225; font-weight: bold;">54.5</span> |
 | **2017/12** | **3.21** | <span style="color: #228B22; font-weight: bold;">-36.2</span> | <span style="color: #8B0000; font-weight: bold;">+1.56</span> | **57.9** | <span style="color: #004225; font-weight: bold;">66.7</span> | <span style="color: #004225; font-weight: bold;">55.4</span> |
 | **2017/11** | **4** | <span style="color: #002818; font-weight: bold;">-0.27</span> | <span style="color: #8B0000; font-weight: bold;">+5.56</span> | **63.9** | <span style="color: #004225; font-weight: bold;">67.8</span> | <span style="color: #004225; font-weight: bold;">46.2</span> |
@@ -413,7 +413,7 @@ description: 月營收表 智原 (3035) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

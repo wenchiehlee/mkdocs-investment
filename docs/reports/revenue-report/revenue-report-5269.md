@@ -25,7 +25,7 @@ description: 月營收表 祥碩 (5269) - 自動產生
     **:building_construction: 公司名稱**: 祥碩  
     **:identification_card: 股票代號**: 5269  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 祥碩 (5269) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **295.81** | **957.58** | **1822.06** |
-| **P/E倍數** | **236.13** | **755.12** | **1446.96** |
+| **EPS(元)** | **296.19** | **963.41** | **1814.96** |
+| **P/E倍數** | **236.32** | **757.99** | **1438.79** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 祥碩 歷史平均獲利能力 (σup=864.48, σlo=661.76)
-    - **P/Ebase**: 祥碩 歷史平均估值水準 (σup=691.84, σlo=518.99)
+    - **EPSbase**: 祥碩 歷史平均獲利能力 (σup=851.55, σlo=667.21)
+    - **P/Ebase**: 祥碩 歷史平均估值水準 (σup=680.80, σlo=521.67)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 祥碩 (5269) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **6.59** | <span style="color: #32CD32; font-weight: bold;">-44.4</span> | <span style="color: #004225; font-weight: bold;">-17.6</span> | **1150** | N/A | N/A |
-| **2026/10** | **5.7** | <span style="color: #90EE90; font-weight: bold;">-52.1</span> | <span style="color: #004225; font-weight: bold;">-14.7</span> | **1465** | <span style="color: #B22222; font-weight: bold;">1575.0</span> | <span style="color: #DC143C; font-weight: bold;">1450.0</span> |
+| **2026/11** | **6.59** | <span style="color: #32CD32; font-weight: bold;">-44.4</span> | <span style="color: #004225; font-weight: bold;">-17.6</span> | **1150** | <span style="color: #B22222; font-weight: bold;">1485.0</span> | <span style="color: #8B0000; font-weight: bold;">1020.0</span> |
+| **2026/10** | **5.7** | <span style="color: #90EE90; font-weight: bold;">-52.1</span> | <span style="color: #004225; font-weight: bold;">-14.7</span> | **1465** | <span style="color: #B22222; font-weight: bold;">1575.0</span> | <span style="color: #B22222; font-weight: bold;">1410.0</span> |
 | **2026/09** | **9.95** | <span style="color: #006400; font-weight: bold;">-30</span> | <span style="color: #004225; font-weight: bold;">-10.2</span> | **1460** | <span style="color: #B22222; font-weight: bold;">1505.0</span> | <span style="color: #B22222; font-weight: bold;">1300.0</span> |
 | **2026/08** | **8.82** | <span style="color: #228B22; font-weight: bold;">-32.5</span> | <span style="color: #002818; font-weight: bold;">-6.92</span> | **1425** | <span style="color: #B22222; font-weight: bold;">1495.0</span> | <span style="color: #B22222; font-weight: bold;">1295.0</span> |
 | **2026/07** | **7.83** | <span style="color: #228B22; font-weight: bold;">-38</span> | <span style="color: #002818; font-weight: bold;">-2.25</span> | **1315** | <span style="color: #B22222; font-weight: bold;">1585.0</span> | <span style="color: #B22222; font-weight: bold;">1285.0</span> |
@@ -93,7 +93,7 @@ description: 月營收表 祥碩 (5269) - 自動產生
 | **2025/12** | **11.43** | <span style="color: #FF7F7F; font-weight: bold;">+79.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+66</span> | **1210** | <span style="color: #8B0000; font-weight: bold;">1290.0</span> | <span style="color: #B22222; font-weight: bold;">1130.0</span> |
 | **2025/11** | **11.86** | <span style="color: #FF7F7F; font-weight: bold;">+85.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+64.8</span> | **1295** | <span style="color: #B22222; font-weight: bold;">1525.0</span> | <span style="color: #B22222; font-weight: bold;">1150.0</span> |
 | **2025/10** | **11.9** | <span style="color: #FF7F7F; font-weight: bold;">+91.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+62.9</span> | **1445** | <span style="color: #B22222; font-weight: bold;">1540.0</span> | <span style="color: #B22222; font-weight: bold;">1410.0</span> |
-| **2025/09** | **14.22** | <span style="color: #FF7F7F; font-weight: bold;">+169.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+60.1</span> | **1480** | <span style="color: #B22222; font-weight: bold;">1720.0</span> | <span style="color: #B22222; font-weight: bold;">1440.0</span> |
+| **2025/09** | **14.22** | <span style="color: #FF7F7F; font-weight: bold;">+169.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+60.1</span> | **1480** | <span style="color: #B22222; font-weight: bold;">1720.0</span> | <span style="color: #DC143C; font-weight: bold;">1440.0</span> |
 | **2025/08** | **13.07** | <span style="color: #FF7F7F; font-weight: bold;">+62.6</span> | <span style="color: #FF6347; font-weight: bold;">+49.8</span> | **1650** | <span style="color: #DC143C; font-weight: bold;">1970.0</span> | <span style="color: #DC143C; font-weight: bold;">1645.0</span> |
 | **2025/07** | **12.63** | <span style="color: #FF7F7F; font-weight: bold;">+58.8</span> | <span style="color: #FF6347; font-weight: bold;">+47.7</span> | **1910** | <span style="color: #DC143C; font-weight: bold;">2030.0</span> | <span style="color: #DC143C; font-weight: bold;">1775.0</span> |
 | **2025/06** | **11.18** | <span style="color: #FF7F7F; font-weight: bold;">+90.7</span> | <span style="color: #FF6347; font-weight: bold;">+45.6</span> | **1910** | <span style="color: #DC143C; font-weight: bold;">2055.0</span> | <span style="color: #DC143C; font-weight: bold;">1740.0</span> |
@@ -140,14 +140,14 @@ description: 月營收表 祥碩 (5269) - 自動產生
 | **2022/01** | **5.79** | <span style="color: #004225; font-weight: bold;">-13</span> | <span style="color: #004225; font-weight: bold;">-13</span> | **1550** | <span style="color: #DC143C; font-weight: bold;">1840.0</span> | <span style="color: #DC143C; font-weight: bold;">1480.0</span> |
 | **2021/12** | **3.76** | <span style="color: #32CD32; font-weight: bold;">-42.6</span> | <span style="color: #004225; font-weight: bold;">-14</span> | **1820** | <span style="color: #DC143C; font-weight: bold;">2070.0</span> | <span style="color: #DC143C; font-weight: bold;">1735.0</span> |
 | **2021/11** | **3.79** | <span style="color: #32CD32; font-weight: bold;">-43.5</span> | <span style="color: #004225; font-weight: bold;">-11</span> | **1945** | <span style="color: #DC143C; font-weight: bold;">2015.0</span> | <span style="color: #DC143C; font-weight: bold;">1595.0</span> |
-| **2021/10** | **4.17** | <span style="color: #228B22; font-weight: bold;">-38.1</span> | <span style="color: #002818; font-weight: bold;">-7.19</span> | **1625** | <span style="color: #B22222; font-weight: bold;">1775.0</span> | <span style="color: #B22222; font-weight: bold;">1440.0</span> |
+| **2021/10** | **4.17** | <span style="color: #228B22; font-weight: bold;">-38.1</span> | <span style="color: #002818; font-weight: bold;">-7.19</span> | **1625** | <span style="color: #B22222; font-weight: bold;">1775.0</span> | <span style="color: #DC143C; font-weight: bold;">1440.0</span> |
 | **2021/09** | **5.58** | <span style="color: #228B22; font-weight: bold;">-31.6</span> | <span style="color: #002818; font-weight: bold;">-3.01</span> | **1670** | <span style="color: #FF4500; font-weight: bold;">2455.0</span> | <span style="color: #DC143C; font-weight: bold;">1645.0</span> |
 | **2021/08** | **5.67** | <span style="color: #004225; font-weight: bold;">-16.1</span> | <span style="color: #8B0000; font-weight: bold;">+2.58</span> | **2075** | <span style="color: #FF4500; font-weight: bold;">2280.0</span> | <span style="color: #DC143C; font-weight: bold;">1740.0</span> |
 | **2021/07** | **6.61** | <span style="color: #B22222; font-weight: bold;">+10.1</span> | <span style="color: #8B0000; font-weight: bold;">+6.2</span> | **1955** | <span style="color: #DC143C; font-weight: bold;">2125.0</span> | <span style="color: #B22222; font-weight: bold;">1345.0</span> |
 | **2021/06** | **5.29** | <span style="color: #8B0000; font-weight: bold;">+0.89</span> | <span style="color: #8B0000; font-weight: bold;">+5.4</span> | **1345** | <span style="color: #B22222; font-weight: bold;">1570.0</span> | <span style="color: #B22222; font-weight: bold;">1310.0</span> |
 | **2021/05** | **4.97** | <span style="color: #FF6347; font-weight: bold;">+46.4</span> | <span style="color: #8B0000; font-weight: bold;">+6.4</span> | **1510** | <span style="color: #B22222; font-weight: bold;">1555.0</span> | <span style="color: #8B0000; font-weight: bold;">955.0</span> |
 | **2021/04** | **4.45** | <span style="color: #8B0000; font-weight: bold;">+0.08</span> | <span style="color: #002818; font-weight: bold;">-0.29</span> | **1180** | <span style="color: #B22222; font-weight: bold;">1530.0</span> | <span style="color: #8B0000; font-weight: bold;">1065.0</span> |
-| **2021/03** | **5.09** | <span style="color: #006400; font-weight: bold;">-27.5</span> | <span style="color: #002818; font-weight: bold;">-0.4</span> | **1490** | <span style="color: #B22222; font-weight: bold;">1765.0</span> | <span style="color: #B22222; font-weight: bold;">1445.0</span> |
+| **2021/03** | **5.09** | <span style="color: #006400; font-weight: bold;">-27.5</span> | <span style="color: #002818; font-weight: bold;">-0.4</span> | **1490** | <span style="color: #B22222; font-weight: bold;">1765.0</span> | <span style="color: #DC143C; font-weight: bold;">1445.0</span> |
 | **2021/02** | **4.06** | <span style="color: #228B22; font-weight: bold;">-32.8</span> | <span style="color: #DC143C; font-weight: bold;">+21.1</span> | **1700** | <span style="color: #DC143C; font-weight: bold;">2140.0</span> | <span style="color: #DC143C; font-weight: bold;">1640.0</span> |
 | **2021/01** | **6.65** | <span style="color: #FF7F7F; font-weight: bold;">+137.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+137.6</span> | **1905** | <span style="color: #DC143C; font-weight: bold;">1970.0</span> | <span style="color: #DC143C; font-weight: bold;">1565.0</span> |
 | **2020/12** | **6.55** | <span style="color: #FF7F7F; font-weight: bold;">+51.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+86.5</span> | **1570** | <span style="color: #B22222; font-weight: bold;">1790.0</span> | <span style="color: #DC143C; font-weight: bold;">1520.0</span> |
@@ -354,7 +354,7 @@ description: 月營收表 祥碩 (5269) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

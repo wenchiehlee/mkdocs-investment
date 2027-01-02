@@ -25,7 +25,7 @@ description: 月營收表 力積電 (6770) - 自動產生
     **:building_construction: 公司名稱**: 力積電  
     **:identification_card: 股票代號**: 6770  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 力積電 (6770) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **25.89** | **40.94** | **72.65** |
-| **P/E倍數** | **21.16** | **32.81** | **54.14** |
+| **EPS(元)** | **25.96** | **41.63** | **71.89** |
+| **P/E倍數** | **21.49** | **33.01** | **53.79** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 力積電 歷史平均獲利能力 (σup=31.71, σlo=15.05)
-    - **P/Ebase**: 力積電 歷史平均估值水準 (σup=21.32, σlo=11.65)
+    - **EPSbase**: 力積電 歷史平均獲利能力 (σup=30.26, σlo=15.67)
+    - **P/Ebase**: 力積電 歷史平均估值水準 (σup=20.78, σlo=11.52)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,10 +79,10 @@ description: 月營收表 力積電 (6770) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **83.11** | <span style="color: #FF7F7F; font-weight: bold;">+103.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+61.4</span> | **53.7** | N/A | N/A |
-| **2026/10** | **80.28** | <span style="color: #FF7F7F; font-weight: bold;">+94.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+57</span> | **66.6** | <span style="color: #DC143C; font-weight: bold;">78.1</span> | <span style="color: #FF4500; font-weight: bold;">70.7</span> |
+| **2026/11** | **83.11** | <span style="color: #FF7F7F; font-weight: bold;">+103.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+61.4</span> | **53.7** | <span style="color: #B22222; font-weight: bold;">66.3</span> | <span style="color: #B22222; font-weight: bold;">43.7</span> |
+| **2026/10** | **80.28** | <span style="color: #FF7F7F; font-weight: bold;">+94.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+57</span> | **66.6** | <span style="color: #DC143C; font-weight: bold;">78.1</span> | <span style="color: #DC143C; font-weight: bold;">63.0</span> |
 | **2026/09** | **76.65** | <span style="color: #FF7F7F; font-weight: bold;">+94</span> | <span style="color: #FF7F7F; font-weight: bold;">+52.5</span> | **75.3** | <span style="color: #DC143C; font-weight: bold;">75.4</span> | <span style="color: #FF4500; font-weight: bold;">66.7</span> |
-| **2026/08** | **70.09** | <span style="color: #FF7F7F; font-weight: bold;">+76.2</span> | <span style="color: #FF6347; font-weight: bold;">+47.1</span> | **73** | <span style="color: #DC143C; font-weight: bold;">81.8</span> | <span style="color: #B22222; font-weight: bold;">53.9</span> |
+| **2026/08** | **70.09** | <span style="color: #FF7F7F; font-weight: bold;">+76.2</span> | <span style="color: #FF6347; font-weight: bold;">+47.1</span> | **73** | <span style="color: #DC143C; font-weight: bold;">81.8</span> | <span style="color: #DC143C; font-weight: bold;">53.9</span> |
 | **2026/07** | **66.69** | <span style="color: #FF7F7F; font-weight: bold;">+70.5</span> | <span style="color: #FF6347; font-weight: bold;">+42.7</span> | **54.5** | <span style="color: #DC143C; font-weight: bold;">80.5</span> | <span style="color: #B22222; font-weight: bold;">48.0</span> |
 | **2026/06** | **64.74** | <span style="color: #FF7F7F; font-weight: bold;">+68.8</span> | <span style="color: #FF4500; font-weight: bold;">+37.8</span> | **79.7** | <span style="color: #FF4500; font-weight: bold;">94.5</span> | <span style="color: #DC143C; font-weight: bold;">62.1</span> |
 | **2026/05** | **57.7** | <span style="color: #FF7F7F; font-weight: bold;">+58.9</span> | <span style="color: #FF4500; font-weight: bold;">+31.4</span> | **88.7** | <span style="color: #FF4500; font-weight: bold;">88.7</span> | <span style="color: #B22222; font-weight: bold;">51.6</span> |
@@ -123,8 +123,8 @@ description: 月營收表 力積電 (6770) - 自動產生
 | **2023/06** | **34.29** | <span style="color: #90EE90; font-weight: bold;">-51.7</span> | <span style="color: #32CD32; font-weight: bold;">-47.2</span> | **30.95** | <span style="color: #004225; font-weight: bold;">33.1</span> | <span style="color: #002818; font-weight: bold;">30.55</span> |
 | **2023/05** | **37.12** | <span style="color: #32CD32; font-weight: bold;">-49.8</span> | <span style="color: #32CD32; font-weight: bold;">-46.3</span> | **30.9** | <span style="color: #004225; font-weight: bold;">31.3</span> | <span style="color: #002818; font-weight: bold;">29.5</span> |
 | **2023/04** | **38.68** | <span style="color: #32CD32; font-weight: bold;">-47.2</span> | <span style="color: #32CD32; font-weight: bold;">-45.4</span> | **29.7** | <span style="color: #004225; font-weight: bold;">33.4</span> | <span style="color: #002818; font-weight: bold;">29.1</span> |
-| **2023/03** | **38.26** | <span style="color: #32CD32; font-weight: bold;">-46.9</span> | <span style="color: #32CD32; font-weight: bold;">-44.7</span> | **33.1** | <span style="color: #002818; font-weight: bold;">36.2</span> | <span style="color: #8B0000; font-weight: bold;">32.85</span> |
-| **2023/02** | **36.91** | <span style="color: #32CD32; font-weight: bold;">-44.2</span> | <span style="color: #32CD32; font-weight: bold;">-43.6</span> | **33.3** | <span style="color: #002818; font-weight: bold;">35.85</span> | <span style="color: #8B0000; font-weight: bold;">33.0</span> |
+| **2023/03** | **38.26** | <span style="color: #32CD32; font-weight: bold;">-46.9</span> | <span style="color: #32CD32; font-weight: bold;">-44.7</span> | **33.1** | <span style="color: #002818; font-weight: bold;">36.2</span> | <span style="color: #002818; font-weight: bold;">32.85</span> |
+| **2023/02** | **36.91** | <span style="color: #32CD32; font-weight: bold;">-44.2</span> | <span style="color: #32CD32; font-weight: bold;">-43.6</span> | **33.3** | <span style="color: #002818; font-weight: bold;">35.85</span> | <span style="color: #002818; font-weight: bold;">33.0</span> |
 | **2023/01** | **39.32** | <span style="color: #32CD32; font-weight: bold;">-42.9</span> | <span style="color: #32CD32; font-weight: bold;">-42.9</span> | **34.3** | <span style="color: #002818; font-weight: bold;">34.45</span> | <span style="color: #002818; font-weight: bold;">31.4</span> |
 | **2022/12** | **41** | <span style="color: #32CD32; font-weight: bold;">-40.3</span> | <span style="color: #B22222; font-weight: bold;">+15.9</span> | **31.85** | <span style="color: #002818; font-weight: bold;">35.65</span> | <span style="color: #002818; font-weight: bold;">31.4</span> |
 | **2022/11** | **45.42** | <span style="color: #228B22; font-weight: bold;">-32.4</span> | <span style="color: #DC143C; font-weight: bold;">+22.5</span> | **33.3** | <span style="color: #002818; font-weight: bold;">34.8</span> | <span style="color: #002818; font-weight: bold;">30.6</span> |
@@ -253,7 +253,7 @@ description: 月營收表 力積電 (6770) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

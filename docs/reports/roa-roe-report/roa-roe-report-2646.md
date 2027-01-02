@@ -1,6 +1,6 @@
 ---
 authors: [wenchiehlee]
-date: 2027-01-01
+date: 2027-01-02
 categories:
   - 股票
   - ROE/ROA
@@ -37,4 +37,4 @@ description: ROA/ROE 報告 星宇航空 (2646) - 資料不足
 
 ---
 *本報告由 Stock Analysis System 自動生成*
-*產生時間：2027-01-01 22:45:20 CST*
+*產生時間：2027-01-02 08:18:54 CST*

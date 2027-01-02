@@ -25,7 +25,7 @@ description: 月營收表 宏碁資訊 (6811) - 自動產生
     **:building_construction: 公司名稱**: 宏碁資訊  
     **:identification_card: 股票代號**: 6811  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 宏碁資訊 (6811) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **194.67** | **261.12** | **316.92** |
-| **P/E倍數** | **157.08** | **215.86** | **250.22** |
+| **EPS(元)** | **196.56** | **263.19** | **318.88** |
+| **P/E倍數** | **158.17** | **215.59** | **249.70** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 宏碁資訊 歷史平均獲利能力 (σup=55.80, σlo=66.45)
-    - **P/Ebase**: 宏碁資訊 歷史平均估值水準 (σup=34.36, σlo=58.78)
+    - **EPSbase**: 宏碁資訊 歷史平均獲利能力 (σup=55.69, σlo=66.63)
+    - **P/Ebase**: 宏碁資訊 歷史平均估值水準 (σup=34.10, σlo=57.42)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 宏碁資訊 (6811) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **8.68** | <span style="color: #FF7F7F; font-weight: bold;">+62.3</span> | <span style="color: #FF4500; font-weight: bold;">+38.6</span> | **225.5** | N/A | N/A |
-| **2026/10** | **11.96** | <span style="color: #FF7F7F; font-weight: bold;">+75.8</span> | <span style="color: #FF4500; font-weight: bold;">+37</span> | **278** | <span style="color: #B22222; font-weight: bold;">290.0</span> | <span style="color: #B22222; font-weight: bold;">238.0</span> |
+| **2026/11** | **8.68** | <span style="color: #FF7F7F; font-weight: bold;">+62.3</span> | <span style="color: #FF4500; font-weight: bold;">+38.6</span> | **225.5** | <span style="color: #8B0000; font-weight: bold;">282.0</span> | <span style="color: #002818; font-weight: bold;">190.5</span> |
+| **2026/10** | **11.96** | <span style="color: #FF7F7F; font-weight: bold;">+75.8</span> | <span style="color: #FF4500; font-weight: bold;">+37</span> | **278** | <span style="color: #B22222; font-weight: bold;">293.0</span> | <span style="color: #B22222; font-weight: bold;">238.0</span> |
 | **2026/09** | **15.3** | <span style="color: #FF7F7F; font-weight: bold;">+97.4</span> | <span style="color: #FF4500; font-weight: bold;">+33.4</span> | **240.5** | <span style="color: #8B0000; font-weight: bold;">272.5</span> | <span style="color: #8B0000; font-weight: bold;">219.0</span> |
 | **2026/08** | **11.7** | <span style="color: #FF7F7F; font-weight: bold;">+77.1</span> | <span style="color: #DC143C; font-weight: bold;">+25.8</span> | **223.5** | <span style="color: #002818; font-weight: bold;">247.0</span> | <span style="color: #002818; font-weight: bold;">212.0</span> |
 | **2026/07** | **11.22** | <span style="color: #FF6347; font-weight: bold;">+46.8</span> | <span style="color: #DC143C; font-weight: bold;">+20.1</span> | **216.5** | <span style="color: #002818; font-weight: bold;">253.0</span> | <span style="color: #002818; font-weight: bold;">207.0</span> |
@@ -97,7 +97,7 @@ description: 月營收表 宏碁資訊 (6811) - 自動產生
 | **2025/08** | **6.61** | <span style="color: #8B0000; font-weight: bold;">+9.91</span> | <span style="color: #B22222; font-weight: bold;">+12.6</span> | **263** | <span style="color: #8B0000; font-weight: bold;">270.0</span> | <span style="color: #8B0000; font-weight: bold;">232.0</span> |
 | **2025/07** | **7.64** | <span style="color: #B22222; font-weight: bold;">+18.4</span> | <span style="color: #B22222; font-weight: bold;">+12.9</span> | **234.5** | <span style="color: #002818; font-weight: bold;">246.5</span> | <span style="color: #8B0000; font-weight: bold;">228.0</span> |
 | **2025/06** | **14.15** | <span style="color: #B22222; font-weight: bold;">+11.2</span> | <span style="color: #B22222; font-weight: bold;">+12.1</span> | **241.5** | <span style="color: #002818; font-weight: bold;">256.0</span> | <span style="color: #8B0000; font-weight: bold;">225.5</span> |
-| **2025/05** | **4.41** | <span style="color: #B22222; font-weight: bold;">+12.2</span> | <span style="color: #B22222; font-weight: bold;">+12.4</span> | **239.5** | <span style="color: #8B0000; font-weight: bold;">263.0</span> | <span style="color: #B22222; font-weight: bold;">234.5</span> |
+| **2025/05** | **4.41** | <span style="color: #B22222; font-weight: bold;">+12.2</span> | <span style="color: #B22222; font-weight: bold;">+12.4</span> | **239.5** | <span style="color: #002818; font-weight: bold;">263.0</span> | <span style="color: #B22222; font-weight: bold;">234.5</span> |
 | **2025/04** | **7.12** | <span style="color: #002818; font-weight: bold;">-1.63</span> | <span style="color: #B22222; font-weight: bold;">+12.5</span> | **238.5** | <span style="color: #002818; font-weight: bold;">248.0</span> | <span style="color: #004225; font-weight: bold;">175.0</span> |
 | **2025/03** | **7.87** | <span style="color: #B22222; font-weight: bold;">+16.7</span> | <span style="color: #B22222; font-weight: bold;">+17.2</span> | **229** | <span style="color: #8B0000; font-weight: bold;">276.0</span> | <span style="color: #8B0000; font-weight: bold;">229.0</span> |
 | **2025/02** | **6.33** | <span style="color: #FF7F7F; font-weight: bold;">+60</span> | <span style="color: #B22222; font-weight: bold;">+17.4</span> | **275** | <span style="color: #B22222; font-weight: bold;">310.0</span> | <span style="color: #FF4500; font-weight: bold;">270.5</span> |
@@ -114,12 +114,12 @@ description: 月營收表 宏碁資訊 (6811) - 自動產生
 | **2024/03** | **6.74** | <span style="color: #8B0000; font-weight: bold;">+7.27</span> | <span style="color: #B22222; font-weight: bold;">+19.6</span> | **284** | <span style="color: #FF4500; font-weight: bold;">350.0</span> | <span style="color: #FF4500; font-weight: bold;">282.5</span> |
 | **2024/02** | **3.96** | <span style="color: #006400; font-weight: bold;">-24.1</span> | <span style="color: #DC143C; font-weight: bold;">+26.1</span> | **345.5** | <span style="color: #FF4500; font-weight: bold;">348.5</span> | <span style="color: #FF4500; font-weight: bold;">277.0</span> |
 | **2024/01** | **10.94** | <span style="color: #FF7F7F; font-weight: bold;">+65.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+65.6</span> | **287.5** | <span style="color: #B22222; font-weight: bold;">304.0</span> | <span style="color: #DC143C; font-weight: bold;">266.5</span> |
-| **2023/12** | **8.87** | <span style="color: #8B0000; font-weight: bold;">+3.11</span> | <span style="color: #8B0000; font-weight: bold;">+4.86</span> | **295** | <span style="color: #DC143C; font-weight: bold;">324.5</span> | <span style="color: #DC143C; font-weight: bold;">267.0</span> |
+| **2023/12** | **8.87** | <span style="color: #8B0000; font-weight: bold;">+3.11</span> | <span style="color: #8B0000; font-weight: bold;">+4.86</span> | **295** | <span style="color: #DC143C; font-weight: bold;">324.5</span> | <span style="color: #FF4500; font-weight: bold;">267.0</span> |
 | **2023/11** | **3.25** | <span style="color: #8B0000; font-weight: bold;">+6.49</span> | <span style="color: #8B0000; font-weight: bold;">+5.01</span> | **267** | <span style="color: #8B0000; font-weight: bold;">283.0</span> | <span style="color: #DC143C; font-weight: bold;">252.0</span> |
 | **2023/10** | **5.02** | <span style="color: #8B0000; font-weight: bold;">+0.52</span> | <span style="color: #8B0000; font-weight: bold;">+4.93</span> | **256** | <span style="color: #B22222; font-weight: bold;">293.0</span> | <span style="color: #DC143C; font-weight: bold;">250.5</span> |
 | **2023/09** | **7.08** | <span style="color: #8B0000; font-weight: bold;">+6.35</span> | <span style="color: #8B0000; font-weight: bold;">+5.33</span> | **258** | <span style="color: #DC143C; font-weight: bold;">342.0</span> | <span style="color: #B22222; font-weight: bold;">247.5</span> |
-| **2023/08** | **4.74** | <span style="color: #004225; font-weight: bold;">-13.1</span> | <span style="color: #8B0000; font-weight: bold;">+5.19</span> | **286** | <span style="color: #FF6347; font-weight: bold;">373.0</span> | <span style="color: #DC143C; font-weight: bold;">262.0</span> |
-| **2023/07** | **5.7** | <span style="color: #002818; font-weight: bold;">-5.86</span> | <span style="color: #8B0000; font-weight: bold;">+7.5</span> | **370** | <span style="color: #FF6347; font-weight: bold;">399.0</span> | <span style="color: #8B0000; font-weight: bold;">233.0</span> |
+| **2023/08** | **4.74** | <span style="color: #004225; font-weight: bold;">-13.1</span> | <span style="color: #8B0000; font-weight: bold;">+5.19</span> | **286** | <span style="color: #FF4500; font-weight: bold;">373.0</span> | <span style="color: #DC143C; font-weight: bold;">262.0</span> |
+| **2023/07** | **5.7** | <span style="color: #002818; font-weight: bold;">-5.86</span> | <span style="color: #8B0000; font-weight: bold;">+7.5</span> | **370** | <span style="color: #FF6347; font-weight: bold;">399.0</span> | <span style="color: #B22222; font-weight: bold;">233.0</span> |
 | **2023/06** | **12.51** | <span style="color: #8B0000; font-weight: bold;">+8.76</span> | <span style="color: #8B0000; font-weight: bold;">+9.68</span> | **237** | <span style="color: #8B0000; font-weight: bold;">279.0</span> | <span style="color: #8B0000; font-weight: bold;">220.0</span> |
 | **2023/05** | **3.31** | <span style="color: #004225; font-weight: bold;">-10.3</span> | <span style="color: #B22222; font-weight: bold;">+10.1</span> | **249.5** | <span style="color: #B22222; font-weight: bold;">303.5</span> | <span style="color: #B22222; font-weight: bold;">246.0</span> |
 | **2023/04** | **6.87** | <span style="color: #B22222; font-weight: bold;">+19.1</span> | <span style="color: #B22222; font-weight: bold;">+13.5</span> | **298** | <span style="color: #B22222; font-weight: bold;">298.0</span> | <span style="color: #8B0000; font-weight: bold;">216.5</span> |
@@ -128,9 +128,9 @@ description: 月營收表 宏碁資訊 (6811) - 自動產生
 | **2023/01** | **6.6** | <span style="color: #B22222; font-weight: bold;">+10.2</span> | <span style="color: #B22222; font-weight: bold;">+10.2</span> | **143** | <span style="color: #228B22; font-weight: bold;">148.0</span> | <span style="color: #006400; font-weight: bold;">136.0</span> |
 | **2022/12** | **8.6** | <span style="color: #FF4500; font-weight: bold;">+33.8</span> | <span style="color: #B22222; font-weight: bold;">+16.8</span> | **136** | <span style="color: #228B22; font-weight: bold;">141.5</span> | <span style="color: #228B22; font-weight: bold;">123.0</span> |
 | **2022/11** | **3.05** | <span style="color: #002818; font-weight: bold;">-8.26</span> | <span style="color: #B22222; font-weight: bold;">+14.9</span> | **127** | <span style="color: #228B22; font-weight: bold;">130.5</span> | <span style="color: #228B22; font-weight: bold;">109.0</span> |
-| **2022/10** | **4.99** | <span style="color: #B22222; font-weight: bold;">+10.7</span> | <span style="color: #B22222; font-weight: bold;">+16.3</span> | **109.5** | <span style="color: #228B22; font-weight: bold;">133.0</span> | <span style="color: #228B22; font-weight: bold;">100.0</span> |
-| **2022/09** | **6.66** | <span style="color: #002818; font-weight: bold;">-5.71</span> | <span style="color: #B22222; font-weight: bold;">+16.9</span> | **132** | <span style="color: #228B22; font-weight: bold;">152.5</span> | <span style="color: #006400; font-weight: bold;">128.0</span> |
-| **2022/08** | **5.45** | <span style="color: #B22222; font-weight: bold;">+18</span> | <span style="color: #DC143C; font-weight: bold;">+20.8</span> | **151.5** | <span style="color: #228B22; font-weight: bold;">159.5</span> | <span style="color: #006400; font-weight: bold;">128.0</span> |
+| **2022/10** | **4.99** | <span style="color: #B22222; font-weight: bold;">+10.7</span> | <span style="color: #B22222; font-weight: bold;">+16.3</span> | **109.5** | <span style="color: #228B22; font-weight: bold;">133.0</span> | <span style="color: #32CD32; font-weight: bold;">100.0</span> |
+| **2022/09** | **6.66** | <span style="color: #002818; font-weight: bold;">-5.71</span> | <span style="color: #B22222; font-weight: bold;">+16.9</span> | **132** | <span style="color: #228B22; font-weight: bold;">152.5</span> | <span style="color: #228B22; font-weight: bold;">128.0</span> |
+| **2022/08** | **5.45** | <span style="color: #B22222; font-weight: bold;">+18</span> | <span style="color: #DC143C; font-weight: bold;">+20.8</span> | **151.5** | <span style="color: #228B22; font-weight: bold;">159.5</span> | <span style="color: #228B22; font-weight: bold;">128.0</span> |
 | **2022/07** | **6.06** | <span style="color: #FF6347; font-weight: bold;">+45.5</span> | <span style="color: #DC143C; font-weight: bold;">+21.2</span> | **-** | N/A | N/A |
 | **2022/06** | **11.5** | <span style="color: #DC143C; font-weight: bold;">+25.6</span> | <span style="color: #B22222; font-weight: bold;">+18</span> | **-** | N/A | N/A |
 | **2022/05** | **3.69** | <span style="color: #004225; font-weight: bold;">-16.2</span> | <span style="color: #B22222; font-weight: bold;">+14.9</span> | **-** | N/A | N/A |
@@ -248,7 +248,7 @@ description: 月營收表 宏碁資訊 (6811) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -25,7 +25,7 @@ description: 月營收表 神盾 (6462) - 自動產生
     **:building_construction: 公司名稱**: 神盾  
     **:identification_card: 股票代號**: 6462  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 神盾 (6462) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **122.90** | **183.57** | **264.22** |
-| **P/E倍數** | **98.20** | **146.01** | **206.84** |
+| **EPS(元)** | **121.56** | **182.14** | **264.02** |
+| **P/E倍數** | **96.32** | **144.71** | **206.12** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 神盾 歷史平均獲利能力 (σup=80.65, σlo=60.67)
-    - **P/Ebase**: 神盾 歷史平均估值水準 (σup=60.83, σlo=47.81)
+    - **EPSbase**: 神盾 歷史平均獲利能力 (σup=81.88, σlo=60.58)
+    - **P/Ebase**: 神盾 歷史平均估值水準 (σup=61.41, σlo=48.39)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,13 +79,13 @@ description: 月營收表 神盾 (6462) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **3.68** | <span style="color: #228B22; font-weight: bold;">-31.3</span> | <span style="color: #FF6347; font-weight: bold;">+42.9</span> | **71.5** | N/A | N/A |
-| **2026/10** | **4.59** | <span style="color: #FF6347; font-weight: bold;">+45</span> | <span style="color: #FF7F7F; font-weight: bold;">+52.7</span> | **95.7** | <span style="color: #006400; font-weight: bold;">110.5</span> | <span style="color: #004225; font-weight: bold;">99.3</span> |
+| **2026/11** | **3.68** | <span style="color: #228B22; font-weight: bold;">-31.3</span> | <span style="color: #FF6347; font-weight: bold;">+42.9</span> | **71.5** | <span style="color: #006400; font-weight: bold;">95.8</span> | <span style="color: #228B22; font-weight: bold;">62.1</span> |
+| **2026/10** | **4.59** | <span style="color: #FF6347; font-weight: bold;">+45</span> | <span style="color: #FF7F7F; font-weight: bold;">+52.7</span> | **95.7** | <span style="color: #006400; font-weight: bold;">110.5</span> | <span style="color: #006400; font-weight: bold;">92.1</span> |
 | **2026/09** | **4.96** | <span style="color: #002818; font-weight: bold;">-0.27</span> | <span style="color: #FF7F7F; font-weight: bold;">+53.4</span> | **106** | <span style="color: #006400; font-weight: bold;">106.5</span> | <span style="color: #006400; font-weight: bold;">95.1</span> |
 | **2026/08** | **5.32** | <span style="color: #B22222; font-weight: bold;">+11.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+61.6</span> | **99.9** | <span style="color: #006400; font-weight: bold;">105.0</span> | <span style="color: #006400; font-weight: bold;">91.7</span> |
 | **2026/07** | **7.96** | <span style="color: #FF7F7F; font-weight: bold;">+63.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+70.4</span> | **93.7** | <span style="color: #006400; font-weight: bold;">121.5</span> | <span style="color: #006400; font-weight: bold;">88.0</span> |
 | **2026/06** | **3.71** | <span style="color: #006400; font-weight: bold;">-23.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+71.8</span> | **117.5** | <span style="color: #004225; font-weight: bold;">135.0</span> | <span style="color: #004225; font-weight: bold;">104.5</span> |
-| **2026/05** | **9.02** | <span style="color: #FF7F7F; font-weight: bold;">+135.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+97.6</span> | **125** | <span style="color: #002818; font-weight: bold;">160.5</span> | <span style="color: #004225; font-weight: bold;">122.0</span> |
+| **2026/05** | **9.02** | <span style="color: #FF7F7F; font-weight: bold;">+135.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+97.6</span> | **125** | <span style="color: #002818; font-weight: bold;">160.5</span> | <span style="color: #002818; font-weight: bold;">122.0</span> |
 | **2026/04** | **3.73** | <span style="color: #B22222; font-weight: bold;">+12</span> | <span style="color: #FF7F7F; font-weight: bold;">+87.4</span> | **122** | <span style="color: #004225; font-weight: bold;">144.5</span> | <span style="color: #004225; font-weight: bold;">99.4</span> |
 | **2026/03** | **7.8** | <span style="color: #FF7F7F; font-weight: bold;">+100.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+110.6</span> | **97.8** | <span style="color: #006400; font-weight: bold;">120.5</span> | <span style="color: #006400; font-weight: bold;">95.7</span> |
 | **2026/02** | **4.58** | <span style="color: #FF4500; font-weight: bold;">+32.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+116.4</span> | **120** | <span style="color: #004225; font-weight: bold;">124.5</span> | <span style="color: #004225; font-weight: bold;">105.5</span> |
@@ -101,7 +101,7 @@ description: 月營收表 神盾 (6462) - 自動產生
 | **2025/04** | **3.33** | <span style="color: #B22222; font-weight: bold;">+18.3</span> | <span style="color: #8B0000; font-weight: bold;">+8.67</span> | **97.3** | <span style="color: #006400; font-weight: bold;">112.5</span> | <span style="color: #006400; font-weight: bold;">81.2</span> |
 | **2025/03** | **3.89** | <span style="color: #B22222; font-weight: bold;">+13</span> | <span style="color: #8B0000; font-weight: bold;">+6.01</span> | **106** | <span style="color: #004225; font-weight: bold;">140.0</span> | <span style="color: #004225; font-weight: bold;">105.0</span> |
 | **2025/02** | **3.45** | <span style="color: #B22222; font-weight: bold;">+17.4</span> | <span style="color: #8B0000; font-weight: bold;">+2.4</span> | **141** | <span style="color: #002818; font-weight: bold;">166.5</span> | <span style="color: #002818; font-weight: bold;">141.0</span> |
-| **2025/01** | **3.44** | <span style="color: #002818; font-weight: bold;">-9.21</span> | <span style="color: #002818; font-weight: bold;">-9.21</span> | **154.5** | <span style="color: #002818; font-weight: bold;">177.0</span> | <span style="color: #002818; font-weight: bold;">146.0</span> |
+| **2025/01** | **3.44** | <span style="color: #002818; font-weight: bold;">-9.21</span> | <span style="color: #002818; font-weight: bold;">-9.21</span> | **154.5** | <span style="color: #002818; font-weight: bold;">177.0</span> | <span style="color: #8B0000; font-weight: bold;">146.0</span> |
 | **2024/12** | **5.31** | <span style="color: #B22222; font-weight: bold;">+13</span> | <span style="color: #DC143C; font-weight: bold;">+24.5</span> | **176.5** | <span style="color: #8B0000; font-weight: bold;">212.5</span> | <span style="color: #8B0000; font-weight: bold;">174.0</span> |
 | **2024/11** | **5.84** | <span style="color: #FF7F7F; font-weight: bold;">+63.3</span> | <span style="color: #DC143C; font-weight: bold;">+26.1</span> | **179** | <span style="color: #8B0000; font-weight: bold;">198.0</span> | <span style="color: #8B0000; font-weight: bold;">169.0</span> |
 | **2024/10** | **4.62** | <span style="color: #FF7F7F; font-weight: bold;">+54.5</span> | <span style="color: #DC143C; font-weight: bold;">+21.7</span> | **191.5** | <span style="color: #B22222; font-weight: bold;">230.0</span> | <span style="color: #B22222; font-weight: bold;">190.5</span> |
@@ -134,7 +134,7 @@ description: 月營收表 神盾 (6462) - 自動產生
 | **2022/07** | **2.59** | <span style="color: #FF7F7F; font-weight: bold;">+100</span> | <span style="color: #002818; font-weight: bold;">-1.97</span> | **80.9** | <span style="color: #228B22; font-weight: bold;">90.3</span> | <span style="color: #006400; font-weight: bold;">74.5</span> |
 | **2022/06** | **1.36** | <span style="color: #004225; font-weight: bold;">-17.5</span> | <span style="color: #002818; font-weight: bold;">-9.24</span> | **90** | <span style="color: #006400; font-weight: bold;">109.0</span> | <span style="color: #006400; font-weight: bold;">89.1</span> |
 | **2022/05** | **2.4** | <span style="color: #8B0000; font-weight: bold;">+5.48</span> | <span style="color: #002818; font-weight: bold;">-8.42</span> | **106** | <span style="color: #006400; font-weight: bold;">116.5</span> | <span style="color: #004225; font-weight: bold;">100.5</span> |
-| **2022/04** | **3.55** | <span style="color: #8B0000; font-weight: bold;">+4.38</span> | <span style="color: #004225; font-weight: bold;">-10.6</span> | **110.5** | <span style="color: #006400; font-weight: bold;">122.5</span> | <span style="color: #004225; font-weight: bold;">105.0</span> |
+| **2022/04** | **3.55** | <span style="color: #8B0000; font-weight: bold;">+4.38</span> | <span style="color: #004225; font-weight: bold;">-10.6</span> | **110.5** | <span style="color: #004225; font-weight: bold;">122.5</span> | <span style="color: #004225; font-weight: bold;">105.0</span> |
 | **2022/03** | **4.05** | <span style="color: #8B0000; font-weight: bold;">+9.37</span> | <span style="color: #004225; font-weight: bold;">-15.4</span> | **112** | <span style="color: #006400; font-weight: bold;">112.0</span> | <span style="color: #006400; font-weight: bold;">93.0</span> |
 | **2022/02** | **2.24** | <span style="color: #228B22; font-weight: bold;">-40</span> | <span style="color: #006400; font-weight: bold;">-28.2</span> | **104.5** | <span style="color: #006400; font-weight: bold;">116.0</span> | <span style="color: #004225; font-weight: bold;">104.0</span> |
 | **2022/01** | **2.88** | <span style="color: #004225; font-weight: bold;">-15.2</span> | <span style="color: #004225; font-weight: bold;">-15.2</span> | **109** | <span style="color: #006400; font-weight: bold;">118.0</span> | <span style="color: #004225; font-weight: bold;">108.0</span> |
@@ -171,11 +171,11 @@ description: 月營收表 神盾 (6462) - 自動產生
 | **2019/06** | **5.99** | <span style="color: #B22222; font-weight: bold;">+19.8</span> | <span style="color: #8B0000; font-weight: bold;">+5.72</span> | **242.5** | <span style="color: #B22222; font-weight: bold;">251.5</span> | <span style="color: #DC143C; font-weight: bold;">223.5</span> |
 | **2019/05** | **6.77** | <span style="color: #FF4500; font-weight: bold;">+33.4</span> | <span style="color: #8B0000; font-weight: bold;">+3.01</span> | **226** | <span style="color: #DC143C; font-weight: bold;">266.5</span> | <span style="color: #B22222; font-weight: bold;">202.5</span> |
 | **2019/04** | **6.23** | <span style="color: #FF4500; font-weight: bold;">+31.7</span> | <span style="color: #002818; font-weight: bold;">-4.29</span> | **259** | <span style="color: #DC143C; font-weight: bold;">301.0</span> | <span style="color: #FF4500; font-weight: bold;">239.0</span> |
-| **2019/03** | **5.99** | <span style="color: #B22222; font-weight: bold;">+16.2</span> | <span style="color: #004225; font-weight: bold;">-14.7</span> | **237** | <span style="color: #B22222; font-weight: bold;">247.5</span> | <span style="color: #B22222; font-weight: bold;">206.5</span> |
+| **2019/03** | **5.99** | <span style="color: #B22222; font-weight: bold;">+16.2</span> | <span style="color: #004225; font-weight: bold;">-14.7</span> | **237** | <span style="color: #B22222; font-weight: bold;">247.5</span> | <span style="color: #DC143C; font-weight: bold;">206.5</span> |
 | **2019/02** | **3.98** | <span style="color: #002818; font-weight: bold;">-5.6</span> | <span style="color: #006400; font-weight: bold;">-29</span> | **213** | <span style="color: #B22222; font-weight: bold;">234.0</span> | <span style="color: #B22222; font-weight: bold;">194.0</span> |
 | **2019/01** | **3.96** | <span style="color: #32CD32; font-weight: bold;">-43.1</span> | <span style="color: #32CD32; font-weight: bold;">-43.1</span> | **200** | <span style="color: #8B0000; font-weight: bold;">201.5</span> | <span style="color: #8B0000; font-weight: bold;">170.0</span> |
 | **2018/12** | **2.84** | <span style="color: #32CD32; font-weight: bold;">-47.2</span> | <span style="color: #DC143C; font-weight: bold;">+24.9</span> | **201** | <span style="color: #B22222; font-weight: bold;">228.5</span> | <span style="color: #8B0000; font-weight: bold;">152.5</span> |
-| **2018/11** | **4.05** | <span style="color: #DC143C; font-weight: bold;">+20.8</span> | <span style="color: #FF4500; font-weight: bold;">+34.1</span> | **166** | <span style="color: #002818; font-weight: bold;">171.5</span> | <span style="color: #006400; font-weight: bold;">98.0</span> |
+| **2018/11** | **4.05** | <span style="color: #DC143C; font-weight: bold;">+20.8</span> | <span style="color: #FF4500; font-weight: bold;">+34.1</span> | **166** | <span style="color: #002818; font-weight: bold;">171.5</span> | <span style="color: #004225; font-weight: bold;">98.0</span> |
 | **2018/10** | **5.15** | <span style="color: #FF4500; font-weight: bold;">+35</span> | <span style="color: #FF4500; font-weight: bold;">+35.3</span> | **97.2** | <span style="color: #006400; font-weight: bold;">115.0</span> | <span style="color: #006400; font-weight: bold;">84.1</span> |
 | **2018/09** | **4.93** | <span style="color: #8B0000; font-weight: bold;">+5.11</span> | <span style="color: #FF4500; font-weight: bold;">+35.3</span> | **110.5** | <span style="color: #002818; font-weight: bold;">161.0</span> | <span style="color: #004225; font-weight: bold;">100.0</span> |
 | **2018/08** | **6.24** | <span style="color: #B22222; font-weight: bold;">+14.8</span> | <span style="color: #FF6347; font-weight: bold;">+40</span> | **158** | <span style="color: #002818; font-weight: bold;">163.5</span> | <span style="color: #002818; font-weight: bold;">134.0</span> |
@@ -207,9 +207,9 @@ description: 月營收表 神盾 (6462) - 自動產生
 | **2016/06** | **0.345** | <span style="color: #FF7F7F; font-weight: bold;">+214.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+211</span> | **155** | <span style="color: #002818; font-weight: bold;">171.5</span> | <span style="color: #002818; font-weight: bold;">136.0</span> |
 | **2016/05** | **1.66** | <span style="color: #FF7F7F; font-weight: bold;">+332.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+210.6</span> | **141.5** | <span style="color: #004225; font-weight: bold;">144.0</span> | <span style="color: #002818; font-weight: bold;">123.5</span> |
 | **2016/04** | **0.514** | <span style="color: #FF7F7F; font-weight: bold;">+627</span> | <span style="color: #FF7F7F; font-weight: bold;">+139.4</span> | **138** | <span style="color: #004225; font-weight: bold;">147.5</span> | <span style="color: #002818; font-weight: bold;">128.0</span> |
-| **2016/03** | **0.144** | <span style="color: #FF7F7F; font-weight: bold;">+157.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+80.8</span> | **143.5** | <span style="color: #002818; font-weight: bold;">166.5</span> | <span style="color: #004225; font-weight: bold;">122.0</span> |
+| **2016/03** | **0.144** | <span style="color: #FF7F7F; font-weight: bold;">+157.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+80.8</span> | **143.5** | <span style="color: #002818; font-weight: bold;">166.5</span> | <span style="color: #002818; font-weight: bold;">122.0</span> |
 | **2016/02** | **0.733** | <span style="color: #FF7F7F; font-weight: bold;">+50.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+72.7</span> | **161** | <span style="color: #8B0000; font-weight: bold;">185.0</span> | <span style="color: #002818; font-weight: bold;">132.0</span> |
-| **2016/01** | **0.185** | <span style="color: #FF7F7F; font-weight: bold;">+309.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+309.1</span> | **153** | <span style="color: #004225; font-weight: bold;">153.0</span> | <span style="color: #002818; font-weight: bold;">125.0</span> |
+| **2016/01** | **0.185** | <span style="color: #FF7F7F; font-weight: bold;">+309.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+309.1</span> | **153** | <span style="color: #002818; font-weight: bold;">153.0</span> | <span style="color: #002818; font-weight: bold;">125.0</span> |
 | **2015/12** | **0.561** | <span style="color: #FF7F7F; font-weight: bold;">+1486.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+1075.3</span> | **143** | <span style="color: #004225; font-weight: bold;">146.0</span> | <span style="color: #004225; font-weight: bold;">116.0</span> |
 | **2015/11** | **1** | <span style="color: #FF7F7F; font-weight: bold;">+3859.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+1040.6</span> | **-** | N/A | N/A |
 | **2015/10** | **0.237** | <span style="color: #FF7F7F; font-weight: bold;">+175</span> | <span style="color: #FF7F7F; font-weight: bold;">+859</span> | **-** | N/A | N/A |
@@ -326,7 +326,7 @@ description: 月營收表 神盾 (6462) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

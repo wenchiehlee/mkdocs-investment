@@ -25,7 +25,7 @@ description: 月營收表 芯鼎 (6695) - 自動產生
     **:building_construction: 公司名稱**: 芯鼎  
     **:identification_card: 股票代號**: 6695  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **49.01** | **59.55** | **76.97** |
-| **P/E倍數** | **40.27** | **47.13** | **59.54** |
+| **EPS(元)** | **49.03** | **59.33** | **76.49** |
+| **P/E倍數** | **40.22** | **46.80** | **59.44** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 芯鼎 歷史平均獲利能力 (σup=17.42, σlo=10.54)
-    - **P/Ebase**: 芯鼎 歷史平均估值水準 (σup=12.41, σlo=6.86)
+    - **EPSbase**: 芯鼎 歷史平均獲利能力 (σup=17.16, σlo=10.30)
+    - **P/Ebase**: 芯鼎 歷史平均估值水準 (σup=12.64, σlo=6.58)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **0.973** | <span style="color: #004225; font-weight: bold;">-10.5</span> | <span style="color: #002818; font-weight: bold;">-5.21</span> | **43.25** | N/A | N/A |
-| **2026/10** | **0.939** | <span style="color: #B22222; font-weight: bold;">+17.2</span> | <span style="color: #002818; font-weight: bold;">-4.59</span> | **52.3** | <span style="color: #002818; font-weight: bold;">56.8</span> | <span style="color: #8B0000; font-weight: bold;">50.3</span> |
+| **2026/11** | **0.973** | <span style="color: #004225; font-weight: bold;">-10.5</span> | <span style="color: #002818; font-weight: bold;">-5.21</span> | **43.25** | <span style="color: #004225; font-weight: bold;">54.1</span> | <span style="color: #004225; font-weight: bold;">40.5</span> |
+| **2026/10** | **0.939** | <span style="color: #B22222; font-weight: bold;">+17.2</span> | <span style="color: #002818; font-weight: bold;">-4.59</span> | **52.3** | <span style="color: #8B0000; font-weight: bold;">59.5</span> | <span style="color: #8B0000; font-weight: bold;">47.85</span> |
 | **2026/09** | **0.933** | <span style="color: #8B0000; font-weight: bold;">+2.36</span> | <span style="color: #002818; font-weight: bold;">-6.66</span> | **55** | <span style="color: #002818; font-weight: bold;">55.8</span> | <span style="color: #002818; font-weight: bold;">45.6</span> |
 | **2026/08** | **0.854** | <span style="color: #002818; font-weight: bold;">-6</span> | <span style="color: #002818; font-weight: bold;">-7.75</span> | **48.6** | <span style="color: #004225; font-weight: bold;">52.5</span> | <span style="color: #002818; font-weight: bold;">45.85</span> |
 | **2026/07** | **1.02** | <span style="color: #B22222; font-weight: bold;">+10.9</span> | <span style="color: #002818; font-weight: bold;">-7.99</span> | **49.8** | <span style="color: #8B0000; font-weight: bold;">63.3</span> | <span style="color: #002818; font-weight: bold;">45.0</span> |
@@ -110,12 +110,12 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 | **2024/07** | **0.909** | <span style="color: #002818; font-weight: bold;">-2.61</span> | <span style="color: #004225; font-weight: bold;">-16</span> | **65.4** | <span style="color: #DC143C; font-weight: bold;">81.8</span> | <span style="color: #DC143C; font-weight: bold;">62.1</span> |
 | **2024/06** | **0.728** | <span style="color: #002818; font-weight: bold;">-9.74</span> | <span style="color: #004225; font-weight: bold;">-18.3</span> | **75.4** | <span style="color: #DC143C; font-weight: bold;">82.3</span> | <span style="color: #DC143C; font-weight: bold;">62.0</span> |
 | **2024/05** | **0.723** | <span style="color: #006400; font-weight: bold;">-24.4</span> | <span style="color: #004225; font-weight: bold;">-19.9</span> | **73** | <span style="color: #B22222; font-weight: bold;">74.9</span> | <span style="color: #8B0000; font-weight: bold;">48.45</span> |
-| **2024/04** | **0.724** | <span style="color: #228B22; font-weight: bold;">-34.2</span> | <span style="color: #004225; font-weight: bold;">-18.6</span> | **54.5** | <span style="color: #B22222; font-weight: bold;">70.2</span> | <span style="color: #8B0000; font-weight: bold;">53.2</span> |
+| **2024/04** | **0.724** | <span style="color: #228B22; font-weight: bold;">-34.2</span> | <span style="color: #004225; font-weight: bold;">-18.6</span> | **54.5** | <span style="color: #B22222; font-weight: bold;">70.2</span> | <span style="color: #B22222; font-weight: bold;">53.2</span> |
 | **2024/03** | **0.725** | <span style="color: #006400; font-weight: bold;">-28.6</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **63.7** | <span style="color: #DC143C; font-weight: bold;">84.6</span> | <span style="color: #DC143C; font-weight: bold;">60.8</span> |
 | **2024/02** | **0.608** | <span style="color: #006400; font-weight: bold;">-20.4</span> | <span style="color: #8B0000; font-weight: bold;">+0.55</span> | **83.5** | <span style="color: #FF6347; font-weight: bold;">99.4</span> | <span style="color: #FF6347; font-weight: bold;">81.3</span> |
 | **2024/01** | **0.818** | <span style="color: #DC143C; font-weight: bold;">+25</span> | <span style="color: #DC143C; font-weight: bold;">+25</span> | **87.8** | <span style="color: #FF6347; font-weight: bold;">99.5</span> | <span style="color: #FF6347; font-weight: bold;">72.2</span> |
 | **2023/12** | **0.854** | <span style="color: #FF4500; font-weight: bold;">+34.8</span> | <span style="color: #8B0000; font-weight: bold;">+0.68</span> | **72.7** | <span style="color: #DC143C; font-weight: bold;">77.5</span> | <span style="color: #B22222; font-weight: bold;">56.2</span> |
-| **2023/11** | **0.91** | <span style="color: #FF6347; font-weight: bold;">+45</span> | <span style="color: #002818; font-weight: bold;">-1.41</span> | **62.8** | <span style="color: #8B0000; font-weight: bold;">67.1</span> | <span style="color: #004225; font-weight: bold;">43.55</span> |
+| **2023/11** | **0.91** | <span style="color: #FF6347; font-weight: bold;">+45</span> | <span style="color: #002818; font-weight: bold;">-1.41</span> | **62.8** | <span style="color: #8B0000; font-weight: bold;">67.1</span> | <span style="color: #002818; font-weight: bold;">43.55</span> |
 | **2023/10** | **0.902** | <span style="color: #8B0000; font-weight: bold;">+7.76</span> | <span style="color: #002818; font-weight: bold;">-4.42</span> | **43.8** | <span style="color: #004225; font-weight: bold;">53.5</span> | <span style="color: #006400; font-weight: bold;">40.05</span> |
 | **2023/09** | **1.1** | <span style="color: #DC143C; font-weight: bold;">+29.4</span> | <span style="color: #002818; font-weight: bold;">-5.58</span> | **39.55** | <span style="color: #228B22; font-weight: bold;">42.9</span> | <span style="color: #006400; font-weight: bold;">39.45</span> |
 | **2023/08** | **1.01** | <span style="color: #DC143C; font-weight: bold;">+25.5</span> | <span style="color: #002818; font-weight: bold;">-9.31</span> | **40** | <span style="color: #228B22; font-weight: bold;">42.7</span> | <span style="color: #228B22; font-weight: bold;">36.8</span> |
@@ -125,7 +125,7 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 | **2023/04** | **1.1** | <span style="color: #002818; font-weight: bold;">-1.11</span> | <span style="color: #002818; font-weight: bold;">-5.51</span> | **42.6** | <span style="color: #004225; font-weight: bold;">49.95</span> | <span style="color: #004225; font-weight: bold;">40.75</span> |
 | **2023/03** | **1.02** | <span style="color: #002818; font-weight: bold;">-2.48</span> | <span style="color: #002818; font-weight: bold;">-7.37</span> | **43.55** | <span style="color: #006400; font-weight: bold;">46.95</span> | <span style="color: #004225; font-weight: bold;">40.5</span> |
 | **2023/02** | **0.764** | <span style="color: #002818; font-weight: bold;">-5</span> | <span style="color: #004225; font-weight: bold;">-10.6</span> | **44.15** | <span style="color: #006400; font-weight: bold;">48.95</span> | <span style="color: #004225; font-weight: bold;">43.1</span> |
-| **2023/01** | **0.655** | <span style="color: #004225; font-weight: bold;">-16.3</span> | <span style="color: #004225; font-weight: bold;">-16.3</span> | **42.9** | <span style="color: #006400; font-weight: bold;">43.8</span> | <span style="color: #006400; font-weight: bold;">39.25</span> |
+| **2023/01** | **0.655** | <span style="color: #004225; font-weight: bold;">-16.3</span> | <span style="color: #004225; font-weight: bold;">-16.3</span> | **42.9** | <span style="color: #228B22; font-weight: bold;">43.8</span> | <span style="color: #006400; font-weight: bold;">39.25</span> |
 | **2022/12** | **0.634** | <span style="color: #228B22; font-weight: bold;">-37.3</span> | <span style="color: #002818; font-weight: bold;">-9.5</span> | **40** | <span style="color: #002818; font-weight: bold;">55.0</span> | <span style="color: #006400; font-weight: bold;">38.7</span> |
 | **2022/11** | **0.628** | <span style="color: #228B22; font-weight: bold;">-38.6</span> | <span style="color: #002818; font-weight: bold;">-6.96</span> | **46.7** | <span style="color: #004225; font-weight: bold;">51.9</span> | <span style="color: #32CD32; font-weight: bold;">32.35</span> |
 | **2022/10** | **0.837** | <span style="color: #006400; font-weight: bold;">-20.9</span> | <span style="color: #002818; font-weight: bold;">-3.74</span> | **-** | N/A | N/A |
@@ -275,7 +275,7 @@ description: 月營收表 芯鼎 (6695) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

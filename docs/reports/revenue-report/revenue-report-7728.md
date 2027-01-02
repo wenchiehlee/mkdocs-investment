@@ -25,7 +25,7 @@ description: 月營收表 光焱科技 (7728) - 自動產生
     **:building_construction: 公司名稱**: 光焱科技  
     **:identification_card: 股票代號**: 7728  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 光焱科技 (7728) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **341.98** | **578.55** | **826.13** |
-| **P/E倍數** | **260.11** | **436.90** | **620.88** |
+| **EPS(元)** | **360.64** | **573.32** | **825.65** |
+| **P/E倍數** | **271.34** | **424.48** | **611.86** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 光焱科技 歷史平均獲利能力 (σup=247.58, σlo=236.57)
-    - **P/Ebase**: 光焱科技 歷史平均估值水準 (σup=183.98, σlo=176.79)
+    - **EPSbase**: 光焱科技 歷史平均獲利能力 (σup=252.34, σlo=212.68)
+    - **P/Ebase**: 光焱科技 歷史平均估值水準 (σup=187.38, σlo=153.14)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 光焱科技 (7728) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **0.607** | <span style="color: #DC143C; font-weight: bold;">+27.3</span> | <span style="color: #FF6347; font-weight: bold;">+41.9</span> | **443** | N/A | N/A |
-| **2026/10** | **0.515** | <span style="color: #FF7F7F; font-weight: bold;">+71.3</span> | <span style="color: #FF6347; font-weight: bold;">+44.6</span> | **531** | <span style="color: #B22222; font-weight: bold;">714.0</span> | <span style="color: #DC143C; font-weight: bold;">622.0</span> |
+| **2026/11** | **0.607** | <span style="color: #DC143C; font-weight: bold;">+27.3</span> | <span style="color: #FF6347; font-weight: bold;">+41.9</span> | **443** | <span style="color: #002818; font-weight: bold;">542.0</span> | <span style="color: #004225; font-weight: bold;">333.0</span> |
+| **2026/10** | **0.515** | <span style="color: #FF7F7F; font-weight: bold;">+71.3</span> | <span style="color: #FF6347; font-weight: bold;">+44.6</span> | **531** | <span style="color: #B22222; font-weight: bold;">714.0</span> | <span style="color: #8B0000; font-weight: bold;">509.0</span> |
 | **2026/09** | **0.513** | <span style="color: #FF7F7F; font-weight: bold;">+69</span> | <span style="color: #FF6347; font-weight: bold;">+41.1</span> | **667** | <span style="color: #8B0000; font-weight: bold;">696.0</span> | <span style="color: #B22222; font-weight: bold;">569.0</span> |
 | **2026/08** | **0.311** | <span style="color: #FF7F7F; font-weight: bold;">+137.3</span> | <span style="color: #FF4500; font-weight: bold;">+36.8</span> | **632** | <span style="color: #8B0000; font-weight: bold;">680.0</span> | <span style="color: #B22222; font-weight: bold;">548.0</span> |
 | **2026/07** | **0.306** | <span style="color: #FF7F7F; font-weight: bold;">+50.8</span> | <span style="color: #DC143C; font-weight: bold;">+29.6</span> | **544** | <span style="color: #B22222; font-weight: bold;">719.0</span> | <span style="color: #8B0000; font-weight: bold;">478.0</span> |
@@ -92,9 +92,9 @@ description: 月營收表 光焱科技 (7728) - 自動產生
 | **2026/01** | **0.36** | <span style="color: #FF6347; font-weight: bold;">+46.3</span> | <span style="color: #FF6347; font-weight: bold;">+46.3</span> | **675** | <span style="color: #B22222; font-weight: bold;">768.0</span> | <span style="color: #B22222; font-weight: bold;">569.0</span> |
 | **2025/12** | **0.517** | <span style="color: #FF7F7F; font-weight: bold;">+54.4</span> | <span style="color: #002818; font-weight: bold;">-6.15</span> | **552** | <span style="color: #002818; font-weight: bold;">552.0</span> | <span style="color: #004225; font-weight: bold;">332.0</span> |
 | **2025/11** | **0.477** | <span style="color: #FF4500; font-weight: bold;">+36.4</span> | <span style="color: #004225; font-weight: bold;">-12</span> | **334.5** | <span style="color: #006400; font-weight: bold;">337.0</span> | <span style="color: #004225; font-weight: bold;">289.5</span> |
-| **2025/10** | **0.301** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #004225; font-weight: bold;">-17.4</span> | **313.5** | <span style="color: #004225; font-weight: bold;">358.5</span> | <span style="color: #004225; font-weight: bold;">280.0</span> |
+| **2025/10** | **0.301** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #004225; font-weight: bold;">-17.4</span> | **313.5** | <span style="color: #006400; font-weight: bold;">358.5</span> | <span style="color: #004225; font-weight: bold;">280.0</span> |
 | **2025/09** | **0.304** | <span style="color: #004225; font-weight: bold;">-11</span> | <span style="color: #006400; font-weight: bold;">-20.5</span> | **317** | <span style="color: #006400; font-weight: bold;">338.0</span> | <span style="color: #004225; font-weight: bold;">285.0</span> |
-| **2025/08** | **0.131** | <span style="color: #90EE90; font-weight: bold;">-59.4</span> | <span style="color: #006400; font-weight: bold;">-21.8</span> | **324** | <span style="color: #004225; font-weight: bold;">353.5</span> | <span style="color: #004225; font-weight: bold;">280.0</span> |
+| **2025/08** | **0.131** | <span style="color: #90EE90; font-weight: bold;">-59.4</span> | <span style="color: #006400; font-weight: bold;">-21.8</span> | **324** | <span style="color: #006400; font-weight: bold;">353.5</span> | <span style="color: #004225; font-weight: bold;">280.0</span> |
 | **2025/07** | **0.203** | <span style="color: #32CD32; font-weight: bold;">-48.2</span> | <span style="color: #004225; font-weight: bold;">-16.3</span> | **291.5** | <span style="color: #006400; font-weight: bold;">321.0</span> | <span style="color: #006400; font-weight: bold;">237.0</span> |
 | **2025/06** | **0.25** | <span style="color: #228B22; font-weight: bold;">-37.5</span> | <span style="color: #002818; font-weight: bold;">-9.37</span> | **267** | <span style="color: #006400; font-weight: bold;">291.5</span> | <span style="color: #006400; font-weight: bold;">216.0</span> |
 | **2025/05** | **0.273** | <span style="color: #8B0000; font-weight: bold;">+6.8</span> | <span style="color: #002818; font-weight: bold;">-1.33</span> | **229.5** | <span style="color: #006400; font-weight: bold;">274.5</span> | <span style="color: #006400; font-weight: bold;">227.5</span> |
@@ -211,7 +211,7 @@ description: 月營收表 光焱科技 (7728) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

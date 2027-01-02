@@ -25,7 +25,7 @@ description: 月營收表 明遠精密 (7704) - 自動產生
     **:building_construction: 公司名稱**: 明遠精密  
     **:identification_card: 股票代號**: 7704  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 明遠精密 (7704) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **50.91** | **63.01** | **73.97** |
-| **P/E倍數** | **43.88** | **52.47** | **64.23** |
+| **EPS(元)** | **52.81** | **65.29** | **79.87** |
+| **P/E倍數** | **44.46** | **52.31** | **64.16** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 明遠精密 歷史平均獲利能力 (σup=10.96, σlo=12.10)
-    - **P/Ebase**: 明遠精密 歷史平均估值水準 (σup=11.76, σlo=8.60)
+    - **EPSbase**: 明遠精密 歷史平均獲利能力 (σup=14.58, σlo=12.48)
+    - **P/Ebase**: 明遠精密 歷史平均估值水準 (σup=11.85, σlo=7.85)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,30 +79,30 @@ description: 月營收表 明遠精密 (7704) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **0.726** | <span style="color: #FF4500; font-weight: bold;">+30.2</span> | <span style="color: #B22222; font-weight: bold;">+14.4</span> | **58.1** | N/A | N/A |
-| **2026/10** | **0.697** | <span style="color: #DC143C; font-weight: bold;">+26.8</span> | <span style="color: #B22222; font-weight: bold;">+12.8</span> | **87.3** | <span style="color: #8B0000; font-weight: bold;">63.3</span> | <span style="color: #B22222; font-weight: bold;">59.6</span> |
-| **2026/09** | **0.66** | <span style="color: #DC143C; font-weight: bold;">+26.8</span> | <span style="color: #B22222; font-weight: bold;">+11.3</span> | **61.4** | <span style="color: #8B0000; font-weight: bold;">64.5</span> | <span style="color: #B22222; font-weight: bold;">58.6</span> |
+| **2026/11** | **0.726** | <span style="color: #FF4500; font-weight: bold;">+30.2</span> | <span style="color: #B22222; font-weight: bold;">+14.4</span> | **58.1** | <span style="color: #FF6347; font-weight: bold;">96.0</span> | <span style="color: #002818; font-weight: bold;">49.8</span> |
+| **2026/10** | **0.697** | <span style="color: #DC143C; font-weight: bold;">+26.8</span> | <span style="color: #B22222; font-weight: bold;">+12.8</span> | **87.3** | <span style="color: #FF4500; font-weight: bold;">87.3</span> | <span style="color: #B22222; font-weight: bold;">59.0</span> |
+| **2026/09** | **0.66** | <span style="color: #DC143C; font-weight: bold;">+26.8</span> | <span style="color: #B22222; font-weight: bold;">+11.3</span> | **61.4** | <span style="color: #002818; font-weight: bold;">64.5</span> | <span style="color: #B22222; font-weight: bold;">58.6</span> |
 | **2026/08** | **0.625** | <span style="color: #B22222; font-weight: bold;">+13.8</span> | <span style="color: #8B0000; font-weight: bold;">+9.52</span> | **62.6** | <span style="color: #8B0000; font-weight: bold;">68.4</span> | <span style="color: #8B0000; font-weight: bold;">54.0</span> |
 | **2026/07** | **0.609** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #8B0000; font-weight: bold;">+8.92</span> | **54.3** | <span style="color: #8B0000; font-weight: bold;">65.6</span> | <span style="color: #002818; font-weight: bold;">48.8</span> |
 | **2026/06** | **0.639** | <span style="color: #B22222; font-weight: bold;">+17.8</span> | <span style="color: #8B0000; font-weight: bold;">+7.7</span> | **62.4** | <span style="color: #8B0000; font-weight: bold;">66.5</span> | <span style="color: #8B0000; font-weight: bold;">55.5</span> |
-| **2026/05** | **0.709** | <span style="color: #8B0000; font-weight: bold;">+2.08</span> | <span style="color: #8B0000; font-weight: bold;">+5.8</span> | **60.1** | <span style="color: #DC143C; font-weight: bold;">75.6</span> | <span style="color: #8B0000; font-weight: bold;">57.2</span> |
-| **2026/04** | **0.598** | <span style="color: #8B0000; font-weight: bold;">+0.13</span> | <span style="color: #8B0000; font-weight: bold;">+6.97</span> | **65.1** | <span style="color: #B22222; font-weight: bold;">70.2</span> | <span style="color: #004225; font-weight: bold;">44.6</span> |
+| **2026/05** | **0.709** | <span style="color: #8B0000; font-weight: bold;">+2.08</span> | <span style="color: #8B0000; font-weight: bold;">+5.8</span> | **60.1** | <span style="color: #B22222; font-weight: bold;">75.6</span> | <span style="color: #8B0000; font-weight: bold;">57.2</span> |
+| **2026/04** | **0.598** | <span style="color: #8B0000; font-weight: bold;">+0.13</span> | <span style="color: #8B0000; font-weight: bold;">+6.97</span> | **65.1** | <span style="color: #8B0000; font-weight: bold;">70.2</span> | <span style="color: #004225; font-weight: bold;">44.6</span> |
 | **2026/03** | **0.661** | <span style="color: #002818; font-weight: bold;">-1.62</span> | <span style="color: #8B0000; font-weight: bold;">+9.54</span> | **44.55** | <span style="color: #006400; font-weight: bold;">46.7</span> | <span style="color: #006400; font-weight: bold;">43.0</span> |
-| **2026/02** | **0.56** | <span style="color: #DC143C; font-weight: bold;">+23.4</span> | <span style="color: #B22222; font-weight: bold;">+17.7</span> | **45.8** | <span style="color: #006400; font-weight: bold;">46.5</span> | <span style="color: #004225; font-weight: bold;">44.0</span> |
+| **2026/02** | **0.56** | <span style="color: #DC143C; font-weight: bold;">+23.4</span> | <span style="color: #B22222; font-weight: bold;">+17.7</span> | **45.8** | <span style="color: #228B22; font-weight: bold;">46.5</span> | <span style="color: #006400; font-weight: bold;">44.0</span> |
 | **2026/01** | **0.525** | <span style="color: #B22222; font-weight: bold;">+12.1</span> | <span style="color: #B22222; font-weight: bold;">+12.1</span> | **45.2** | <span style="color: #006400; font-weight: bold;">49.15</span> | <span style="color: #004225; font-weight: bold;">44.75</span> |
 | **2025/12** | **0.585** | <span style="color: #FF4500; font-weight: bold;">+30.3</span> | <span style="color: #004225; font-weight: bold;">-11.7</span> | **48.3** | <span style="color: #006400; font-weight: bold;">49.0</span> | <span style="color: #006400; font-weight: bold;">42.1</span> |
 | **2025/11** | **0.558** | <span style="color: #004225; font-weight: bold;">-14.2</span> | <span style="color: #004225; font-weight: bold;">-14.4</span> | **44.2** | <span style="color: #006400; font-weight: bold;">47.7</span> | <span style="color: #006400; font-weight: bold;">41.3</span> |
 | **2025/10** | **0.55** | <span style="color: #006400; font-weight: bold;">-27.9</span> | <span style="color: #004225; font-weight: bold;">-14.4</span> | **45** | <span style="color: #004225; font-weight: bold;">55.9</span> | <span style="color: #004225; font-weight: bold;">44.8</span> |
-| **2025/09** | **0.521** | <span style="color: #004225; font-weight: bold;">-16.9</span> | <span style="color: #004225; font-weight: bold;">-12.6</span> | **47.65** | <span style="color: #004225; font-weight: bold;">52.5</span> | <span style="color: #006400; font-weight: bold;">42.7</span> |
-| **2025/08** | **0.55** | <span style="color: #004225; font-weight: bold;">-15.1</span> | <span style="color: #004225; font-weight: bold;">-12</span> | **44.1** | <span style="color: #004225; font-weight: bold;">51.6</span> | <span style="color: #006400; font-weight: bold;">40.55</span> |
+| **2025/09** | **0.521** | <span style="color: #004225; font-weight: bold;">-16.9</span> | <span style="color: #004225; font-weight: bold;">-12.6</span> | **47.65** | <span style="color: #006400; font-weight: bold;">52.5</span> | <span style="color: #006400; font-weight: bold;">42.7</span> |
+| **2025/08** | **0.55** | <span style="color: #004225; font-weight: bold;">-15.1</span> | <span style="color: #004225; font-weight: bold;">-12</span> | **44.1** | <span style="color: #006400; font-weight: bold;">51.6</span> | <span style="color: #006400; font-weight: bold;">40.55</span> |
 | **2025/07** | **0.521** | <span style="color: #004225; font-weight: bold;">-11.2</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **50** | <span style="color: #002818; font-weight: bold;">60.5</span> | <span style="color: #002818; font-weight: bold;">49.0</span> |
 | **2025/06** | **0.542** | <span style="color: #004225; font-weight: bold;">-16.9</span> | <span style="color: #004225; font-weight: bold;">-11.7</span> | **60.4** | <span style="color: #002818; font-weight: bold;">60.5</span> | <span style="color: #8B0000; font-weight: bold;">54.0</span> |
-| **2025/05** | **0.695** | <span style="color: #8B0000; font-weight: bold;">+3.04</span> | <span style="color: #004225; font-weight: bold;">-10.6</span> | **58.8** | <span style="color: #B22222; font-weight: bold;">68.7</span> | <span style="color: #8B0000; font-weight: bold;">55.5</span> |
-| **2025/04** | **0.597** | <span style="color: #004225; font-weight: bold;">-17.8</span> | <span style="color: #004225; font-weight: bold;">-14.2</span> | **61** | <span style="color: #8B0000; font-weight: bold;">64.6</span> | <span style="color: #004225; font-weight: bold;">45.45</span> |
-| **2025/03** | **0.672** | <span style="color: #8B0000; font-weight: bold;">+4.04</span> | <span style="color: #004225; font-weight: bold;">-12.8</span> | **62** | <span style="color: #DC143C; font-weight: bold;">75.0</span> | <span style="color: #B22222; font-weight: bold;">62.0</span> |
-| **2025/02** | **0.453** | <span style="color: #32CD32; font-weight: bold;">-40.2</span> | <span style="color: #006400; font-weight: bold;">-22</span> | **75** | <span style="color: #FF4500; font-weight: bold;">80.0</span> | <span style="color: #FF4500; font-weight: bold;">72.0</span> |
-| **2025/01** | **0.468** | <span style="color: #B22222; font-weight: bold;">+10.7</span> | <span style="color: #B22222; font-weight: bold;">+10.7</span> | **75.4** | <span style="color: #FF4500; font-weight: bold;">81.5</span> | <span style="color: #FF4500; font-weight: bold;">71.1</span> |
-| **2024/12** | **0.449** | <span style="color: #228B22; font-weight: bold;">-30.5</span> | <span style="color: #8B0000; font-weight: bold;">+4.46</span> | **78.8** | <span style="color: #FF6347; font-weight: bold;">85.2</span> | <span style="color: #FF6347; font-weight: bold;">76.3</span> |
+| **2025/05** | **0.695** | <span style="color: #8B0000; font-weight: bold;">+3.04</span> | <span style="color: #004225; font-weight: bold;">-10.6</span> | **58.8** | <span style="color: #8B0000; font-weight: bold;">68.7</span> | <span style="color: #8B0000; font-weight: bold;">55.5</span> |
+| **2025/04** | **0.597** | <span style="color: #004225; font-weight: bold;">-17.8</span> | <span style="color: #004225; font-weight: bold;">-14.2</span> | **61** | <span style="color: #002818; font-weight: bold;">64.6</span> | <span style="color: #004225; font-weight: bold;">45.45</span> |
+| **2025/03** | **0.672** | <span style="color: #8B0000; font-weight: bold;">+4.04</span> | <span style="color: #004225; font-weight: bold;">-12.8</span> | **62** | <span style="color: #B22222; font-weight: bold;">75.0</span> | <span style="color: #B22222; font-weight: bold;">62.0</span> |
+| **2025/02** | **0.453** | <span style="color: #32CD32; font-weight: bold;">-40.2</span> | <span style="color: #006400; font-weight: bold;">-22</span> | **75** | <span style="color: #DC143C; font-weight: bold;">80.0</span> | <span style="color: #FF4500; font-weight: bold;">72.0</span> |
+| **2025/01** | **0.468** | <span style="color: #B22222; font-weight: bold;">+10.7</span> | <span style="color: #B22222; font-weight: bold;">+10.7</span> | **75.4** | <span style="color: #DC143C; font-weight: bold;">81.5</span> | <span style="color: #FF4500; font-weight: bold;">71.1</span> |
+| **2024/12** | **0.449** | <span style="color: #228B22; font-weight: bold;">-30.5</span> | <span style="color: #8B0000; font-weight: bold;">+4.46</span> | **78.8** | <span style="color: #DC143C; font-weight: bold;">85.2</span> | <span style="color: #FF6347; font-weight: bold;">76.3</span> |
 | **2024/11** | **0.65** | <span style="color: #DC143C; font-weight: bold;">+25.3</span> | <span style="color: #8B0000; font-weight: bold;">+7.87</span> | **-** | N/A | N/A |
 | **2024/10** | **0.763** | <span style="color: #FF6347; font-weight: bold;">+46.3</span> | <span style="color: #8B0000; font-weight: bold;">+6.39</span> | **-** | N/A | N/A |
 | **2024/09** | **0.627** | <span style="color: #8B0000; font-weight: bold;">+3.09</span> | <span style="color: #8B0000; font-weight: bold;">+2.67</span> | **-** | N/A | N/A |
@@ -213,7 +213,7 @@ description: 月營收表 明遠精密 (7704) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

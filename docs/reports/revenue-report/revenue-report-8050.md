@@ -25,7 +25,7 @@ description: 月營收表 廣積 (8050) - 自動產生
     **:building_construction: 公司名稱**: 廣積  
     **:identification_card: 股票代號**: 8050  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 廣積 (8050) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **45.81** | **61.66** | **93.42** |
-| **P/E倍數** | **40.32** | **52.68** | **76.29** |
+| **EPS(元)** | **45.82** | **61.71** | **93.65** |
+| **P/E倍數** | **40.30** | **52.61** | **76.38** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 廣積 歷史平均獲利能力 (σup=31.76, σlo=15.86)
-    - **P/Ebase**: 廣積 歷史平均估值水準 (σup=23.61, σlo=12.36)
+    - **EPSbase**: 廣積 歷史平均獲利能力 (σup=31.93, σlo=15.90)
+    - **P/Ebase**: 廣積 歷史平均估值水準 (σup=23.77, σlo=12.31)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 廣積 (8050) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **8** | <span style="color: #FF7F7F; font-weight: bold;">+235.3</span> | <span style="color: #FF6347; font-weight: bold;">+49.4</span> | **49.8** | N/A | N/A |
-| **2026/10** | **8.34** | <span style="color: #FF7F7F; font-weight: bold;">+125</span> | <span style="color: #FF4500; font-weight: bold;">+39.9</span> | **61.2** | <span style="color: #8B0000; font-weight: bold;">64.3</span> | <span style="color: #8B0000; font-weight: bold;">59.4</span> |
+| **2026/11** | **8** | <span style="color: #FF7F7F; font-weight: bold;">+235.3</span> | <span style="color: #FF6347; font-weight: bold;">+49.4</span> | **49.8** | <span style="color: #002818; font-weight: bold;">61.5</span> | <span style="color: #004225; font-weight: bold;">45.35</span> |
+| **2026/10** | **8.34** | <span style="color: #FF7F7F; font-weight: bold;">+125</span> | <span style="color: #FF4500; font-weight: bold;">+39.9</span> | **61.2** | <span style="color: #8B0000; font-weight: bold;">70.2</span> | <span style="color: #8B0000; font-weight: bold;">59.4</span> |
 | **2026/09** | **11.45** | <span style="color: #FF7F7F; font-weight: bold;">+167.1</span> | <span style="color: #FF4500; font-weight: bold;">+32.6</span> | **63.6** | <span style="color: #8B0000; font-weight: bold;">68.0</span> | <span style="color: #8B0000; font-weight: bold;">54.2</span> |
 | **2026/08** | **6.93** | <span style="color: #FF7F7F; font-weight: bold;">+94.5</span> | <span style="color: #B22222; font-weight: bold;">+17.6</span> | **56.1** | <span style="color: #8B0000; font-weight: bold;">69.4</span> | <span style="color: #8B0000; font-weight: bold;">53.0</span> |
 | **2026/07** | **5.15** | <span style="color: #B22222; font-weight: bold;">+12.2</span> | <span style="color: #8B0000; font-weight: bold;">+9.8</span> | **54.6** | <span style="color: #8B0000; font-weight: bold;">65.0</span> | <span style="color: #002818; font-weight: bold;">51.8</span> |
@@ -413,7 +413,7 @@ description: 月營收表 廣積 (8050) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

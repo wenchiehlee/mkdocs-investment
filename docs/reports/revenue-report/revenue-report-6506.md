@@ -25,7 +25,7 @@ description: 月營收表 雙邦 (6506) - 自動產生
     **:building_construction: 公司名稱**: 雙邦  
     **:identification_card: 股票代號**: 6506  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 雙邦 (6506) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **15.54** | **18.96** | **22.95** |
-| **P/E倍數** | **13.76** | **16.85** | **19.91** |
+| **EPS(元)** | **15.55** | **18.98** | **22.91** |
+| **P/E倍數** | **13.77** | **16.86** | **19.88** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 雙邦 歷史平均獲利能力 (σup=3.99, σlo=3.42)
-    - **P/Ebase**: 雙邦 歷史平均估值水準 (σup=3.05, σlo=3.09)
+    - **EPSbase**: 雙邦 歷史平均獲利能力 (σup=3.93, σlo=3.43)
+    - **P/Ebase**: 雙邦 歷史平均估值水準 (σup=3.02, σlo=3.09)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 雙邦 (6506) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **1.66** | <span style="color: #FF4500; font-weight: bold;">+33</span> | <span style="color: #B22222; font-weight: bold;">+13.7</span> | **18.1** | N/A | N/A |
-| **2026/10** | **1.57** | <span style="color: #B22222; font-weight: bold;">+12.5</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **19** | <span style="color: #8B0000; font-weight: bold;">19.0</span> | <span style="color: #8B0000; font-weight: bold;">18.25</span> |
+| **2026/11** | **1.66** | <span style="color: #FF4500; font-weight: bold;">+33</span> | <span style="color: #B22222; font-weight: bold;">+13.7</span> | **18.1** | <span style="color: #8B0000; font-weight: bold;">20.3</span> | <span style="color: #8B0000; font-weight: bold;">17.2</span> |
+| **2026/10** | **1.57** | <span style="color: #B22222; font-weight: bold;">+12.5</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **19** | <span style="color: #8B0000; font-weight: bold;">20.0</span> | <span style="color: #8B0000; font-weight: bold;">18.25</span> |
 | **2026/09** | **1.67** | <span style="color: #B22222; font-weight: bold;">+12.2</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **18.6** | <span style="color: #002818; font-weight: bold;">18.9</span> | <span style="color: #8B0000; font-weight: bold;">17.85</span> |
 | **2026/08** | **1.65** | <span style="color: #B22222; font-weight: bold;">+13.1</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **17.9** | <span style="color: #002818; font-weight: bold;">18.0</span> | <span style="color: #002818; font-weight: bold;">16.15</span> |
 | **2026/07** | **1.7** | <span style="color: #B22222; font-weight: bold;">+17.8</span> | <span style="color: #B22222; font-weight: bold;">+12.1</span> | **16.55** | <span style="color: #8B0000; font-weight: bold;">19.5</span> | <span style="color: #002818; font-weight: bold;">15.95</span> |
@@ -179,7 +179,7 @@ description: 月營收表 雙邦 (6506) - 自動產生
 | **2018/10** | **1.48** | <span style="color: #002818; font-weight: bold;">-4.25</span> | <span style="color: #8B0000; font-weight: bold;">+3.27</span> | **17.4** | <span style="color: #8B0000; font-weight: bold;">19.4</span> | <span style="color: #8B0000; font-weight: bold;">17.05</span> |
 | **2018/09** | **1.35** | <span style="color: #004225; font-weight: bold;">-13.8</span> | <span style="color: #8B0000; font-weight: bold;">+3.97</span> | **19.3** | <span style="color: #8B0000; font-weight: bold;">19.55</span> | <span style="color: #B22222; font-weight: bold;">18.9</span> |
 | **2018/08** | **1.61** | <span style="color: #B22222; font-weight: bold;">+13.1</span> | <span style="color: #8B0000; font-weight: bold;">+5.83</span> | **19.45** | <span style="color: #B22222; font-weight: bold;">21.4</span> | <span style="color: #B22222; font-weight: bold;">19.15</span> |
-| **2018/07** | **1.66** | <span style="color: #8B0000; font-weight: bold;">+8.61</span> | <span style="color: #8B0000; font-weight: bold;">+5.07</span> | **20.45** | <span style="color: #8B0000; font-weight: bold;">20.95</span> | <span style="color: #DC143C; font-weight: bold;">20.0</span> |
+| **2018/07** | **1.66** | <span style="color: #8B0000; font-weight: bold;">+8.61</span> | <span style="color: #8B0000; font-weight: bold;">+5.07</span> | **20.45** | <span style="color: #B22222; font-weight: bold;">20.95</span> | <span style="color: #DC143C; font-weight: bold;">20.0</span> |
 | **2018/06** | **1.69** | <span style="color: #8B0000; font-weight: bold;">+7.35</span> | <span style="color: #8B0000; font-weight: bold;">+4.62</span> | **20.7** | <span style="color: #B22222; font-weight: bold;">21.3</span> | <span style="color: #DC143C; font-weight: bold;">20.6</span> |
 | **2018/05** | **2.26** | <span style="color: #002818; font-weight: bold;">-1.27</span> | <span style="color: #8B0000; font-weight: bold;">+4.2</span> | **21** | <span style="color: #B22222; font-weight: bold;">21.5</span> | <span style="color: #DC143C; font-weight: bold;">20.6</span> |
 | **2018/04** | **2.45** | <span style="color: #8B0000; font-weight: bold;">+8.66</span> | <span style="color: #8B0000; font-weight: bold;">+5.75</span> | **21.15** | <span style="color: #B22222; font-weight: bold;">22.5</span> | <span style="color: #DC143C; font-weight: bold;">21.0</span> |
@@ -413,7 +413,7 @@ description: 月營收表 雙邦 (6506) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

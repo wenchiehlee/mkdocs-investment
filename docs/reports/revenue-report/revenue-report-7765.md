@@ -25,7 +25,7 @@ description: 月營收表 中華資安 (7765) - 自動產生
     **:building_construction: 公司名稱**: 中華資安  
     **:identification_card: 股票代號**: 7765  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 中華資安 (7765) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **245.33** | **270.86** | **307.53** |
-| **P/E倍數** | **218.86** | **240.82** | **274.10** |
+| **EPS(元)** | **260.13** | **310.91** | **625.07** |
+| **P/E倍數** | **219.07** | **244.00** | **282.22** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 中華資安 歷史平均獲利能力 (σup=36.67, σlo=25.53)
-    - **P/Ebase**: 中華資安 歷史平均估值水準 (σup=33.28, σlo=21.96)
+    - **EPSbase**: 中華資安 歷史平均獲利能力 (σup=314.16, σlo=50.77)
+    - **P/Ebase**: 中華資安 歷史平均估值水準 (σup=38.22, σlo=24.93)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,21 +79,21 @@ description: 月營收表 中華資安 (7765) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **2.32** | <span style="color: #FF4500; font-weight: bold;">+30</span> | <span style="color: #DC143C; font-weight: bold;">+20.9</span> | **308** | N/A | N/A |
-| **2026/10** | **1.91** | <span style="color: #FF4500; font-weight: bold;">+32.2</span> | <span style="color: #B22222; font-weight: bold;">+19.9</span> | **242** | <span style="color: #006400; font-weight: bold;">238.5</span> | <span style="color: #004225; font-weight: bold;">226.5</span> |
-| **2026/09** | **2.05** | <span style="color: #FF4500; font-weight: bold;">+31.4</span> | <span style="color: #B22222; font-weight: bold;">+18.7</span> | **237** | <span style="color: #002818; font-weight: bold;">260.0</span> | <span style="color: #006400; font-weight: bold;">214.5</span> |
-| **2026/08** | **1.47** | <span style="color: #8B0000; font-weight: bold;">+3.34</span> | <span style="color: #B22222; font-weight: bold;">+17.2</span> | **223.5** | <span style="color: #006400; font-weight: bold;">234.5</span> | <span style="color: #004225; font-weight: bold;">220.5</span> |
+| **2026/11** | **2.32** | <span style="color: #FF4500; font-weight: bold;">+30</span> | <span style="color: #DC143C; font-weight: bold;">+20.9</span> | **308** | <span style="color: #8B0000; font-weight: bold;">320.0</span> | <span style="color: #004225; font-weight: bold;">220.5</span> |
+| **2026/10** | **1.91** | <span style="color: #FF4500; font-weight: bold;">+32.2</span> | <span style="color: #B22222; font-weight: bold;">+19.9</span> | **242** | <span style="color: #006400; font-weight: bold;">247.0</span> | <span style="color: #004225; font-weight: bold;">226.5</span> |
+| **2026/09** | **2.05** | <span style="color: #FF4500; font-weight: bold;">+31.4</span> | <span style="color: #B22222; font-weight: bold;">+18.7</span> | **237** | <span style="color: #006400; font-weight: bold;">260.0</span> | <span style="color: #006400; font-weight: bold;">214.5</span> |
+| **2026/08** | **1.47** | <span style="color: #8B0000; font-weight: bold;">+3.34</span> | <span style="color: #B22222; font-weight: bold;">+17.2</span> | **223.5** | <span style="color: #228B22; font-weight: bold;">234.5</span> | <span style="color: #004225; font-weight: bold;">220.5</span> |
 | **2026/07** | **2.1** | <span style="color: #8B0000; font-weight: bold;">+9.37</span> | <span style="color: #B22222; font-weight: bold;">+18.8</span> | **225.5** | <span style="color: #228B22; font-weight: bold;">232.0</span> | <span style="color: #006400; font-weight: bold;">217.0</span> |
-| **2026/06** | **1.88** | <span style="color: #8B0000; font-weight: bold;">+6.47</span> | <span style="color: #DC143C; font-weight: bold;">+20.7</span> | **221.5** | <span style="color: #8B0000; font-weight: bold;">272.0</span> | <span style="color: #006400; font-weight: bold;">218.5</span> |
-| **2026/05** | **1.5** | <span style="color: #8B0000; font-weight: bold;">+3.12</span> | <span style="color: #DC143C; font-weight: bold;">+23.8</span> | **247.5** | <span style="color: #004225; font-weight: bold;">255.0</span> | <span style="color: #004225; font-weight: bold;">221.0</span> |
+| **2026/06** | **1.88** | <span style="color: #8B0000; font-weight: bold;">+6.47</span> | <span style="color: #DC143C; font-weight: bold;">+20.7</span> | **221.5** | <span style="color: #004225; font-weight: bold;">272.0</span> | <span style="color: #006400; font-weight: bold;">218.5</span> |
+| **2026/05** | **1.5** | <span style="color: #8B0000; font-weight: bold;">+3.12</span> | <span style="color: #DC143C; font-weight: bold;">+23.8</span> | **247.5** | <span style="color: #006400; font-weight: bold;">255.0</span> | <span style="color: #004225; font-weight: bold;">221.0</span> |
 | **2026/04** | **2.46** | <span style="color: #FF7F7F; font-weight: bold;">+75</span> | <span style="color: #DC143C; font-weight: bold;">+28.4</span> | **226.5** | <span style="color: #006400; font-weight: bold;">241.0</span> | <span style="color: #006400; font-weight: bold;">218.0</span> |
-| **2026/03** | **2.23** | <span style="color: #DC143C; font-weight: bold;">+22.6</span> | <span style="color: #B22222; font-weight: bold;">+15.8</span> | **225** | <span style="color: #002818; font-weight: bold;">262.5</span> | <span style="color: #006400; font-weight: bold;">217.0</span> |
-| **2026/02** | **1.51** | <span style="color: #004225; font-weight: bold;">-15.3</span> | <span style="color: #B22222; font-weight: bold;">+12</span> | **262.5** | <span style="color: #002818; font-weight: bold;">269.0</span> | <span style="color: #8B0000; font-weight: bold;">249.0</span> |
-| **2026/01** | **2.23** | <span style="color: #FF6347; font-weight: bold;">+43.4</span> | <span style="color: #FF6347; font-weight: bold;">+43.4</span> | **257** | <span style="color: #B22222; font-weight: bold;">289.5</span> | <span style="color: #8B0000; font-weight: bold;">257.0</span> |
-| **2025/12** | **2.53** | <span style="color: #006400; font-weight: bold;">-28.2</span> | <span style="color: #8B0000; font-weight: bold;">+3.64</span> | **289** | <span style="color: #8B0000; font-weight: bold;">289.0</span> | <span style="color: #B22222; font-weight: bold;">264.0</span> |
-| **2025/11** | **1.79** | <span style="color: #FF4500; font-weight: bold;">+34</span> | <span style="color: #B22222; font-weight: bold;">+10.6</span> | **281** | <span style="color: #B22222; font-weight: bold;">296.5</span> | <span style="color: #B22222; font-weight: bold;">268.0</span> |
-| **2025/10** | **1.45** | <span style="color: #004225; font-weight: bold;">-14.6</span> | <span style="color: #8B0000; font-weight: bold;">+8.47</span> | **283** | <span style="color: #DC143C; font-weight: bold;">309.0</span> | <span style="color: #DC143C; font-weight: bold;">281.5</span> |
-| **2025/09** | **1.56** | <span style="color: #DC143C; font-weight: bold;">+23.8</span> | <span style="color: #B22222; font-weight: bold;">+11.4</span> | **302** | <span style="color: #FF4500; font-weight: bold;">343.5</span> | <span style="color: #FF4500; font-weight: bold;">299.0</span> |
+| **2026/03** | **2.23** | <span style="color: #DC143C; font-weight: bold;">+22.6</span> | <span style="color: #B22222; font-weight: bold;">+15.8</span> | **225** | <span style="color: #004225; font-weight: bold;">262.5</span> | <span style="color: #006400; font-weight: bold;">217.0</span> |
+| **2026/02** | **1.51** | <span style="color: #004225; font-weight: bold;">-15.3</span> | <span style="color: #B22222; font-weight: bold;">+12</span> | **262.5** | <span style="color: #004225; font-weight: bold;">269.0</span> | <span style="color: #8B0000; font-weight: bold;">249.0</span> |
+| **2026/01** | **2.23** | <span style="color: #FF6347; font-weight: bold;">+43.4</span> | <span style="color: #FF6347; font-weight: bold;">+43.4</span> | **257** | <span style="color: #002818; font-weight: bold;">289.5</span> | <span style="color: #8B0000; font-weight: bold;">257.0</span> |
+| **2025/12** | **2.53** | <span style="color: #006400; font-weight: bold;">-28.2</span> | <span style="color: #8B0000; font-weight: bold;">+3.64</span> | **289** | <span style="color: #002818; font-weight: bold;">289.0</span> | <span style="color: #B22222; font-weight: bold;">264.0</span> |
+| **2025/11** | **1.79** | <span style="color: #FF4500; font-weight: bold;">+34</span> | <span style="color: #B22222; font-weight: bold;">+10.6</span> | **281** | <span style="color: #002818; font-weight: bold;">296.5</span> | <span style="color: #B22222; font-weight: bold;">268.0</span> |
+| **2025/10** | **1.45** | <span style="color: #004225; font-weight: bold;">-14.6</span> | <span style="color: #8B0000; font-weight: bold;">+8.47</span> | **283** | <span style="color: #002818; font-weight: bold;">309.0</span> | <span style="color: #B22222; font-weight: bold;">281.5</span> |
+| **2025/09** | **1.56** | <span style="color: #DC143C; font-weight: bold;">+23.8</span> | <span style="color: #B22222; font-weight: bold;">+11.4</span> | **302** | <span style="color: #8B0000; font-weight: bold;">343.5</span> | <span style="color: #DC143C; font-weight: bold;">299.0</span> |
 | **2025/08** | **1.42** | <span style="color: #002818; font-weight: bold;">-4.35</span> | <span style="color: #B22222; font-weight: bold;">+10.1</span> | **-** | N/A | N/A |
 | **2025/07** | **1.92** | <span style="color: #8B0000; font-weight: bold;">+2.18</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **-** | N/A | N/A |
 | **2025/06** | **1.77** | <span style="color: #FF7F7F; font-weight: bold;">+68.6</span> | <span style="color: #B22222; font-weight: bold;">+14.4</span> | **-** | N/A | N/A |
@@ -203,7 +203,7 @@ description: 月營收表 中華資安 (7765) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -25,7 +25,7 @@ description: 月營收表 矽創 (8016) - 自動產生
     **:building_construction: 公司名稱**: 矽創  
     **:identification_card: 股票代號**: 8016  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 矽創 (8016) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **72.06** | **139.96** | **256.58** |
-| **P/E倍數** | **60.89** | **117.22** | **215.58** |
+| **EPS(元)** | **71.85** | **141.74** | **257.60** |
+| **P/E倍數** | **60.61** | **118.51** | **216.04** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 矽創 歷史平均獲利能力 (σup=116.63, σlo=67.89)
-    - **P/Ebase**: 矽創 歷史平均估值水準 (σup=98.35, σlo=56.33)
+    - **EPSbase**: 矽創 歷史平均獲利能力 (σup=115.86, σlo=69.89)
+    - **P/Ebase**: 矽創 歷史平均估值水準 (σup=97.52, σlo=57.90)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 矽創 (8016) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **22.5** | <span style="color: #DC143C; font-weight: bold;">+24.9</span> | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | **246.5** | N/A | N/A |
-| **2026/10** | **18.8** | <span style="color: #B22222; font-weight: bold;">+16</span> | <span style="color: #DC143C; font-weight: bold;">+26.6</span> | **288.5** | <span style="color: #DC143C; font-weight: bold;">297.5</span> | <span style="color: #FF4500; font-weight: bold;">285.0</span> |
+| **2026/11** | **22.5** | <span style="color: #DC143C; font-weight: bold;">+24.9</span> | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | **246.5** | <span style="color: #DC143C; font-weight: bold;">291.5</span> | <span style="color: #DC143C; font-weight: bold;">224.5</span> |
+| **2026/10** | **18.8** | <span style="color: #B22222; font-weight: bold;">+16</span> | <span style="color: #DC143C; font-weight: bold;">+26.6</span> | **288.5** | <span style="color: #DC143C; font-weight: bold;">309.5</span> | <span style="color: #FF4500; font-weight: bold;">285.0</span> |
 | **2026/09** | **19.79** | <span style="color: #B22222; font-weight: bold;">+19.4</span> | <span style="color: #DC143C; font-weight: bold;">+27.8</span> | **284** | <span style="color: #DC143C; font-weight: bold;">302.5</span> | <span style="color: #FF4500; font-weight: bold;">271.5</span> |
 | **2026/08** | **19.08** | <span style="color: #DC143C; font-weight: bold;">+23.7</span> | <span style="color: #DC143C; font-weight: bold;">+29</span> | **289** | <span style="color: #FF4500; font-weight: bold;">324.5</span> | <span style="color: #DC143C; font-weight: bold;">263.5</span> |
 | **2026/07** | **20.36** | <span style="color: #FF4500; font-weight: bold;">+34.5</span> | <span style="color: #DC143C; font-weight: bold;">+29.7</span> | **266.5** | <span style="color: #FF6347; font-weight: bold;">376.5</span> | <span style="color: #DC143C; font-weight: bold;">251.0</span> |
@@ -131,7 +131,7 @@ description: 月營收表 矽創 (8016) - 自動產生
 | **2022/10** | **14.02** | <span style="color: #228B22; font-weight: bold;">-34.2</span> | <span style="color: #004225; font-weight: bold;">-14.7</span> | **165.5** | <span style="color: #8B0000; font-weight: bold;">183.0</span> | <span style="color: #8B0000; font-weight: bold;">156.0</span> |
 | **2022/09** | **13.66** | <span style="color: #228B22; font-weight: bold;">-36.5</span> | <span style="color: #004225; font-weight: bold;">-12.2</span> | **164.5** | <span style="color: #8B0000; font-weight: bold;">192.0</span> | <span style="color: #8B0000; font-weight: bold;">154.0</span> |
 | **2022/08** | **13.58** | <span style="color: #228B22; font-weight: bold;">-38.4</span> | <span style="color: #002818; font-weight: bold;">-8.42</span> | **190.5** | <span style="color: #8B0000; font-weight: bold;">194.0</span> | <span style="color: #8B0000; font-weight: bold;">155.5</span> |
-| **2022/07** | **13.41** | <span style="color: #228B22; font-weight: bold;">-39.8</span> | <span style="color: #002818; font-weight: bold;">-2.8</span> | **167.5** | <span style="color: #B22222; font-weight: bold;">199.5</span> | <span style="color: #8B0000; font-weight: bold;">136.0</span> |
+| **2022/07** | **13.41** | <span style="color: #228B22; font-weight: bold;">-39.8</span> | <span style="color: #002818; font-weight: bold;">-2.8</span> | **167.5** | <span style="color: #8B0000; font-weight: bold;">199.5</span> | <span style="color: #8B0000; font-weight: bold;">136.0</span> |
 | **2022/06** | **11.96** | <span style="color: #228B22; font-weight: bold;">-35.9</span> | <span style="color: #8B0000; font-weight: bold;">+5.78</span> | **200** | <span style="color: #DC143C; font-weight: bold;">271.0</span> | <span style="color: #B22222; font-weight: bold;">199.0</span> |
 | **2022/05** | **15.97** | <span style="color: #004225; font-weight: bold;">-16</span> | <span style="color: #B22222; font-weight: bold;">+15.9</span> | **258** | <span style="color: #DC143C; font-weight: bold;">261.5</span> | <span style="color: #DC143C; font-weight: bold;">234.0</span> |
 | **2022/04** | **17.44** | <span style="color: #002818; font-weight: bold;">-1.21</span> | <span style="color: #DC143C; font-weight: bold;">+26.3</span> | **257.5** | <span style="color: #DC143C; font-weight: bold;">294.5</span> | <span style="color: #DC143C; font-weight: bold;">239.0</span> |
@@ -148,7 +148,7 @@ description: 月營收表 矽創 (8016) - 自動產生
 | **2021/05** | **19.03** | <span style="color: #FF7F7F; font-weight: bold;">+149.3</span> | <span style="color: #FF7F7F; font-weight: bold;">+58.7</span> | **288.5** | <span style="color: #FF4500; font-weight: bold;">323.5</span> | <span style="color: #B22222; font-weight: bold;">212.0</span> |
 | **2021/04** | **17.65** | <span style="color: #FF7F7F; font-weight: bold;">+84.7</span> | <span style="color: #FF6347; font-weight: bold;">+41.8</span> | **314.5** | <span style="color: #FF4500; font-weight: bold;">340.0</span> | <span style="color: #B22222; font-weight: bold;">214.0</span> |
 | **2021/03** | **15.55** | <span style="color: #FF4500; font-weight: bold;">+30.9</span> | <span style="color: #DC143C; font-weight: bold;">+28.8</span> | **239** | <span style="color: #B22222; font-weight: bold;">250.0</span> | <span style="color: #B22222; font-weight: bold;">188.0</span> |
-| **2021/02** | **10.69** | <span style="color: #B22222; font-weight: bold;">+19.1</span> | <span style="color: #DC143C; font-weight: bold;">+27.5</span> | **193.5** | <span style="color: #B22222; font-weight: bold;">199.0</span> | <span style="color: #8B0000; font-weight: bold;">156.5</span> |
+| **2021/02** | **10.69** | <span style="color: #B22222; font-weight: bold;">+19.1</span> | <span style="color: #DC143C; font-weight: bold;">+27.5</span> | **193.5** | <span style="color: #8B0000; font-weight: bold;">199.0</span> | <span style="color: #8B0000; font-weight: bold;">156.5</span> |
 | **2021/01** | **14.19** | <span style="color: #FF4500; font-weight: bold;">+34.7</span> | <span style="color: #FF4500; font-weight: bold;">+34.7</span> | **160.5** | <span style="color: #8B0000; font-weight: bold;">178.5</span> | <span style="color: #8B0000; font-weight: bold;">160.0</span> |
 | **2020/12** | **14.71** | <span style="color: #DC143C; font-weight: bold;">+22.5</span> | <span style="color: #8B0000; font-weight: bold;">+0.01</span> | **162.5** | <span style="color: #8B0000; font-weight: bold;">167.5</span> | <span style="color: #8B0000; font-weight: bold;">136.5</span> |
 | **2020/11** | **13.39** | <span style="color: #B22222; font-weight: bold;">+10.2</span> | <span style="color: #002818; font-weight: bold;">-2.12</span> | **140** | <span style="color: #8B0000; font-weight: bold;">142.0</span> | <span style="color: #8B0000; font-weight: bold;">122.0</span> |
@@ -164,7 +164,7 @@ description: 月營收表 矽創 (8016) - 自動產生
 | **2020/01** | **10.53** | <span style="color: #B22222; font-weight: bold;">+14.4</span> | <span style="color: #B22222; font-weight: bold;">+14.4</span> | **154.5** | <span style="color: #8B0000; font-weight: bold;">171.0</span> | <span style="color: #8B0000; font-weight: bold;">150.5</span> |
 | **2019/12** | **12.01** | <span style="color: #FF4500; font-weight: bold;">+31.3</span> | <span style="color: #FF4500; font-weight: bold;">+33.6</span> | **167.5** | <span style="color: #8B0000; font-weight: bold;">176.5</span> | <span style="color: #8B0000; font-weight: bold;">163.5</span> |
 | **2019/11** | **12.15** | <span style="color: #DC143C; font-weight: bold;">+25.1</span> | <span style="color: #FF4500; font-weight: bold;">+33.8</span> | **169** | <span style="color: #8B0000; font-weight: bold;">184.0</span> | <span style="color: #8B0000; font-weight: bold;">162.5</span> |
-| **2019/10** | **13.16** | <span style="color: #FF4500; font-weight: bold;">+39.9</span> | <span style="color: #FF4500; font-weight: bold;">+34.8</span> | **182** | <span style="color: #8B0000; font-weight: bold;">197.0</span> | <span style="color: #B22222; font-weight: bold;">167.0</span> |
+| **2019/10** | **13.16** | <span style="color: #FF4500; font-weight: bold;">+39.9</span> | <span style="color: #FF4500; font-weight: bold;">+34.8</span> | **182** | <span style="color: #8B0000; font-weight: bold;">197.0</span> | <span style="color: #8B0000; font-weight: bold;">167.0</span> |
 | **2019/09** | **13.89** | <span style="color: #FF7F7F; font-weight: bold;">+50.7</span> | <span style="color: #FF4500; font-weight: bold;">+34.2</span> | **166.5** | <span style="color: #8B0000; font-weight: bold;">181.0</span> | <span style="color: #8B0000; font-weight: bold;">153.0</span> |
 | **2019/08** | **13.35** | <span style="color: #FF6347; font-weight: bold;">+48.1</span> | <span style="color: #FF4500; font-weight: bold;">+31.9</span> | **162** | <span style="color: #8B0000; font-weight: bold;">169.0</span> | <span style="color: #8B0000; font-weight: bold;">124.5</span> |
 | **2019/07** | **12.76** | <span style="color: #FF4500; font-weight: bold;">+38.2</span> | <span style="color: #DC143C; font-weight: bold;">+29.3</span> | **136.5** | <span style="color: #8B0000; font-weight: bold;">147.5</span> | <span style="color: #8B0000; font-weight: bold;">132.5</span> |
@@ -202,7 +202,7 @@ description: 月營收表 矽創 (8016) - 自動產生
 | **2016/11** | **8.91** | <span style="color: #8B0000; font-weight: bold;">+3.47</span> | <span style="color: #B22222; font-weight: bold;">+12.8</span> | **111.5** | <span style="color: #002818; font-weight: bold;">117.0</span> | <span style="color: #002818; font-weight: bold;">103.5</span> |
 | **2016/10** | **9.82** | <span style="color: #B22222; font-weight: bold;">+15.3</span> | <span style="color: #B22222; font-weight: bold;">+13.9</span> | **117** | <span style="color: #002818; font-weight: bold;">119.0</span> | <span style="color: #002818; font-weight: bold;">102.0</span> |
 | **2016/09** | **10.82** | <span style="color: #DC143C; font-weight: bold;">+21.4</span> | <span style="color: #B22222; font-weight: bold;">+13.7</span> | **103.5** | <span style="color: #002818; font-weight: bold;">108.5</span> | <span style="color: #002818; font-weight: bold;">99.9</span> |
-| **2016/08** | **9.82** | <span style="color: #DC143C; font-weight: bold;">+21</span> | <span style="color: #B22222; font-weight: bold;">+12.5</span> | **106** | <span style="color: #002818; font-weight: bold;">106.5</span> | <span style="color: #002818; font-weight: bold;">97.2</span> |
+| **2016/08** | **9.82** | <span style="color: #DC143C; font-weight: bold;">+21</span> | <span style="color: #B22222; font-weight: bold;">+12.5</span> | **106** | <span style="color: #004225; font-weight: bold;">106.5</span> | <span style="color: #002818; font-weight: bold;">97.2</span> |
 | **2016/07** | **8.11** | <span style="color: #8B0000; font-weight: bold;">+5.2</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **106** | <span style="color: #002818; font-weight: bold;">111.0</span> | <span style="color: #002818; font-weight: bold;">99.0</span> |
 | **2016/06** | **7.76** | <span style="color: #B22222; font-weight: bold;">+10.3</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **105** | <span style="color: #002818; font-weight: bold;">108.5</span> | <span style="color: #002818; font-weight: bold;">97.1</span> |
 | **2016/05** | **7.91** | <span style="color: #DC143C; font-weight: bold;">+23.4</span> | <span style="color: #B22222; font-weight: bold;">+12.6</span> | **99.3** | <span style="color: #004225; font-weight: bold;">99.4</span> | <span style="color: #002818; font-weight: bold;">90.6</span> |
@@ -239,7 +239,7 @@ description: 月營收表 矽創 (8016) - 自動產生
 | **2013/10** | **6.11** | <span style="color: #FF4500; font-weight: bold;">+36.3</span> | <span style="color: #DC143C; font-weight: bold;">+21</span> | **49** | <span style="color: #006400; font-weight: bold;">49.4</span> | <span style="color: #006400; font-weight: bold;">37.3</span> |
 | **2013/09** | **6.11** | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | <span style="color: #B22222; font-weight: bold;">+19.1</span> | **39.9** | <span style="color: #006400; font-weight: bold;">40.35</span> | <span style="color: #006400; font-weight: bold;">37.4</span> |
 | **2013/08** | **5.6** | <span style="color: #B22222; font-weight: bold;">+12.3</span> | <span style="color: #B22222; font-weight: bold;">+18.1</span> | **37.7** | <span style="color: #006400; font-weight: bold;">40.0</span> | <span style="color: #006400; font-weight: bold;">35.2</span> |
-| **2013/07** | **5.33** | <span style="color: #B22222; font-weight: bold;">+13.8</span> | <span style="color: #B22222; font-weight: bold;">+19.1</span> | **35.1** | <span style="color: #228B22; font-weight: bold;">37.3</span> | <span style="color: #006400; font-weight: bold;">34.8</span> |
+| **2013/07** | **5.33** | <span style="color: #B22222; font-weight: bold;">+13.8</span> | <span style="color: #B22222; font-weight: bold;">+19.1</span> | **35.1** | <span style="color: #006400; font-weight: bold;">37.3</span> | <span style="color: #006400; font-weight: bold;">34.8</span> |
 | **2013/06** | **4.36** | <span style="color: #002818; font-weight: bold;">-7.15</span> | <span style="color: #DC143C; font-weight: bold;">+20.2</span> | **39.05** | <span style="color: #006400; font-weight: bold;">40.75</span> | <span style="color: #006400; font-weight: bold;">37.8</span> |
 | **2013/05** | **4.71** | <span style="color: #B22222; font-weight: bold;">+12.1</span> | <span style="color: #DC143C; font-weight: bold;">+27</span> | **40.4** | <span style="color: #006400; font-weight: bold;">43.3</span> | <span style="color: #006400; font-weight: bold;">40.25</span> |
 | **2013/04** | **5.15** | <span style="color: #DC143C; font-weight: bold;">+23.4</span> | <span style="color: #FF4500; font-weight: bold;">+31.2</span> | **41.9** | <span style="color: #006400; font-weight: bold;">44.4</span> | <span style="color: #006400; font-weight: bold;">41.1</span> |
@@ -261,7 +261,7 @@ description: 月營收表 矽創 (8016) - 自動產生
 | **2011/12** | **3.57** | <span style="color: #002818; font-weight: bold;">-2.78</span> | <span style="color: #004225; font-weight: bold;">-14.4</span> | **32.8** | <span style="color: #228B22; font-weight: bold;">34.1</span> | <span style="color: #228B22; font-weight: bold;">30.5</span> |
 | **2011/11** | **3.93** | <span style="color: #002818; font-weight: bold;">-7.01</span> | <span style="color: #004225; font-weight: bold;">-15.3</span> | **31.9** | <span style="color: #006400; font-weight: bold;">39.45</span> | <span style="color: #228B22; font-weight: bold;">28.6</span> |
 | **2011/10** | **3.83** | <span style="color: #004225; font-weight: bold;">-11.2</span> | <span style="color: #004225; font-weight: bold;">-16.1</span> | **35.6** | <span style="color: #006400; font-weight: bold;">41.4</span> | <span style="color: #006400; font-weight: bold;">34.6</span> |
-| **2011/09** | **3.88** | <span style="color: #004225; font-weight: bold;">-16.5</span> | <span style="color: #004225; font-weight: bold;">-16.6</span> | **39.5** | <span style="color: #006400; font-weight: bold;">40.65</span> | <span style="color: #228B22; font-weight: bold;">32.1</span> |
+| **2011/09** | **3.88** | <span style="color: #004225; font-weight: bold;">-16.5</span> | <span style="color: #004225; font-weight: bold;">-16.6</span> | **39.5** | <span style="color: #006400; font-weight: bold;">40.65</span> | <span style="color: #006400; font-weight: bold;">32.1</span> |
 | **2011/08** | **4.04** | <span style="color: #002818; font-weight: bold;">-8.44</span> | <span style="color: #004225; font-weight: bold;">-16.6</span> | **35** | <span style="color: #006400; font-weight: bold;">38.3</span> | <span style="color: #228B22; font-weight: bold;">28.5</span> |
 | **2011/07** | **3.93** | <span style="color: #004225; font-weight: bold;">-16.5</span> | <span style="color: #004225; font-weight: bold;">-17.7</span> | **37.65** | <span style="color: #006400; font-weight: bold;">41.6</span> | <span style="color: #228B22; font-weight: bold;">31.5</span> |
 | **2011/06** | **3.93** | <span style="color: #004225; font-weight: bold;">-15</span> | <span style="color: #004225; font-weight: bold;">-17.9</span> | **39.75** | <span style="color: #006400; font-weight: bold;">51.1</span> | <span style="color: #006400; font-weight: bold;">38.1</span> |
@@ -413,7 +413,7 @@ description: 月營收表 矽創 (8016) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

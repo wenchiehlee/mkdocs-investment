@@ -25,7 +25,7 @@ description: 月營收表 新漢 (8234) - 自動產生
     **:building_construction: 公司名稱**: 新漢  
     **:identification_card: 股票代號**: 8234  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 新漢 (8234) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **27.78** | **40.51** | **73.55** |
-| **P/E倍數** | **23.82** | **33.21** | **58.02** |
+| **EPS(元)** | **27.79** | **40.80** | **73.73** |
+| **P/E倍數** | **23.83** | **33.28** | **57.68** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 新漢 歷史平均獲利能力 (σup=33.04, σlo=12.74)
-    - **P/Ebase**: 新漢 歷史平均估值水準 (σup=24.81, σlo=9.38)
+    - **EPSbase**: 新漢 歷史平均獲利能力 (σup=32.92, σlo=13.01)
+    - **P/Ebase**: 新漢 歷史平均估值水準 (σup=24.40, σlo=9.45)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 新漢 (8234) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **7.42** | <span style="color: #FF7F7F; font-weight: bold;">+95.5</span> | <span style="color: #DC143C; font-weight: bold;">+20</span> | **47.55** | N/A | N/A |
-| **2026/10** | **6.46** | <span style="color: #FF4500; font-weight: bold;">+32.1</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **58.2** | <span style="color: #B22222; font-weight: bold;">65.4</span> | <span style="color: #DC143C; font-weight: bold;">61.8</span> |
+| **2026/11** | **7.42** | <span style="color: #FF7F7F; font-weight: bold;">+95.5</span> | <span style="color: #DC143C; font-weight: bold;">+20</span> | **47.55** | <span style="color: #B22222; font-weight: bold;">59.7</span> | <span style="color: #8B0000; font-weight: bold;">39.0</span> |
+| **2026/10** | **6.46** | <span style="color: #FF4500; font-weight: bold;">+32.1</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **58.2** | <span style="color: #B22222; font-weight: bold;">65.4</span> | <span style="color: #DC143C; font-weight: bold;">58.0</span> |
 | **2026/09** | **7.24** | <span style="color: #FF7F7F; font-weight: bold;">+80.2</span> | <span style="color: #B22222; font-weight: bold;">+12.1</span> | **62.6** | <span style="color: #B22222; font-weight: bold;">70.3</span> | <span style="color: #DC143C; font-weight: bold;">60.6</span> |
 | **2026/08** | **6.12** | <span style="color: #FF6347; font-weight: bold;">+48</span> | <span style="color: #8B0000; font-weight: bold;">+5.26</span> | **68.1** | <span style="color: #DC143C; font-weight: bold;">75.5</span> | <span style="color: #DC143C; font-weight: bold;">59.4</span> |
 | **2026/07** | **7.52** | <span style="color: #FF7F7F; font-weight: bold;">+74.5</span> | <span style="color: #8B0000; font-weight: bold;">+0.3</span> | **60.3** | <span style="color: #DC143C; font-weight: bold;">76.6</span> | <span style="color: #B22222; font-weight: bold;">55.8</span> |
@@ -89,7 +89,7 @@ description: 月營收表 新漢 (8234) - 自動產生
 | **2026/04** | **4.74** | <span style="color: #8B0000; font-weight: bold;">+2.4</span> | <span style="color: #006400; font-weight: bold;">-23.3</span> | **66.9** | <span style="color: #B22222; font-weight: bold;">71.4</span> | <span style="color: #DC143C; font-weight: bold;">58.2</span> |
 | **2026/03** | **4.13** | <span style="color: #228B22; font-weight: bold;">-32.3</span> | <span style="color: #228B22; font-weight: bold;">-30.5</span> | **60** | <span style="color: #B22222; font-weight: bold;">71.7</span> | <span style="color: #DC143C; font-weight: bold;">59.0</span> |
 | **2026/02** | **2.86** | <span style="color: #228B22; font-weight: bold;">-33.3</span> | <span style="color: #006400; font-weight: bold;">-29.4</span> | **70.5** | <span style="color: #B22222; font-weight: bold;">72.3</span> | <span style="color: #DC143C; font-weight: bold;">65.7</span> |
-| **2026/01** | **4.47** | <span style="color: #006400; font-weight: bold;">-26.7</span> | <span style="color: #006400; font-weight: bold;">-26.7</span> | **73.2** | <span style="color: #DC143C; font-weight: bold;">81.7</span> | <span style="color: #DC143C; font-weight: bold;">70.0</span> |
+| **2026/01** | **4.47** | <span style="color: #006400; font-weight: bold;">-26.7</span> | <span style="color: #006400; font-weight: bold;">-26.7</span> | **73.2** | <span style="color: #DC143C; font-weight: bold;">81.7</span> | <span style="color: #FF4500; font-weight: bold;">70.0</span> |
 | **2025/12** | **4.54** | <span style="color: #004225; font-weight: bold;">-14.3</span> | <span style="color: #8B0000; font-weight: bold;">+5.18</span> | **71.2** | <span style="color: #DC143C; font-weight: bold;">80.8</span> | <span style="color: #FF4500; font-weight: bold;">70.5</span> |
 | **2025/11** | **3.79** | <span style="color: #228B22; font-weight: bold;">-33</span> | <span style="color: #8B0000; font-weight: bold;">+7.29</span> | **72.8** | <span style="color: #DC143C; font-weight: bold;">80.4</span> | <span style="color: #DC143C; font-weight: bold;">66.5</span> |
 | **2025/10** | **4.89** | <span style="color: #002818; font-weight: bold;">-1.72</span> | <span style="color: #B22222; font-weight: bold;">+12.6</span> | **79.3** | <span style="color: #DC143C; font-weight: bold;">87.9</span> | <span style="color: #FF4500; font-weight: bold;">77.1</span> |
@@ -265,7 +265,7 @@ description: 月營收表 新漢 (8234) - 自動產生
 | **2011/08** | **2.34** | <span style="color: #002818; font-weight: bold;">-3.64</span> | <span style="color: #DC143C; font-weight: bold;">+26.7</span> | **31.05** | <span style="color: #002818; font-weight: bold;">38.95</span> | <span style="color: #004225; font-weight: bold;">27.25</span> |
 | **2011/07** | **2.44** | <span style="color: #B22222; font-weight: bold;">+16.8</span> | <span style="color: #FF4500; font-weight: bold;">+32.2</span> | **38.4** | <span style="color: #8B0000; font-weight: bold;">41.6</span> | <span style="color: #002818; font-weight: bold;">32.8</span> |
 | **2011/06** | **2.89** | <span style="color: #FF4500; font-weight: bold;">+34.1</span> | <span style="color: #FF4500; font-weight: bold;">+35</span> | **37.75** | <span style="color: #002818; font-weight: bold;">39.8</span> | <span style="color: #002818; font-weight: bold;">32.8</span> |
-| **2011/05** | **3.2** | <span style="color: #FF7F7F; font-weight: bold;">+51.8</span> | <span style="color: #FF4500; font-weight: bold;">+35.2</span> | **32.95** | <span style="color: #002818; font-weight: bold;">34.2</span> | <span style="color: #004225; font-weight: bold;">27.95</span> |
+| **2011/05** | **3.2** | <span style="color: #FF7F7F; font-weight: bold;">+51.8</span> | <span style="color: #FF4500; font-weight: bold;">+35.2</span> | **32.95** | <span style="color: #004225; font-weight: bold;">34.2</span> | <span style="color: #004225; font-weight: bold;">27.95</span> |
 | **2011/04** | **2.37** | <span style="color: #8B0000; font-weight: bold;">+6.56</span> | <span style="color: #FF4500; font-weight: bold;">+30.3</span> | **30** | <span style="color: #004225; font-weight: bold;">31.8</span> | <span style="color: #004225; font-weight: bold;">25.0</span> |
 | **2011/03** | **3.11** | <span style="color: #FF4500; font-weight: bold;">+39.3</span> | <span style="color: #FF6347; font-weight: bold;">+40.9</span> | **24.95** | <span style="color: #004225; font-weight: bold;">28.25</span> | <span style="color: #006400; font-weight: bold;">23.3</span> |
 | **2011/02** | **1.86** | <span style="color: #B22222; font-weight: bold;">+18</span> | <span style="color: #FF6347; font-weight: bold;">+42.2</span> | **25.4** | <span style="color: #006400; font-weight: bold;">27.0</span> | <span style="color: #004225; font-weight: bold;">24.8</span> |
@@ -296,7 +296,7 @@ description: 月營收表 新漢 (8234) - 自動產生
 | **2009/01** | **1.08** | <span style="color: #006400; font-weight: bold;">-28.1</span> | <span style="color: #006400; font-weight: bold;">-28.1</span> | **14.1** | <span style="color: #006400; font-weight: bold;">21.85</span> | <span style="color: #32CD32; font-weight: bold;">13.6</span> |
 | **2008/12** | **1.67** | <span style="color: #228B22; font-weight: bold;">-39.2</span> | <span style="color: #8B0000; font-weight: bold;">+2.44</span> | **20.8** | <span style="color: #006400; font-weight: bold;">21.7</span> | <span style="color: #32CD32; font-weight: bold;">12.8</span> |
 | **2008/11** | **1.19** | <span style="color: #228B22; font-weight: bold;">-32.8</span> | <span style="color: #8B0000; font-weight: bold;">+9.14</span> | **13.7** | <span style="color: #228B22; font-weight: bold;">16.8</span> | <span style="color: #32CD32; font-weight: bold;">11.0</span> |
-| **2008/10** | **2.17** | <span style="color: #FF6347; font-weight: bold;">+48.8</span> | <span style="color: #B22222; font-weight: bold;">+14</span> | **16** | <span style="color: #228B22; font-weight: bold;">21.3</span> | <span style="color: #32CD32; font-weight: bold;">13.35</span> |
+| **2008/10** | **2.17** | <span style="color: #FF6347; font-weight: bold;">+48.8</span> | <span style="color: #B22222; font-weight: bold;">+14</span> | **16** | <span style="color: #006400; font-weight: bold;">21.3</span> | <span style="color: #32CD32; font-weight: bold;">13.35</span> |
 | **2008/09** | **1.75** | <span style="color: #B22222; font-weight: bold;">+16.4</span> | <span style="color: #B22222; font-weight: bold;">+10.3</span> | **19.6** | <span style="color: #004225; font-weight: bold;">31.5</span> | <span style="color: #228B22; font-weight: bold;">17.9</span> |
 | **2008/08** | **1.86** | <span style="color: #DC143C; font-weight: bold;">+23.3</span> | <span style="color: #8B0000; font-weight: bold;">+9.61</span> | **31.5** | <span style="color: #8B0000; font-weight: bold;">44.8</span> | <span style="color: #002818; font-weight: bold;">30.9</span> |
 | **2008/07** | **1.87** | <span style="color: #8B0000; font-weight: bold;">+4.09</span> | <span style="color: #8B0000; font-weight: bold;">+7.7</span> | **35.5** | <span style="color: #002818; font-weight: bold;">39.6</span> | <span style="color: #002818; font-weight: bold;">33.15</span> |
@@ -413,7 +413,7 @@ description: 月營收表 新漢 (8234) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

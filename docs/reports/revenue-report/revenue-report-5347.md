@@ -25,7 +25,7 @@ description: 月營收表 世界 (5347) - 自動產生
     **:building_construction: 公司名稱**: 世界  
     **:identification_card: 股票代號**: 5347  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 世界 (5347) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **27.37** | **64.33** | **117.56** |
-| **P/E倍數** | **22.14** | **53.86** | **94.25** |
+| **EPS(元)** | **27.57** | **65.47** | **118.37** |
+| **P/E倍數** | **22.49** | **54.50** | **94.03** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 世界 歷史平均獲利能力 (σup=53.23, σlo=36.96)
-    - **P/Ebase**: 世界 歷史平均估值水準 (σup=40.39, σlo=31.72)
+    - **EPSbase**: 世界 歷史平均獲利能力 (σup=52.91, σlo=37.90)
+    - **P/Ebase**: 世界 歷史平均估值水準 (σup=39.52, σlo=32.01)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 世界 (5347) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **53.02** | <span style="color: #FF6347; font-weight: bold;">+41.2</span> | <span style="color: #DC143C; font-weight: bold;">+20.2</span> | **128.5** | N/A | N/A |
-| **2026/10** | **47.11** | <span style="color: #DC143C; font-weight: bold;">+20.5</span> | <span style="color: #B22222; font-weight: bold;">+18.2</span> | **144** | <span style="color: #FF6347; font-weight: bold;">195.0</span> | <span style="color: #FF7F7F; font-weight: bold;">178.5</span> |
+| **2026/11** | **53.02** | <span style="color: #FF6347; font-weight: bold;">+41.2</span> | <span style="color: #DC143C; font-weight: bold;">+20.2</span> | **128.5** | <span style="color: #FF4500; font-weight: bold;">147.5</span> | <span style="color: #DC143C; font-weight: bold;">102.5</span> |
+| **2026/10** | **47.11** | <span style="color: #DC143C; font-weight: bold;">+20.5</span> | <span style="color: #B22222; font-weight: bold;">+18.2</span> | **144** | <span style="color: #FF6347; font-weight: bold;">195.0</span> | <span style="color: #FF6347; font-weight: bold;">141.0</span> |
 | **2026/09** | **59.04** | <span style="color: #B22222; font-weight: bold;">+15.5</span> | <span style="color: #B22222; font-weight: bold;">+18</span> | **181** | <span style="color: #FF6347; font-weight: bold;">185.0</span> | <span style="color: #FF6347; font-weight: bold;">147.0</span> |
 | **2026/08** | **50.93** | <span style="color: #FF6347; font-weight: bold;">+40.5</span> | <span style="color: #B22222; font-weight: bold;">+18.4</span> | **151.5** | <span style="color: #FF4500; font-weight: bold;">168.0</span> | <span style="color: #FF6347; font-weight: bold;">142.0</span> |
 | **2026/07** | **47.06** | <span style="color: #FF4500; font-weight: bold;">+30.2</span> | <span style="color: #B22222; font-weight: bold;">+15.5</span> | **151.5** | <span style="color: #FF6347; font-weight: bold;">223.0</span> | <span style="color: #FF4500; font-weight: bold;">131.0</span> |
@@ -89,7 +89,7 @@ description: 月營收表 世界 (5347) - 自動產生
 | **2026/04** | **40.26** | <span style="color: #8B0000; font-weight: bold;">+9.57</span> | <span style="color: #8B0000; font-weight: bold;">+5.97</span> | **145.5** | <span style="color: #FF4500; font-weight: bold;">152.5</span> | <span style="color: #DC143C; font-weight: bold;">110.0</span> |
 | **2026/03** | **49.41** | <span style="color: #8B0000; font-weight: bold;">+7.28</span> | <span style="color: #8B0000; font-weight: bold;">+4.87</span> | **116** | <span style="color: #DC143C; font-weight: bold;">134.0</span> | <span style="color: #DC143C; font-weight: bold;">105.0</span> |
 | **2026/02** | **35.79** | <span style="color: #002818; font-weight: bold;">-9.5</span> | <span style="color: #8B0000; font-weight: bold;">+3.35</span> | **133.5** | <span style="color: #DC143C; font-weight: bold;">142.5</span> | <span style="color: #DC143C; font-weight: bold;">112.0</span> |
-| **2026/01** | **40.12** | <span style="color: #B22222; font-weight: bold;">+18.4</span> | <span style="color: #B22222; font-weight: bold;">+18.4</span> | **143.5** | <span style="color: #FF6347; font-weight: bold;">171.0</span> | <span style="color: #B22222; font-weight: bold;">91.5</span> |
+| **2026/01** | **40.12** | <span style="color: #B22222; font-weight: bold;">+18.4</span> | <span style="color: #B22222; font-weight: bold;">+18.4</span> | **143.5** | <span style="color: #FF4500; font-weight: bold;">171.0</span> | <span style="color: #B22222; font-weight: bold;">91.5</span> |
 | **2025/12** | **49.3** | <span style="color: #B22222; font-weight: bold;">+14.6</span> | <span style="color: #B22222; font-weight: bold;">+10.3</span> | **92.1** | <span style="color: #B22222; font-weight: bold;">100.0</span> | <span style="color: #B22222; font-weight: bold;">89.5</span> |
 | **2025/11** | **37.55** | <span style="color: #8B0000; font-weight: bold;">+8.63</span> | <span style="color: #8B0000; font-weight: bold;">+9.83</span> | **90.5** | <span style="color: #B22222; font-weight: bold;">103.0</span> | <span style="color: #B22222; font-weight: bold;">87.6</span> |
 | **2025/10** | **39.09** | <span style="color: #8B0000; font-weight: bold;">+3.06</span> | <span style="color: #8B0000; font-weight: bold;">+9.95</span> | **96.7** | <span style="color: #B22222; font-weight: bold;">108.0</span> | <span style="color: #DC143C; font-weight: bold;">96.1</span> |
@@ -159,7 +159,7 @@ description: 月營收表 世界 (5347) - 自動產生
 | **2020/06** | **28.71** | <span style="color: #DC143C; font-weight: bold;">+25</span> | <span style="color: #B22222; font-weight: bold;">+16.2</span> | **77.8** | <span style="color: #8B0000; font-weight: bold;">79.8</span> | <span style="color: #8B0000; font-weight: bold;">72.5</span> |
 | **2020/05** | **27.71** | <span style="color: #B22222; font-weight: bold;">+19.2</span> | <span style="color: #B22222; font-weight: bold;">+14.5</span> | **73.5** | <span style="color: #8B0000; font-weight: bold;">75.4</span> | <span style="color: #8B0000; font-weight: bold;">67.1</span> |
 | **2020/04** | **25.85** | <span style="color: #B22222; font-weight: bold;">+12.6</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **69.9** | <span style="color: #8B0000; font-weight: bold;">71.4</span> | <span style="color: #8B0000; font-weight: bold;">58.4</span> |
-| **2020/03** | **28.77** | <span style="color: #DC143C; font-weight: bold;">+29.6</span> | <span style="color: #B22222; font-weight: bold;">+13.6</span> | **59.3** | <span style="color: #8B0000; font-weight: bold;">75.9</span> | <span style="color: #8B0000; font-weight: bold;">54.5</span> |
+| **2020/03** | **28.77** | <span style="color: #DC143C; font-weight: bold;">+29.6</span> | <span style="color: #B22222; font-weight: bold;">+13.6</span> | **59.3** | <span style="color: #8B0000; font-weight: bold;">75.9</span> | <span style="color: #002818; font-weight: bold;">54.5</span> |
 | **2020/02** | **25.92** | <span style="color: #DC143C; font-weight: bold;">+21.8</span> | <span style="color: #8B0000; font-weight: bold;">+5.98</span> | **74.2** | <span style="color: #8B0000; font-weight: bold;">79.6</span> | <span style="color: #8B0000; font-weight: bold;">72.5</span> |
 | **2020/01** | **23.75** | <span style="color: #002818; font-weight: bold;">-7.19</span> | <span style="color: #002818; font-weight: bold;">-7.19</span> | **75.2** | <span style="color: #8B0000; font-weight: bold;">83.3</span> | <span style="color: #8B0000; font-weight: bold;">73.9</span> |
 | **2019/12** | **26.08** | <span style="color: #8B0000; font-weight: bold;">+0.49</span> | <span style="color: #002818; font-weight: bold;">-2.21</span> | **79.3** | <span style="color: #8B0000; font-weight: bold;">82.4</span> | <span style="color: #8B0000; font-weight: bold;">69.7</span> |
@@ -191,7 +191,7 @@ description: 月營收表 世界 (5347) - 自動產生
 | **2017/10** | **20.86** | <span style="color: #002818; font-weight: bold;">-7.31</span> | <span style="color: #002818; font-weight: bold;">-4.01</span> | **57.2** | <span style="color: #002818; font-weight: bold;">59.0</span> | <span style="color: #002818; font-weight: bold;">52.4</span> |
 | **2017/09** | **22.51** | <span style="color: #8B0000; font-weight: bold;">+4.9</span> | <span style="color: #002818; font-weight: bold;">-3.62</span> | **52.4** | <span style="color: #002818; font-weight: bold;">55.5</span> | <span style="color: #002818; font-weight: bold;">51.8</span> |
 | **2017/08** | **22.14** | <span style="color: #002818; font-weight: bold;">-0.9</span> | <span style="color: #002818; font-weight: bold;">-4.69</span> | **54.5** | <span style="color: #002818; font-weight: bold;">56.5</span> | <span style="color: #002818; font-weight: bold;">52.1</span> |
-| **2017/07** | **19.35** | <span style="color: #004225; font-weight: bold;">-11</span> | <span style="color: #002818; font-weight: bold;">-5.26</span> | **56.6** | <span style="color: #002818; font-weight: bold;">60.2</span> | <span style="color: #8B0000; font-weight: bold;">54.1</span> |
+| **2017/07** | **19.35** | <span style="color: #004225; font-weight: bold;">-11</span> | <span style="color: #002818; font-weight: bold;">-5.26</span> | **56.6** | <span style="color: #002818; font-weight: bold;">60.2</span> | <span style="color: #002818; font-weight: bold;">54.1</span> |
 | **2017/06** | **21.85** | <span style="color: #8B0000; font-weight: bold;">+3.68</span> | <span style="color: #002818; font-weight: bold;">-4.28</span> | **60** | <span style="color: #002818; font-weight: bold;">60.1</span> | <span style="color: #8B0000; font-weight: bold;">56.1</span> |
 | **2017/05** | **19.71** | <span style="color: #004225; font-weight: bold;">-10.8</span> | <span style="color: #002818; font-weight: bold;">-5.87</span> | **56.7** | <span style="color: #002818; font-weight: bold;">58.4</span> | <span style="color: #002818; font-weight: bold;">53.0</span> |
 | **2017/04** | **17.14** | <span style="color: #006400; font-weight: bold;">-20.1</span> | <span style="color: #002818; font-weight: bold;">-4.57</span> | **57.6** | <span style="color: #002818; font-weight: bold;">60.1</span> | <span style="color: #8B0000; font-weight: bold;">54.6</span> |
@@ -210,7 +210,7 @@ description: 月營收表 世界 (5347) - 自動產生
 | **2016/03** | **21.81** | <span style="color: #002818; font-weight: bold;">-5.32</span> | <span style="color: #002818; font-weight: bold;">-2.86</span> | **50.3** | <span style="color: #002818; font-weight: bold;">54.7</span> | <span style="color: #002818; font-weight: bold;">48.95</span> |
 | **2016/02** | **20.22** | <span style="color: #8B0000; font-weight: bold;">+0.79</span> | <span style="color: #002818; font-weight: bold;">-1.48</span> | **51.1** | <span style="color: #002818; font-weight: bold;">53.5</span> | <span style="color: #002818; font-weight: bold;">48.95</span> |
 | **2016/01** | **20.12** | <span style="color: #002818; font-weight: bold;">-3.67</span> | <span style="color: #002818; font-weight: bold;">-3.67</span> | **49.1** | <span style="color: #002818; font-weight: bold;">50.5</span> | <span style="color: #004225; font-weight: bold;">36.9</span> |
-| **2015/12** | **18** | <span style="color: #006400; font-weight: bold;">-21.5</span> | <span style="color: #002818; font-weight: bold;">-2.55</span> | **42.8** | <span style="color: #004225; font-weight: bold;">45.0</span> | <span style="color: #002818; font-weight: bold;">38.25</span> |
+| **2015/12** | **18** | <span style="color: #006400; font-weight: bold;">-21.5</span> | <span style="color: #002818; font-weight: bold;">-2.55</span> | **42.8** | <span style="color: #004225; font-weight: bold;">45.0</span> | <span style="color: #004225; font-weight: bold;">38.25</span> |
 | **2015/11** | **17.85** | <span style="color: #002818; font-weight: bold;">-9.52</span> | <span style="color: #002818; font-weight: bold;">-0.54</span> | **39.5** | <span style="color: #004225; font-weight: bold;">44.0</span> | <span style="color: #004225; font-weight: bold;">38.0</span> |
 | **2015/10** | **18.97** | <span style="color: #004225; font-weight: bold;">-11.8</span> | <span style="color: #8B0000; font-weight: bold;">+0.35</span> | **41.95** | <span style="color: #004225; font-weight: bold;">44.45</span> | <span style="color: #004225; font-weight: bold;">37.3</span> |
 | **2015/09** | **17.68** | <span style="color: #004225; font-weight: bold;">-14.2</span> | <span style="color: #8B0000; font-weight: bold;">+1.85</span> | **37.3** | <span style="color: #004225; font-weight: bold;">40.3</span> | <span style="color: #004225; font-weight: bold;">35.3</span> |
@@ -292,7 +292,7 @@ description: 月營收表 世界 (5347) - 自動產生
 | **2009/05** | **11.26** | <span style="color: #006400; font-weight: bold;">-26.5</span> | <span style="color: #32CD32; font-weight: bold;">-49.4</span> | **14.25** | <span style="color: #006400; font-weight: bold;">14.8</span> | <span style="color: #006400; font-weight: bold;">12.2</span> |
 | **2009/04** | **10.09** | <span style="color: #228B22; font-weight: bold;">-32.9</span> | <span style="color: #90EE90; font-weight: bold;">-55.2</span> | **12.3** | <span style="color: #006400; font-weight: bold;">13.65</span> | <span style="color: #006400; font-weight: bold;">10.85</span> |
 | **2009/03** | **6.87** | <span style="color: #90EE90; font-weight: bold;">-53.9</span> | <span style="color: #90EE90; font-weight: bold;">-62.7</span> | **11.7** | <span style="color: #006400; font-weight: bold;">12.4</span> | <span style="color: #006400; font-weight: bold;">7.78</span> |
-| **2009/02** | **5.38** | <span style="color: #90EE90; font-weight: bold;">-63.5</span> | <span style="color: #90EE90; font-weight: bold;">-67</span> | **8.66** | <span style="color: #228B22; font-weight: bold;">8.66</span> | <span style="color: #006400; font-weight: bold;">6.3</span> |
+| **2009/02** | **5.38** | <span style="color: #90EE90; font-weight: bold;">-63.5</span> | <span style="color: #90EE90; font-weight: bold;">-67</span> | **8.66** | <span style="color: #006400; font-weight: bold;">8.66</span> | <span style="color: #228B22; font-weight: bold;">6.3</span> |
 | **2009/01** | **4.64** | <span style="color: #90EE90; font-weight: bold;">-70.2</span> | <span style="color: #90EE90; font-weight: bold;">-70.2</span> | **6.5** | <span style="color: #228B22; font-weight: bold;">8.08</span> | <span style="color: #228B22; font-weight: bold;">6.2</span> |
 | **2008/12** | **5.27** | <span style="color: #90EE90; font-weight: bold;">-63.4</span> | <span style="color: #8B0000; font-weight: bold;">+0.92</span> | **7.45** | <span style="color: #228B22; font-weight: bold;">8.6</span> | <span style="color: #228B22; font-weight: bold;">6.1</span> |
 | **2008/11** | **9.1** | <span style="color: #228B22; font-weight: bold;">-39.1</span> | <span style="color: #8B0000; font-weight: bold;">+7.28</span> | **7** | <span style="color: #006400; font-weight: bold;">9.44</span> | <span style="color: #228B22; font-weight: bold;">5.9</span> |
@@ -306,7 +306,7 @@ description: 月營收表 世界 (5347) - 自動產生
 | **2008/03** | **14.91** | <span style="color: #FF4500; font-weight: bold;">+30.3</span> | <span style="color: #DC143C; font-weight: bold;">+27.1</span> | **21.8** | <span style="color: #006400; font-weight: bold;">22.5</span> | <span style="color: #006400; font-weight: bold;">20.25</span> |
 | **2008/02** | **14.76** | <span style="color: #FF4500; font-weight: bold;">+31.3</span> | <span style="color: #DC143C; font-weight: bold;">+25.6</span> | **22.85** | <span style="color: #006400; font-weight: bold;">23.3</span> | <span style="color: #006400; font-weight: bold;">19.75</span> |
 | **2008/01** | **15.59** | <span style="color: #DC143C; font-weight: bold;">+20.7</span> | <span style="color: #DC143C; font-weight: bold;">+20.7</span> | **19.8** | <span style="color: #006400; font-weight: bold;">25.2</span> | <span style="color: #006400; font-weight: bold;">18.7</span> |
-| **2007/12** | **-** | N/A | N/A | **24.3** | <span style="color: #006400; font-weight: bold;">26.5</span> | <span style="color: #004225; font-weight: bold;">22.15</span> |
+| **2007/12** | **-** | N/A | N/A | **24.3** | <span style="color: #006400; font-weight: bold;">26.5</span> | <span style="color: #006400; font-weight: bold;">22.15</span> |
 | **2007/11** | **-** | N/A | N/A | **25.4** | <span style="color: #004225; font-weight: bold;">29.85</span> | <span style="color: #004225; font-weight: bold;">25.25</span> |
 | **2007/10** | **-** | N/A | N/A | **27.65** | <span style="color: #004225; font-weight: bold;">30.6</span> | <span style="color: #004225; font-weight: bold;">27.1</span> |
 | **2007/09** | **-** | N/A | N/A | **29.25** | <span style="color: #004225; font-weight: bold;">31.0</span> | <span style="color: #004225; font-weight: bold;">27.2</span> |
@@ -413,7 +413,7 @@ description: 月營收表 世界 (5347) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

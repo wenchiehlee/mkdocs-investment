@@ -25,7 +25,7 @@ description: 月營收表 鴻海 (2317) - 自動產生
     **:building_construction: 公司名稱**: 鴻海  
     **:identification_card: 股票代號**: 2317  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 鴻海 (2317) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **93.59** | **128.24** | **220.49** |
-| **P/E倍數** | **83.62** | **112.44** | **189.54** |
+| **EPS(元)** | **93.55** | **127.87** | **220.49** |
+| **P/E倍數** | **83.47** | **111.90** | **187.87** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 鴻海 歷史平均獲利能力 (σup=92.25, σlo=34.66)
-    - **P/Ebase**: 鴻海 歷史平均估值水準 (σup=77.09, σlo=28.82)
+    - **EPSbase**: 鴻海 歷史平均獲利能力 (σup=92.63, σlo=34.31)
+    - **P/Ebase**: 鴻海 歷史平均估值水準 (σup=75.97, σlo=28.43)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,14 +79,14 @@ description: 月營收表 鴻海 (2317) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **12608** | <span style="color: #FF6347; font-weight: bold;">+49.3</span> | <span style="color: #FF6347; font-weight: bold;">+41.4</span> | **227.5** | N/A | N/A |
-| **2026/10** | **13053** | <span style="color: #FF6347; font-weight: bold;">+45.7</span> | <span style="color: #FF6347; font-weight: bold;">+40.4</span> | **245.5** | <span style="color: #DC143C; font-weight: bold;">266.5</span> | <span style="color: #FF4500; font-weight: bold;">243.5</span> |
+| **2026/11** | **12608** | <span style="color: #FF6347; font-weight: bold;">+49.3</span> | <span style="color: #FF6347; font-weight: bold;">+41.4</span> | **227.5** | <span style="color: #DC143C; font-weight: bold;">252.0</span> | <span style="color: #DC143C; font-weight: bold;">204.0</span> |
+| **2026/10** | **13053** | <span style="color: #FF6347; font-weight: bold;">+45.7</span> | <span style="color: #FF6347; font-weight: bold;">+40.4</span> | **245.5** | <span style="color: #DC143C; font-weight: bold;">266.5</span> | <span style="color: #FF4500; font-weight: bold;">237.0</span> |
 | **2026/09** | **11586** | <span style="color: #FF4500; font-weight: bold;">+38.4</span> | <span style="color: #FF4500; font-weight: bold;">+39.5</span> | **251.5** | <span style="color: #DC143C; font-weight: bold;">259.0</span> | <span style="color: #FF4500; font-weight: bold;">243.5</span> |
 | **2026/08** | **9218** | <span style="color: #FF7F7F; font-weight: bold;">+52</span> | <span style="color: #FF4500; font-weight: bold;">+39.7</span> | **250** | <span style="color: #FF4500; font-weight: bold;">274.5</span> | <span style="color: #FF4500; font-weight: bold;">238.0</span> |
-| **2026/07** | **9465** | <span style="color: #FF7F7F; font-weight: bold;">+54.2</span> | <span style="color: #FF4500; font-weight: bold;">+37.9</span> | **250.5** | <span style="color: #DC143C; font-weight: bold;">259.5</span> | <span style="color: #DC143C; font-weight: bold;">226.5</span> |
+| **2026/07** | **9465** | <span style="color: #FF7F7F; font-weight: bold;">+54.2</span> | <span style="color: #FF4500; font-weight: bold;">+37.9</span> | **250.5** | <span style="color: #DC143C; font-weight: bold;">259.5</span> | <span style="color: #FF4500; font-weight: bold;">226.5</span> |
 | **2026/06** | **8218** | <span style="color: #FF7F7F; font-weight: bold;">+52.1</span> | <span style="color: #FF4500; font-weight: bold;">+35</span> | **251** | <span style="color: #FF6347; font-weight: bold;">314.0</span> | <span style="color: #FF4500; font-weight: bold;">246.0</span> |
 | **2026/05** | **8594** | <span style="color: #FF4500; font-weight: bold;">+39.6</span> | <span style="color: #FF4500; font-weight: bold;">+31.8</span> | **289** | <span style="color: #FF4500; font-weight: bold;">289.0</span> | <span style="color: #DC143C; font-weight: bold;">223.5</span> |
-| **2026/04** | **8321** | <span style="color: #DC143C; font-weight: bold;">+29.7</span> | <span style="color: #DC143C; font-weight: bold;">+29.7</span> | **219.5** | <span style="color: #DC143C; font-weight: bold;">234.0</span> | <span style="color: #B22222; font-weight: bold;">189.5</span> |
+| **2026/04** | **8321** | <span style="color: #DC143C; font-weight: bold;">+29.7</span> | <span style="color: #DC143C; font-weight: bold;">+29.7</span> | **219.5** | <span style="color: #DC143C; font-weight: bold;">234.0</span> | <span style="color: #DC143C; font-weight: bold;">189.5</span> |
 | **2026/03** | **8037** | <span style="color: #FF6347; font-weight: bold;">+45.6</span> | <span style="color: #DC143C; font-weight: bold;">+29.7</span> | **187.5** | <span style="color: #DC143C; font-weight: bold;">241.0</span> | <span style="color: #B22222; font-weight: bold;">187.5</span> |
 | **2026/02** | **5958** | <span style="color: #8B0000; font-weight: bold;">+8.05</span> | <span style="color: #DC143C; font-weight: bold;">+21.6</span> | **243** | <span style="color: #DC143C; font-weight: bold;">253.5</span> | <span style="color: #DC143C; font-weight: bold;">210.5</span> |
 | **2026/01** | **7300** | <span style="color: #FF4500; font-weight: bold;">+35.5</span> | <span style="color: #FF4500; font-weight: bold;">+35.5</span> | **220.5** | <span style="color: #DC143C; font-weight: bold;">241.5</span> | <span style="color: #DC143C; font-weight: bold;">218.5</span> |
@@ -107,7 +107,7 @@ description: 月營收表 鴻海 (2317) - 自動產生
 | **2024/10** | **8048** | <span style="color: #8B0000; font-weight: bold;">+8.58</span> | <span style="color: #8B0000; font-weight: bold;">+9.56</span> | **211.5** | <span style="color: #DC143C; font-weight: bold;">221.5</span> | <span style="color: #B22222; font-weight: bold;">185.5</span> |
 | **2024/09** | **7330** | <span style="color: #B22222; font-weight: bold;">+10.9</span> | <span style="color: #8B0000; font-weight: bold;">+9.73</span> | **187.5** | <span style="color: #B22222; font-weight: bold;">194.0</span> | <span style="color: #B22222; font-weight: bold;">167.5</span> |
 | **2024/08** | **5483** | <span style="color: #FF4500; font-weight: bold;">+32.8</span> | <span style="color: #8B0000; font-weight: bold;">+9.51</span> | **184.5** | <span style="color: #B22222; font-weight: bold;">205.5</span> | <span style="color: #B22222; font-weight: bold;">160.0</span> |
-| **2024/07** | **5724** | <span style="color: #DC143C; font-weight: bold;">+22</span> | <span style="color: #8B0000; font-weight: bold;">+6.54</span> | **198** | <span style="color: #DC143C; font-weight: bold;">234.5</span> | <span style="color: #B22222; font-weight: bold;">188.5</span> |
+| **2024/07** | **5724** | <span style="color: #DC143C; font-weight: bold;">+22</span> | <span style="color: #8B0000; font-weight: bold;">+6.54</span> | **198** | <span style="color: #DC143C; font-weight: bold;">234.5</span> | <span style="color: #DC143C; font-weight: bold;">188.5</span> |
 | **2024/06** | **4907** | <span style="color: #B22222; font-weight: bold;">+16.1</span> | <span style="color: #8B0000; font-weight: bold;">+3.92</span> | **214** | <span style="color: #B22222; font-weight: bold;">217.5</span> | <span style="color: #B22222; font-weight: bold;">168.5</span> |
 | **2024/05** | **5502** | <span style="color: #DC143C; font-weight: bold;">+22.1</span> | <span style="color: #8B0000; font-weight: bold;">+1.73</span> | **172** | <span style="color: #B22222; font-weight: bold;">186.0</span> | <span style="color: #B22222; font-weight: bold;">152.0</span> |
 | **2024/04** | **5109** | <span style="color: #B22222; font-weight: bold;">+19</span> | <span style="color: #002818; font-weight: bold;">-3.11</span> | **156** | <span style="color: #8B0000; font-weight: bold;">161.5</span> | <span style="color: #8B0000; font-weight: bold;">137.5</span> |
@@ -125,7 +125,7 @@ description: 月營收表 鴻海 (2317) - 自動產生
 | **2023/04** | **4292** | <span style="color: #004225; font-weight: bold;">-11.8</span> | <span style="color: #002818; font-weight: bold;">-0.14</span> | **104.5** | <span style="color: #004225; font-weight: bold;">105.5</span> | <span style="color: #002818; font-weight: bold;">102.5</span> |
 | **2023/03** | **4003** | <span style="color: #006400; font-weight: bold;">-21.1</span> | <span style="color: #8B0000; font-weight: bold;">+3.87</span> | **104** | <span style="color: #004225; font-weight: bold;">106.0</span> | <span style="color: #002818; font-weight: bold;">100.0</span> |
 | **2023/02** | **4020** | <span style="color: #004225; font-weight: bold;">-11.6</span> | <span style="color: #B22222; font-weight: bold;">+17.9</span> | **101** | <span style="color: #004225; font-weight: bold;">104.0</span> | <span style="color: #002818; font-weight: bold;">99.5</span> |
-| **2023/01** | **6604** | <span style="color: #FF6347; font-weight: bold;">+48.1</span> | <span style="color: #FF6347; font-weight: bold;">+48.1</span> | **99.7** | <span style="color: #004225; font-weight: bold;">101.0</span> | <span style="color: #004225; font-weight: bold;">98.0</span> |
+| **2023/01** | **6604** | <span style="color: #FF6347; font-weight: bold;">+48.1</span> | <span style="color: #FF6347; font-weight: bold;">+48.1</span> | **99.7** | <span style="color: #004225; font-weight: bold;">101.0</span> | <span style="color: #002818; font-weight: bold;">98.0</span> |
 | **2022/12** | **6293** | <span style="color: #004225; font-weight: bold;">-12.3</span> | <span style="color: #B22222; font-weight: bold;">+10.5</span> | **99.9** | <span style="color: #004225; font-weight: bold;">107.0</span> | <span style="color: #002818; font-weight: bold;">99.5</span> |
 | **2022/11** | **5511** | <span style="color: #004225; font-weight: bold;">-11.4</span> | <span style="color: #B22222; font-weight: bold;">+13.6</span> | **100.5** | <span style="color: #004225; font-weight: bold;">102.5</span> | <span style="color: #002818; font-weight: bold;">99.5</span> |
 | **2022/10** | **7766** | <span style="color: #FF6347; font-weight: bold;">+41</span> | <span style="color: #B22222; font-weight: bold;">+16.9</span> | **102.5** | <span style="color: #004225; font-weight: bold;">108.5</span> | <span style="color: #002818; font-weight: bold;">100.5</span> |
@@ -147,7 +147,7 @@ description: 月營收表 鴻海 (2317) - 自動產生
 | **2021/06** | **4016** | <span style="color: #B22222; font-weight: bold;">+11.4</span> | <span style="color: #FF4500; font-weight: bold;">+31.2</span> | **112** | <span style="color: #002818; font-weight: bold;">115.5</span> | <span style="color: #002818; font-weight: bold;">108.5</span> |
 | **2021/05** | **4550** | <span style="color: #B22222; font-weight: bold;">+17.6</span> | <span style="color: #FF4500; font-weight: bold;">+35.4</span> | **113.5** | <span style="color: #002818; font-weight: bold;">117.5</span> | <span style="color: #004225; font-weight: bold;">96.5</span> |
 | **2021/04** | **5005** | <span style="color: #FF4500; font-weight: bold;">+31.4</span> | <span style="color: #FF6347; font-weight: bold;">+40.7</span> | **116** | <span style="color: #002818; font-weight: bold;">125.5</span> | <span style="color: #8B0000; font-weight: bold;">116.0</span> |
-| **2021/03** | **4412** | <span style="color: #DC143C; font-weight: bold;">+26.9</span> | <span style="color: #FF6347; font-weight: bold;">+44.5</span> | **124** | <span style="color: #8B0000; font-weight: bold;">134.5</span> | <span style="color: #002818; font-weight: bold;">112.0</span> |
+| **2021/03** | **4412** | <span style="color: #DC143C; font-weight: bold;">+26.9</span> | <span style="color: #FF6347; font-weight: bold;">+44.5</span> | **124** | <span style="color: #8B0000; font-weight: bold;">134.5</span> | <span style="color: #8B0000; font-weight: bold;">112.0</span> |
 | **2021/02** | **4019** | <span style="color: #FF7F7F; font-weight: bold;">+84.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+55</span> | **112** | <span style="color: #002818; font-weight: bold;">118.5</span> | <span style="color: #002818; font-weight: bold;">108.0</span> |
 | **2021/01** | **5002** | <span style="color: #FF4500; font-weight: bold;">+37.2</span> | <span style="color: #FF4500; font-weight: bold;">+37.2</span> | **111.5** | <span style="color: #002818; font-weight: bold;">125.0</span> | <span style="color: #004225; font-weight: bold;">93.3</span> |
 | **2020/12** | **7138** | <span style="color: #FF4500; font-weight: bold;">+32.3</span> | <span style="color: #8B0000; font-weight: bold;">+0.3</span> | **92** | <span style="color: #006400; font-weight: bold;">93.0</span> | <span style="color: #006400; font-weight: bold;">81.9</span> |
@@ -248,14 +248,14 @@ description: 月營收表 鴻海 (2317) - 自動產生
 | **2013/01** | **3135** | <span style="color: #002818; font-weight: bold;">-8.18</span> | <span style="color: #002818; font-weight: bold;">-8.18</span> | **84.4** | <span style="color: #006400; font-weight: bold;">89.9</span> | <span style="color: #006400; font-weight: bold;">82.2</span> |
 | **2012/12** | **3609** | <span style="color: #B22222; font-weight: bold;">+13.9</span> | <span style="color: #B22222; font-weight: bold;">+16.1</span> | **88.9** | <span style="color: #004225; font-weight: bold;">96.6</span> | <span style="color: #004225; font-weight: bold;">86.5</span> |
 | **2012/11** | **3517** | <span style="color: #B22222; font-weight: bold;">+14.5</span> | <span style="color: #B22222; font-weight: bold;">+16.4</span> | **93.2** | <span style="color: #004225; font-weight: bold;">94.4</span> | <span style="color: #004225; font-weight: bold;">87.1</span> |
-| **2012/10** | **2757** | <span style="color: #002818; font-weight: bold;">-6.71</span> | <span style="color: #B22222; font-weight: bold;">+16.6</span> | **88.7** | <span style="color: #006400; font-weight: bold;">92.7</span> | <span style="color: #006400; font-weight: bold;">83.5</span> |
+| **2012/10** | **2757** | <span style="color: #002818; font-weight: bold;">-6.71</span> | <span style="color: #B22222; font-weight: bold;">+16.6</span> | **88.7** | <span style="color: #006400; font-weight: bold;">92.7</span> | <span style="color: #004225; font-weight: bold;">83.5</span> |
 | **2012/09** | **2405** | <span style="color: #8B0000; font-weight: bold;">+8.45</span> | <span style="color: #DC143C; font-weight: bold;">+20.4</span> | **92** | <span style="color: #004225; font-weight: bold;">98.4</span> | <span style="color: #004225; font-weight: bold;">88.2</span> |
 | **2012/08** | **2223** | <span style="color: #8B0000; font-weight: bold;">+3.67</span> | <span style="color: #DC143C; font-weight: bold;">+22</span> | **84.8** | <span style="color: #006400; font-weight: bold;">91.5</span> | <span style="color: #006400; font-weight: bold;">79.0</span> |
 | **2012/07** | **2487** | <span style="color: #8B0000; font-weight: bold;">+8.38</span> | <span style="color: #DC143C; font-weight: bold;">+24.8</span> | **84.6** | <span style="color: #006400; font-weight: bold;">92.5</span> | <span style="color: #006400; font-weight: bold;">80.2</span> |
 | **2012/06** | **2368** | <span style="color: #8B0000; font-weight: bold;">+3.69</span> | <span style="color: #DC143C; font-weight: bold;">+27.9</span> | **89.4** | <span style="color: #006400; font-weight: bold;">89.8</span> | <span style="color: #006400; font-weight: bold;">80.9</span> |
 | **2012/05** | **2411** | <span style="color: #DC143C; font-weight: bold;">+20.2</span> | <span style="color: #FF4500; font-weight: bold;">+33.7</span> | **87.5** | <span style="color: #006400; font-weight: bold;">91.0</span> | <span style="color: #006400; font-weight: bold;">82.8</span> |
 | **2012/04** | **2517** | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | <span style="color: #FF4500; font-weight: bold;">+37.2</span> | **92.4** | <span style="color: #002818; font-weight: bold;">115.5</span> | <span style="color: #004225; font-weight: bold;">92.4</span> |
-| **2012/03** | **2787** | <span style="color: #DC143C; font-weight: bold;">+29.7</span> | <span style="color: #FF6347; font-weight: bold;">+42.6</span> | **114.5** | <span style="color: #002818; font-weight: bold;">117.0</span> | <span style="color: #004225; font-weight: bold;">98.0</span> |
+| **2012/03** | **2787** | <span style="color: #DC143C; font-weight: bold;">+29.7</span> | <span style="color: #FF6347; font-weight: bold;">+42.6</span> | **114.5** | <span style="color: #002818; font-weight: bold;">117.0</span> | <span style="color: #002818; font-weight: bold;">98.0</span> |
 | **2012/02** | **2366** | <span style="color: #FF7F7F; font-weight: bold;">+54.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+50.8</span> | **102.5** | <span style="color: #004225; font-weight: bold;">104.5</span> | <span style="color: #004225; font-weight: bold;">93.5</span> |
 | **2012/01** | **2747** | <span style="color: #FF6347; font-weight: bold;">+47.5</span> | <span style="color: #FF6347; font-weight: bold;">+47.5</span> | **95.3** | <span style="color: #004225; font-weight: bold;">96.7</span> | <span style="color: #006400; font-weight: bold;">81.4</span> |
 | **2011/12** | **3169** | <span style="color: #DC143C; font-weight: bold;">+29.5</span> | <span style="color: #B22222; font-weight: bold;">+19.9</span> | **82.9** | <span style="color: #006400; font-weight: bold;">84.0</span> | <span style="color: #006400; font-weight: bold;">77.3</span> |
@@ -265,7 +265,7 @@ description: 月營收表 鴻海 (2317) - 自動產生
 | **2011/08** | **2144** | <span style="color: #002818; font-weight: bold;">-0.17</span> | <span style="color: #DC143C; font-weight: bold;">+21.8</span> | **73.3** | <span style="color: #006400; font-weight: bold;">85.5</span> | <span style="color: #228B22; font-weight: bold;">61.5</span> |
 | **2011/07** | **2294** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #DC143C; font-weight: bold;">+25.9</span> | **82.3** | <span style="color: #004225; font-weight: bold;">99.5</span> | <span style="color: #006400; font-weight: bold;">81.5</span> |
 | **2011/06** | **2284** | <span style="color: #B22222; font-weight: bold;">+15.7</span> | <span style="color: #DC143C; font-weight: bold;">+27.8</span> | **98.5** | <span style="color: #004225; font-weight: bold;">103.0</span> | <span style="color: #004225; font-weight: bold;">94.9</span> |
-| **2011/05** | **2006** | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | <span style="color: #FF4500; font-weight: bold;">+31.1</span> | **100.5** | <span style="color: #004225; font-weight: bold;">110.5</span> | <span style="color: #004225; font-weight: bold;">97.7</span> |
+| **2011/05** | **2006** | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | <span style="color: #FF4500; font-weight: bold;">+31.1</span> | **100.5** | <span style="color: #004225; font-weight: bold;">110.5</span> | <span style="color: #002818; font-weight: bold;">97.7</span> |
 | **2011/04** | **2049** | <span style="color: #FF4500; font-weight: bold;">+33.2</span> | <span style="color: #FF4500; font-weight: bold;">+33.5</span> | **108.5** | <span style="color: #002818; font-weight: bold;">111.5</span> | <span style="color: #002818; font-weight: bold;">103.0</span> |
 | **2011/03** | **2149** | <span style="color: #FF4500; font-weight: bold;">+36.9</span> | <span style="color: #FF4500; font-weight: bold;">+33.6</span> | **103** | <span style="color: #002818; font-weight: bold;">118.0</span> | <span style="color: #002818; font-weight: bold;">99.9</span> |
 | **2011/02** | **1529** | <span style="color: #DC143C; font-weight: bold;">+25.8</span> | <span style="color: #FF4500; font-weight: bold;">+31.5</span> | **109** | <span style="color: #002818; font-weight: bold;">126.5</span> | <span style="color: #002818; font-weight: bold;">109.0</span> |
@@ -307,7 +307,7 @@ description: 月營收表 鴻海 (2317) - 自動產生
 | **2008/02** | **924.8** | <span style="color: #DC143C; font-weight: bold;">+29.2</span> | <span style="color: #DC143C; font-weight: bold;">+24.1</span> | **188** | <span style="color: #B22222; font-weight: bold;">194.0</span> | <span style="color: #B22222; font-weight: bold;">163.0</span> |
 | **2008/01** | **1051** | <span style="color: #DC143C; font-weight: bold;">+20</span> | <span style="color: #DC143C; font-weight: bold;">+20</span> | **169.5** | <span style="color: #B22222; font-weight: bold;">202.0</span> | <span style="color: #B22222; font-weight: bold;">158.0</span> |
 | **2007/12** | **1493** | N/A | N/A | **202** | <span style="color: #B22222; font-weight: bold;">210.5</span> | <span style="color: #B22222; font-weight: bold;">169.0</span> |
-| **2007/11** | **1336** | N/A | N/A | **206** | <span style="color: #DC143C; font-weight: bold;">248.5</span> | <span style="color: #B22222; font-weight: bold;">189.5</span> |
+| **2007/11** | **1336** | N/A | N/A | **206** | <span style="color: #DC143C; font-weight: bold;">248.5</span> | <span style="color: #DC143C; font-weight: bold;">189.5</span> |
 | **2007/10** | **1312** | N/A | N/A | **246** | <span style="color: #DC143C; font-weight: bold;">258.5</span> | <span style="color: #FF4500; font-weight: bold;">233.0</span> |
 | **2007/09** | **1152** | N/A | N/A | **247** | <span style="color: #DC143C; font-weight: bold;">249.5</span> | <span style="color: #FF4500; font-weight: bold;">229.0</span> |
 | **2007/08** | **1004** | N/A | N/A | **245** | <span style="color: #FF4500; font-weight: bold;">284.0</span> | <span style="color: #FF4500; font-weight: bold;">238.0</span> |
@@ -413,7 +413,7 @@ description: 月營收表 鴻海 (2317) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

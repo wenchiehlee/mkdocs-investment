@@ -25,7 +25,7 @@ description: 月營收表 台灣虎航 (6757) - 自動產生
     **:building_construction: 公司名稱**: 台灣虎航  
     **:identification_card: 股票代號**: 6757  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 台灣虎航 (6757) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **44.51** | **65.39** | **87.08** |
-| **P/E倍數** | **38.42** | **55.32** | **74.76** |
+| **EPS(元)** | **45.29** | **65.05** | **87.02** |
+| **P/E倍數** | **38.62** | **55.00** | **74.17** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 台灣虎航 歷史平均獲利能力 (σup=21.68, σlo=20.89)
-    - **P/Ebase**: 台灣虎航 歷史平均估值水準 (σup=19.44, σlo=16.91)
+    - **EPSbase**: 台灣虎航 歷史平均獲利能力 (σup=21.97, σlo=19.76)
+    - **P/Ebase**: 台灣虎航 歷史平均估值水準 (σup=19.17, σlo=16.38)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 台灣虎航 (6757) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **15.46** | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | <span style="color: #DC143C; font-weight: bold;">+22</span> | **53** | N/A | N/A |
-| **2026/10** | **16.31** | <span style="color: #8B0000; font-weight: bold;">+4.12</span> | <span style="color: #DC143C; font-weight: bold;">+21.9</span> | **51.6** | <span style="color: #004225; font-weight: bold;">54.0</span> | <span style="color: #002818; font-weight: bold;">52.7</span> |
+| **2026/11** | **15.46** | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | <span style="color: #DC143C; font-weight: bold;">+22</span> | **53** | <span style="color: #002818; font-weight: bold;">60.5</span> | <span style="color: #002818; font-weight: bold;">49.0</span> |
+| **2026/10** | **16.31** | <span style="color: #8B0000; font-weight: bold;">+4.12</span> | <span style="color: #DC143C; font-weight: bold;">+21.9</span> | **51.6** | <span style="color: #004225; font-weight: bold;">54.7</span> | <span style="color: #002818; font-weight: bold;">51.5</span> |
 | **2026/09** | **17.39** | <span style="color: #FF4500; font-weight: bold;">+36.2</span> | <span style="color: #DC143C; font-weight: bold;">+24.1</span> | **54** | <span style="color: #002818; font-weight: bold;">56.3</span> | <span style="color: #002818; font-weight: bold;">52.6</span> |
 | **2026/08** | **17.88** | <span style="color: #DC143C; font-weight: bold;">+22</span> | <span style="color: #DC143C; font-weight: bold;">+22.7</span> | **56.1** | <span style="color: #002818; font-weight: bold;">57.6</span> | <span style="color: #002818; font-weight: bold;">53.3</span> |
 | **2026/07** | **17.7** | <span style="color: #DC143C; font-weight: bold;">+27.2</span> | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | **57.4** | <span style="color: #002818; font-weight: bold;">62.6</span> | <span style="color: #002818; font-weight: bold;">52.5</span> |
@@ -104,18 +104,18 @@ description: 月營收表 台灣虎航 (6757) - 自動產生
 | **2025/01** | **16.92** | <span style="color: #FF4500; font-weight: bold;">+31.2</span> | <span style="color: #FF4500; font-weight: bold;">+31.2</span> | **89.6** | <span style="color: #DC143C; font-weight: bold;">93.0</span> | <span style="color: #DC143C; font-weight: bold;">78.1</span> |
 | **2024/12** | **13** | <span style="color: #B22222; font-weight: bold;">+14</span> | <span style="color: #FF4500; font-weight: bold;">+31.7</span> | **77.9** | <span style="color: #B22222; font-weight: bold;">86.9</span> | <span style="color: #B22222; font-weight: bold;">72.4</span> |
 | **2024/11** | **11.84** | <span style="color: #B22222; font-weight: bold;">+11.8</span> | <span style="color: #FF4500; font-weight: bold;">+33.5</span> | **77.5** | <span style="color: #B22222; font-weight: bold;">81.0</span> | <span style="color: #8B0000; font-weight: bold;">62.0</span> |
-| **2024/10** | **13.03** | <span style="color: #8B0000; font-weight: bold;">+6.74</span> | <span style="color: #FF4500; font-weight: bold;">+35.7</span> | **63.1** | <span style="color: #002818; font-weight: bold;">64.2</span> | <span style="color: #002818; font-weight: bold;">55.3</span> |
+| **2024/10** | **13.03** | <span style="color: #8B0000; font-weight: bold;">+6.74</span> | <span style="color: #FF4500; font-weight: bold;">+35.7</span> | **63.1** | <span style="color: #002818; font-weight: bold;">64.2</span> | <span style="color: #8B0000; font-weight: bold;">55.3</span> |
 | **2024/09** | **12.64** | <span style="color: #B22222; font-weight: bold;">+17.8</span> | <span style="color: #FF4500; font-weight: bold;">+39.6</span> | **59.3** | <span style="color: #8B0000; font-weight: bold;">67.9</span> | <span style="color: #002818; font-weight: bold;">52.7</span> |
 | **2024/08** | **15.31** | <span style="color: #DC143C; font-weight: bold;">+23.6</span> | <span style="color: #FF6347; font-weight: bold;">+42.6</span> | **56.3** | <span style="color: #002818; font-weight: bold;">63.4</span> | <span style="color: #002818; font-weight: bold;">47.0</span> |
 | **2024/07** | **16.27** | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | <span style="color: #FF6347; font-weight: bold;">+46.1</span> | **60** | <span style="color: #8B0000; font-weight: bold;">74.7</span> | <span style="color: #8B0000; font-weight: bold;">58.6</span> |
 | **2024/06** | **14.21** | <span style="color: #FF4500; font-weight: bold;">+30.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+50.1</span> | **59** | <span style="color: #002818; font-weight: bold;">61.0</span> | <span style="color: #002818; font-weight: bold;">47.25</span> |
 | **2024/05** | **12.2** | <span style="color: #FF4500; font-weight: bold;">+38.3</span> | <span style="color: #FF7F7F; font-weight: bold;">+55</span> | **47.75** | <span style="color: #004225; font-weight: bold;">49.3</span> | <span style="color: #006400; font-weight: bold;">36.05</span> |
 | **2024/04** | **13.27** | <span style="color: #FF6347; font-weight: bold;">+45.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+59.2</span> | **36** | <span style="color: #006400; font-weight: bold;">36.6</span> | <span style="color: #006400; font-weight: bold;">32.45</span> |
-| **2024/03** | **13.88** | <span style="color: #FF7F7F; font-weight: bold;">+57.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+64.2</span> | **33.5** | <span style="color: #006400; font-weight: bold;">34.45</span> | <span style="color: #006400; font-weight: bold;">30.85</span> |
-| **2024/02** | **15.68** | <span style="color: #FF7F7F; font-weight: bold;">+95.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+67.7</span> | **34.6** | <span style="color: #006400; font-weight: bold;">34.7</span> | <span style="color: #006400; font-weight: bold;">32.6</span> |
-| **2024/01** | **12.9** | <span style="color: #FF6347; font-weight: bold;">+42.9</span> | <span style="color: #FF6347; font-weight: bold;">+42.9</span> | **32.7** | <span style="color: #006400; font-weight: bold;">34.75</span> | <span style="color: #006400; font-weight: bold;">31.1</span> |
-| **2023/12** | **11.4** | <span style="color: #FF7F7F; font-weight: bold;">+129.3</span> | <span style="color: #FF7F7F; font-weight: bold;">+848.3</span> | **33.6** | <span style="color: #006400; font-weight: bold;">34.85</span> | <span style="color: #006400; font-weight: bold;">31.3</span> |
-| **2023/11** | **10.59** | <span style="color: #FF7F7F; font-weight: bold;">+308.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+1285.7</span> | **31.8** | <span style="color: #006400; font-weight: bold;">34.95</span> | <span style="color: #228B22; font-weight: bold;">27.6</span> |
+| **2024/03** | **13.88** | <span style="color: #FF7F7F; font-weight: bold;">+57.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+64.2</span> | **33.5** | <span style="color: #228B22; font-weight: bold;">34.45</span> | <span style="color: #006400; font-weight: bold;">30.85</span> |
+| **2024/02** | **15.68** | <span style="color: #FF7F7F; font-weight: bold;">+95.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+67.7</span> | **34.6** | <span style="color: #228B22; font-weight: bold;">34.7</span> | <span style="color: #006400; font-weight: bold;">32.6</span> |
+| **2024/01** | **12.9** | <span style="color: #FF6347; font-weight: bold;">+42.9</span> | <span style="color: #FF6347; font-weight: bold;">+42.9</span> | **32.7** | <span style="color: #228B22; font-weight: bold;">34.75</span> | <span style="color: #006400; font-weight: bold;">31.1</span> |
+| **2023/12** | **11.4** | <span style="color: #FF7F7F; font-weight: bold;">+129.3</span> | <span style="color: #FF7F7F; font-weight: bold;">+848.3</span> | **33.6** | <span style="color: #228B22; font-weight: bold;">34.85</span> | <span style="color: #006400; font-weight: bold;">31.3</span> |
+| **2023/11** | **10.59** | <span style="color: #FF7F7F; font-weight: bold;">+308.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+1285.7</span> | **31.8** | <span style="color: #228B22; font-weight: bold;">34.95</span> | <span style="color: #228B22; font-weight: bold;">27.6</span> |
 | **2023/10** | **12.2** | <span style="color: #FF7F7F; font-weight: bold;">+1040.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+1738.6</span> | **29.05** | <span style="color: #228B22; font-weight: bold;">30.1</span> | <span style="color: #228B22; font-weight: bold;">26.1</span> |
 | **2023/09** | **10.74** | <span style="color: #FF7F7F; font-weight: bold;">+2053.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+1904</span> | **30.15** | <span style="color: #006400; font-weight: bold;">37.0</span> | <span style="color: #228B22; font-weight: bold;">29.6</span> |
 | **2023/08** | **12.39** | <span style="color: #FF7F7F; font-weight: bold;">+2992.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+1885.4</span> | **37.8** | <span style="color: #004225; font-weight: bold;">46.85</span> | <span style="color: #006400; font-weight: bold;">33.4</span> |
@@ -261,7 +261,7 @@ description: 月營收表 台灣虎航 (6757) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

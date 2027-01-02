@@ -25,7 +25,7 @@ description: 月營收表 立誠 (6597) - 自動產生
     **:building_construction: 公司名稱**: 立誠  
     **:identification_card: 股票代號**: 6597  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 立誠 (6597) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **65.56** | **74.57** | **82.98** |
-| **P/E倍數** | **54.03** | **60.38** | **69.55** |
+| **EPS(元)** | **65.38** | **73.60** | **82.82** |
+| **P/E倍數** | **53.29** | **59.31** | **69.33** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 立誠 歷史平均獲利能力 (σup=8.41, σlo=9.00)
-    - **P/Ebase**: 立誠 歷史平均估值水準 (σup=9.17, σlo=6.34)
+    - **EPSbase**: 立誠 歷史平均獲利能力 (σup=9.22, σlo=8.22)
+    - **P/Ebase**: 立誠 歷史平均估值水準 (σup=10.02, σlo=6.02)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,22 +79,22 @@ description: 月營收表 立誠 (6597) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **0.659** | <span style="color: #B22222; font-weight: bold;">+14.1</span> | <span style="color: #002818; font-weight: bold;">-9.5</span> | **63.8** | N/A | N/A |
-| **2026/10** | **0.763** | <span style="color: #8B0000; font-weight: bold;">+2.92</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **65.9** | <span style="color: #8B0000; font-weight: bold;">75.9</span> | <span style="color: #8B0000; font-weight: bold;">62.0</span> |
+| **2026/11** | **0.659** | <span style="color: #B22222; font-weight: bold;">+14.1</span> | <span style="color: #002818; font-weight: bold;">-9.5</span> | **63.8** | <span style="color: #004225; font-weight: bold;">65.9</span> | <span style="color: #006400; font-weight: bold;">51.3</span> |
+| **2026/10** | **0.763** | <span style="color: #8B0000; font-weight: bold;">+2.92</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **65.9** | <span style="color: #8B0000; font-weight: bold;">75.9</span> | <span style="color: #8B0000; font-weight: bold;">60.0</span> |
 | **2026/09** | **0.62** | <span style="color: #004225; font-weight: bold;">-12.2</span> | <span style="color: #004225; font-weight: bold;">-13.5</span> | **68.7** | <span style="color: #8B0000; font-weight: bold;">75.9</span> | <span style="color: #B22222; font-weight: bold;">65.0</span> |
-| **2026/08** | **0.62** | <span style="color: #002818; font-weight: bold;">-6.51</span> | <span style="color: #004225; font-weight: bold;">-13.7</span> | **75.9** | <span style="color: #8B0000; font-weight: bold;">76.0</span> | <span style="color: #004225; font-weight: bold;">57.0</span> |
-| **2026/07** | **0.611** | <span style="color: #8B0000; font-weight: bold;">+0.9</span> | <span style="color: #004225; font-weight: bold;">-14.8</span> | **60.9** | <span style="color: #004225; font-weight: bold;">69.8</span> | <span style="color: #006400; font-weight: bold;">53.8</span> |
+| **2026/08** | **0.62** | <span style="color: #002818; font-weight: bold;">-6.51</span> | <span style="color: #004225; font-weight: bold;">-13.7</span> | **75.9** | <span style="color: #8B0000; font-weight: bold;">76.0</span> | <span style="color: #002818; font-weight: bold;">57.0</span> |
+| **2026/07** | **0.611** | <span style="color: #8B0000; font-weight: bold;">+0.9</span> | <span style="color: #004225; font-weight: bold;">-14.8</span> | **60.9** | <span style="color: #002818; font-weight: bold;">69.8</span> | <span style="color: #004225; font-weight: bold;">53.8</span> |
 | **2026/06** | **0.495** | <span style="color: #004225; font-weight: bold;">-14.1</span> | <span style="color: #004225; font-weight: bold;">-17.4</span> | **67** | <span style="color: #8B0000; font-weight: bold;">78.1</span> | <span style="color: #8B0000; font-weight: bold;">62.8</span> |
 | **2026/05** | **0.509** | <span style="color: #002818; font-weight: bold;">-8.47</span> | <span style="color: #004225; font-weight: bold;">-17.9</span> | **71** | <span style="color: #B22222; font-weight: bold;">82.8</span> | <span style="color: #B22222; font-weight: bold;">67.5</span> |
 | **2026/04** | **0.472** | <span style="color: #002818; font-weight: bold;">-7.97</span> | <span style="color: #004225; font-weight: bold;">-20</span> | **62.4** | <span style="color: #006400; font-weight: bold;">62.4</span> | <span style="color: #004225; font-weight: bold;">55.6</span> |
 | **2026/03** | **0.642** | <span style="color: #002818; font-weight: bold;">-6.91</span> | <span style="color: #006400; font-weight: bold;">-23</span> | **57.8** | <span style="color: #004225; font-weight: bold;">66.0</span> | <span style="color: #004225; font-weight: bold;">56.3</span> |
-| **2026/02** | **0.414** | <span style="color: #32CD32; font-weight: bold;">-40.6</span> | <span style="color: #228B22; font-weight: bold;">-31</span> | **64.5** | <span style="color: #006400; font-weight: bold;">65.5</span> | <span style="color: #004225; font-weight: bold;">55.5</span> |
+| **2026/02** | **0.414** | <span style="color: #32CD32; font-weight: bold;">-40.6</span> | <span style="color: #228B22; font-weight: bold;">-31</span> | **64.5** | <span style="color: #004225; font-weight: bold;">65.5</span> | <span style="color: #004225; font-weight: bold;">55.5</span> |
 | **2026/01** | **0.54** | <span style="color: #006400; font-weight: bold;">-21.2</span> | <span style="color: #006400; font-weight: bold;">-21.2</span> | **59.5** | <span style="color: #004225; font-weight: bold;">67.7</span> | <span style="color: #006400; font-weight: bold;">51.0</span> |
 | **2025/12** | **0.642** | <span style="color: #002818; font-weight: bold;">-3.02</span> | <span style="color: #004225; font-weight: bold;">-11.8</span> | **59.5** | <span style="color: #004225; font-weight: bold;">68.5</span> | <span style="color: #004225; font-weight: bold;">56.0</span> |
 | **2025/11** | **0.578** | <span style="color: #004225; font-weight: bold;">-17.4</span> | <span style="color: #004225; font-weight: bold;">-12.5</span> | **64** | <span style="color: #B22222; font-weight: bold;">80.3</span> | <span style="color: #006400; font-weight: bold;">51.0</span> |
-| **2025/10** | **0.741** | <span style="color: #002818; font-weight: bold;">-3.4</span> | <span style="color: #004225; font-weight: bold;">-12</span> | **56.5** | <span style="color: #006400; font-weight: bold;">61.8</span> | <span style="color: #006400; font-weight: bold;">54.0</span> |
-| **2025/09** | **0.706** | <span style="color: #004225; font-weight: bold;">-14.5</span> | <span style="color: #004225; font-weight: bold;">-13</span> | **55.5** | <span style="color: #004225; font-weight: bold;">65.9</span> | <span style="color: #006400; font-weight: bold;">53.4</span> |
-| **2025/08** | **0.664** | <span style="color: #006400; font-weight: bold;">-26.4</span> | <span style="color: #004225; font-weight: bold;">-12.8</span> | **65** | <span style="color: #DC143C; font-weight: bold;">84.8</span> | <span style="color: #8B0000; font-weight: bold;">64.5</span> |
+| **2025/10** | **0.741** | <span style="color: #002818; font-weight: bold;">-3.4</span> | <span style="color: #004225; font-weight: bold;">-12</span> | **56.5** | <span style="color: #006400; font-weight: bold;">61.8</span> | <span style="color: #004225; font-weight: bold;">54.0</span> |
+| **2025/09** | **0.706** | <span style="color: #004225; font-weight: bold;">-14.5</span> | <span style="color: #004225; font-weight: bold;">-13</span> | **55.5** | <span style="color: #004225; font-weight: bold;">65.9</span> | <span style="color: #004225; font-weight: bold;">53.4</span> |
+| **2025/08** | **0.664** | <span style="color: #006400; font-weight: bold;">-26.4</span> | <span style="color: #004225; font-weight: bold;">-12.8</span> | **65** | <span style="color: #DC143C; font-weight: bold;">84.8</span> | <span style="color: #B22222; font-weight: bold;">64.5</span> |
 | **2025/07** | **0.605** | <span style="color: #004225; font-weight: bold;">-19.2</span> | <span style="color: #004225; font-weight: bold;">-10.3</span> | **79.8** | <span style="color: #DC143C; font-weight: bold;">83.0</span> | <span style="color: #FF4500; font-weight: bold;">76.6</span> |
 | **2025/06** | **0.576** | <span style="color: #004225; font-weight: bold;">-18.7</span> | <span style="color: #002818; font-weight: bold;">-8.67</span> | **79.6** | <span style="color: #FF4500; font-weight: bold;">88.0</span> | <span style="color: #B22222; font-weight: bold;">69.0</span> |
 | **2025/05** | **0.556** | <span style="color: #228B22; font-weight: bold;">-32.2</span> | <span style="color: #002818; font-weight: bold;">-6.56</span> | **76.1** | <span style="color: #FF4500; font-weight: bold;">89.8</span> | <span style="color: #FF4500; font-weight: bold;">75.8</span> |
@@ -297,7 +297,7 @@ description: 月營收表 立誠 (6597) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

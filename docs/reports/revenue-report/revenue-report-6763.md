@@ -25,7 +25,7 @@ description: 月營收表 綠界科技 (6763) - 自動產生
     **:building_construction: 公司名稱**: 綠界科技  
     **:identification_card: 股票代號**: 6763  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 綠界科技 (6763) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **61.24** | **304.76** | **533.83** |
-| **P/E倍數** | **50.68** | **251.63** | **438.32** |
+| **EPS(元)** | **59.60** | **295.61** | **533.13** |
+| **P/E倍數** | **49.04** | **243.95** | **437.82** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 綠界科技 歷史平均獲利能力 (σup=229.08, σlo=243.52)
-    - **P/Ebase**: 綠界科技 歷史平均估值水準 (σup=186.68, σlo=200.96)
+    - **EPSbase**: 綠界科技 歷史平均獲利能力 (σup=237.52, σlo=236.01)
+    - **P/Ebase**: 綠界科技 歷史平均估值水準 (σup=193.86, σlo=194.92)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 綠界科技 (6763) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **1.65** | <span style="color: #8B0000; font-weight: bold;">+6.8</span> | <span style="color: #B22222; font-weight: bold;">+10</span> | **30.9** | N/A | N/A |
-| **2026/10** | **1.5** | <span style="color: #8B0000; font-weight: bold;">+3.56</span> | <span style="color: #B22222; font-weight: bold;">+10.4</span> | **39.4** | <span style="color: #006400; font-weight: bold;">41.9</span> | <span style="color: #006400; font-weight: bold;">41.0</span> |
+| **2026/11** | **1.65** | <span style="color: #8B0000; font-weight: bold;">+6.8</span> | <span style="color: #B22222; font-weight: bold;">+10</span> | **30.9** | <span style="color: #006400; font-weight: bold;">39.15</span> | <span style="color: #006400; font-weight: bold;">29.55</span> |
+| **2026/10** | **1.5** | <span style="color: #8B0000; font-weight: bold;">+3.56</span> | <span style="color: #B22222; font-weight: bold;">+10.4</span> | **39.4** | <span style="color: #006400; font-weight: bold;">41.9</span> | <span style="color: #006400; font-weight: bold;">39.2</span> |
 | **2026/09** | **1.68** | <span style="color: #002818; font-weight: bold;">-1.15</span> | <span style="color: #B22222; font-weight: bold;">+11.2</span> | **41.3** | <span style="color: #006400; font-weight: bold;">42.7</span> | <span style="color: #006400; font-weight: bold;">40.1</span> |
 | **2026/08** | **1.56** | <span style="color: #B22222; font-weight: bold;">+14.9</span> | <span style="color: #B22222; font-weight: bold;">+13.1</span> | **41.55** | <span style="color: #006400; font-weight: bold;">44.35</span> | <span style="color: #006400; font-weight: bold;">40.75</span> |
 | **2026/07** | **1.58** | <span style="color: #B22222; font-weight: bold;">+12.7</span> | <span style="color: #B22222; font-weight: bold;">+12.8</span> | **40.75** | <span style="color: #006400; font-weight: bold;">48.0</span> | <span style="color: #006400; font-weight: bold;">40.0</span> |
@@ -93,7 +93,7 @@ description: 月營收表 綠界科技 (6763) - 自動產生
 | **2025/12** | **1.73** | <span style="color: #B22222; font-weight: bold;">+13.8</span> | <span style="color: #8B0000; font-weight: bold;">+8.83</span> | **57.5** | <span style="color: #006400; font-weight: bold;">59.5</span> | <span style="color: #004225; font-weight: bold;">56.3</span> |
 | **2025/11** | **1.55** | <span style="color: #B22222; font-weight: bold;">+10.4</span> | <span style="color: #8B0000; font-weight: bold;">+8.31</span> | **58.7** | <span style="color: #004225; font-weight: bold;">71.9</span> | <span style="color: #004225; font-weight: bold;">55.8</span> |
 | **2025/10** | **1.44** | <span style="color: #8B0000; font-weight: bold;">+5.06</span> | <span style="color: #8B0000; font-weight: bold;">+8.09</span> | **59.6** | <span style="color: #004225; font-weight: bold;">64.4</span> | <span style="color: #004225; font-weight: bold;">57.6</span> |
-| **2025/09** | **1.7** | <span style="color: #B22222; font-weight: bold;">+19.9</span> | <span style="color: #8B0000; font-weight: bold;">+8.45</span> | **57.8** | <span style="color: #006400; font-weight: bold;">61.1</span> | <span style="color: #004225; font-weight: bold;">56.0</span> |
+| **2025/09** | **1.7** | <span style="color: #B22222; font-weight: bold;">+19.9</span> | <span style="color: #8B0000; font-weight: bold;">+8.45</span> | **57.8** | <span style="color: #004225; font-weight: bold;">61.1</span> | <span style="color: #004225; font-weight: bold;">56.0</span> |
 | **2025/08** | **1.36** | <span style="color: #8B0000; font-weight: bold;">+3.67</span> | <span style="color: #8B0000; font-weight: bold;">+6.88</span> | **61.1** | <span style="color: #004225; font-weight: bold;">64.2</span> | <span style="color: #004225; font-weight: bold;">58.3</span> |
 | **2025/07** | **1.4** | <span style="color: #8B0000; font-weight: bold;">+1.15</span> | <span style="color: #8B0000; font-weight: bold;">+7.34</span> | **60.4** | <span style="color: #004225; font-weight: bold;">71.5</span> | <span style="color: #004225; font-weight: bold;">60.3</span> |
 | **2025/06** | **1.45** | <span style="color: #DC143C; font-weight: bold;">+20.3</span> | <span style="color: #8B0000; font-weight: bold;">+8.47</span> | **65.9** | <span style="color: #004225; font-weight: bold;">70.7</span> | <span style="color: #004225; font-weight: bold;">51.0</span> |
@@ -261,7 +261,7 @@ description: 月營收表 綠界科技 (6763) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

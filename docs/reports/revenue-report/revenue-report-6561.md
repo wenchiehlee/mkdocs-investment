@@ -25,7 +25,7 @@ description: 月營收表 是方 (6561) - 自動產生
     **:building_construction: 公司名稱**: 是方  
     **:identification_card: 股票代號**: 6561  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 是方 (6561) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **250.00** | **337.47** | **429.20** |
-| **P/E倍數** | **217.45** | **298.78** | **372.07** |
+| **EPS(元)** | **250.27** | **338.60** | **428.20** |
+| **P/E倍數** | **217.49** | **298.99** | **370.85** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 是方 歷史平均獲利能力 (σup=91.73, σlo=87.47)
-    - **P/Ebase**: 是方 歷史平均估值水準 (σup=73.29, σlo=81.33)
+    - **EPSbase**: 是方 歷史平均獲利能力 (σup=89.60, σlo=88.33)
+    - **P/Ebase**: 是方 歷史平均估值水準 (σup=71.86, σlo=81.49)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 是方 (6561) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **3.84** | <span style="color: #DC143C; font-weight: bold;">+24.6</span> | <span style="color: #8B0000; font-weight: bold;">+6.04</span> | **322** | N/A | N/A |
-| **2026/10** | **3.65** | <span style="color: #B22222; font-weight: bold;">+19.1</span> | <span style="color: #8B0000; font-weight: bold;">+4.32</span> | **335** | <span style="color: #002818; font-weight: bold;">316.0</span> | <span style="color: #8B0000; font-weight: bold;">307.5</span> |
+| **2026/11** | **3.84** | <span style="color: #DC143C; font-weight: bold;">+24.6</span> | <span style="color: #8B0000; font-weight: bold;">+6.04</span> | **322** | <span style="color: #8B0000; font-weight: bold;">352.0</span> | <span style="color: #8B0000; font-weight: bold;">299.5</span> |
+| **2026/10** | **3.65** | <span style="color: #B22222; font-weight: bold;">+19.1</span> | <span style="color: #8B0000; font-weight: bold;">+4.32</span> | **335** | <span style="color: #8B0000; font-weight: bold;">344.0</span> | <span style="color: #8B0000; font-weight: bold;">306.5</span> |
 | **2026/09** | **3.58** | <span style="color: #B22222; font-weight: bold;">+10.6</span> | <span style="color: #8B0000; font-weight: bold;">+2.82</span> | **307** | <span style="color: #002818; font-weight: bold;">327.0</span> | <span style="color: #8B0000; font-weight: bold;">305.0</span> |
 | **2026/08** | **3.6** | <span style="color: #B22222; font-weight: bold;">+16.4</span> | <span style="color: #8B0000; font-weight: bold;">+1.88</span> | **321** | <span style="color: #002818; font-weight: bold;">332.5</span> | <span style="color: #8B0000; font-weight: bold;">314.0</span> |
 | **2026/07** | **3.59** | <span style="color: #B22222; font-weight: bold;">+18</span> | <span style="color: #000000; font-weight: bold;">0</span> | **330.5** | <span style="color: #8B0000; font-weight: bold;">341.5</span> | <span style="color: #8B0000; font-weight: bold;">313.0</span> |
@@ -114,7 +114,7 @@ description: 月營收表 是方 (6561) - 自動產生
 | **2024/03** | **3.05** | <span style="color: #8B0000; font-weight: bold;">+7.02</span> | <span style="color: #8B0000; font-weight: bold;">+6.35</span> | **379** | <span style="color: #B22222; font-weight: bold;">386.0</span> | <span style="color: #B22222; font-weight: bold;">358.0</span> |
 | **2024/02** | **2.75** | <span style="color: #8B0000; font-weight: bold;">+6.77</span> | <span style="color: #8B0000; font-weight: bold;">+5.97</span> | **362.5** | <span style="color: #8B0000; font-weight: bold;">363.0</span> | <span style="color: #8B0000; font-weight: bold;">317.5</span> |
 | **2024/01** | **2.74** | <span style="color: #8B0000; font-weight: bold;">+5.19</span> | <span style="color: #8B0000; font-weight: bold;">+5.19</span> | **319.5** | <span style="color: #002818; font-weight: bold;">337.0</span> | <span style="color: #8B0000; font-weight: bold;">318.0</span> |
-| **2023/12** | **2.73** | <span style="color: #8B0000; font-weight: bold;">+3.21</span> | <span style="color: #8B0000; font-weight: bold;">+5.27</span> | **327** | <span style="color: #8B0000; font-weight: bold;">338.0</span> | <span style="color: #8B0000; font-weight: bold;">317.0</span> |
+| **2023/12** | **2.73** | <span style="color: #8B0000; font-weight: bold;">+3.21</span> | <span style="color: #8B0000; font-weight: bold;">+5.27</span> | **327** | <span style="color: #002818; font-weight: bold;">338.0</span> | <span style="color: #8B0000; font-weight: bold;">317.0</span> |
 | **2023/11** | **2.76** | <span style="color: #8B0000; font-weight: bold;">+3.68</span> | <span style="color: #8B0000; font-weight: bold;">+5.46</span> | **323** | <span style="color: #002818; font-weight: bold;">334.0</span> | <span style="color: #8B0000; font-weight: bold;">315.0</span> |
 | **2023/10** | **2.76** | <span style="color: #8B0000; font-weight: bold;">+2.94</span> | <span style="color: #8B0000; font-weight: bold;">+5.65</span> | **321.5** | <span style="color: #8B0000; font-weight: bold;">357.5</span> | <span style="color: #8B0000; font-weight: bold;">319.5</span> |
 | **2023/09** | **2.74** | <span style="color: #8B0000; font-weight: bold;">+6.58</span> | <span style="color: #8B0000; font-weight: bold;">+5.97</span> | **354** | <span style="color: #8B0000; font-weight: bold;">366.0</span> | <span style="color: #B22222; font-weight: bold;">350.0</span> |
@@ -130,7 +130,7 @@ description: 月營收表 是方 (6561) - 自動產生
 | **2022/11** | **2.66** | <span style="color: #B22222; font-weight: bold;">+12</span> | <span style="color: #8B0000; font-weight: bold;">+9.88</span> | **280** | <span style="color: #004225; font-weight: bold;">288.5</span> | <span style="color: #002818; font-weight: bold;">275.0</span> |
 | **2022/10** | **2.68** | <span style="color: #B22222; font-weight: bold;">+14.6</span> | <span style="color: #8B0000; font-weight: bold;">+9.67</span> | **278** | <span style="color: #004225; font-weight: bold;">286.5</span> | <span style="color: #002818; font-weight: bold;">269.0</span> |
 | **2022/09** | **2.57** | <span style="color: #8B0000; font-weight: bold;">+4.21</span> | <span style="color: #8B0000; font-weight: bold;">+9.11</span> | **280** | <span style="color: #002818; font-weight: bold;">295.0</span> | <span style="color: #002818; font-weight: bold;">276.0</span> |
-| **2022/08** | **2.57** | <span style="color: #8B0000; font-weight: bold;">+8.29</span> | <span style="color: #8B0000; font-weight: bold;">+9.76</span> | **288.5** | <span style="color: #002818; font-weight: bold;">294.0</span> | <span style="color: #002818; font-weight: bold;">279.0</span> |
+| **2022/08** | **2.57** | <span style="color: #8B0000; font-weight: bold;">+8.29</span> | <span style="color: #8B0000; font-weight: bold;">+9.76</span> | **288.5** | <span style="color: #004225; font-weight: bold;">294.0</span> | <span style="color: #002818; font-weight: bold;">279.0</span> |
 | **2022/07** | **2.52** | <span style="color: #8B0000; font-weight: bold;">+6.81</span> | <span style="color: #8B0000; font-weight: bold;">+9.98</span> | **300** | <span style="color: #002818; font-weight: bold;">300.0</span> | <span style="color: #002818; font-weight: bold;">262.0</span> |
 | **2022/06** | **2.55** | <span style="color: #B22222; font-weight: bold;">+17.8</span> | <span style="color: #B22222; font-weight: bold;">+10.5</span> | **280** | <span style="color: #002818; font-weight: bold;">307.5</span> | <span style="color: #002818; font-weight: bold;">275.0</span> |
 | **2022/05** | **2.66** | <span style="color: #B22222; font-weight: bold;">+13</span> | <span style="color: #8B0000; font-weight: bold;">+9.17</span> | **304** | <span style="color: #002818; font-weight: bold;">304.0</span> | <span style="color: #002818; font-weight: bold;">278.0</span> |
@@ -152,11 +152,11 @@ description: 月營收表 是方 (6561) - 自動產生
 | **2021/01** | **2.31** | <span style="color: #B22222; font-weight: bold;">+15.1</span> | <span style="color: #B22222; font-weight: bold;">+15.1</span> | **299** | <span style="color: #8B0000; font-weight: bold;">356.5</span> | <span style="color: #8B0000; font-weight: bold;">299.0</span> |
 | **2020/12** | **2.22** | <span style="color: #8B0000; font-weight: bold;">+9.28</span> | <span style="color: #8B0000; font-weight: bold;">+6.86</span> | **354.5** | <span style="color: #8B0000; font-weight: bold;">381.0</span> | <span style="color: #B22222; font-weight: bold;">354.5</span> |
 | **2020/11** | **2.21** | <span style="color: #8B0000; font-weight: bold;">+9.3</span> | <span style="color: #8B0000; font-weight: bold;">+6.63</span> | **380** | <span style="color: #B22222; font-weight: bold;">388.0</span> | <span style="color: #B22222; font-weight: bold;">351.0</span> |
-| **2020/10** | **2.19** | <span style="color: #8B0000; font-weight: bold;">+8.31</span> | <span style="color: #8B0000; font-weight: bold;">+6.36</span> | **365** | <span style="color: #8B0000; font-weight: bold;">379.0</span> | <span style="color: #8B0000; font-weight: bold;">335.0</span> |
+| **2020/10** | **2.19** | <span style="color: #8B0000; font-weight: bold;">+8.31</span> | <span style="color: #8B0000; font-weight: bold;">+6.36</span> | **365** | <span style="color: #8B0000; font-weight: bold;">379.0</span> | <span style="color: #B22222; font-weight: bold;">335.0</span> |
 | **2020/09** | **2.19** | <span style="color: #8B0000; font-weight: bold;">+7.6</span> | <span style="color: #8B0000; font-weight: bold;">+6.14</span> | **344.5** | <span style="color: #B22222; font-weight: bold;">392.0</span> | <span style="color: #B22222; font-weight: bold;">342.0</span> |
 | **2020/08** | **2.17** | <span style="color: #8B0000; font-weight: bold;">+8.53</span> | <span style="color: #8B0000; font-weight: bold;">+5.95</span> | **391** | <span style="color: #B22222; font-weight: bold;">419.0</span> | <span style="color: #8B0000; font-weight: bold;">320.5</span> |
 | **2020/07** | **2.18** | <span style="color: #B22222; font-weight: bold;">+10.1</span> | <span style="color: #8B0000; font-weight: bold;">+5.58</span> | **325** | <span style="color: #B22222; font-weight: bold;">388.0</span> | <span style="color: #8B0000; font-weight: bold;">300.0</span> |
-| **2020/06** | **2.15** | <span style="color: #8B0000; font-weight: bold;">+7.29</span> | <span style="color: #8B0000; font-weight: bold;">+4.83</span> | **374.5** | <span style="color: #B22222; font-weight: bold;">425.0</span> | <span style="color: #B22222; font-weight: bold;">372.0</span> |
+| **2020/06** | **2.15** | <span style="color: #8B0000; font-weight: bold;">+7.29</span> | <span style="color: #8B0000; font-weight: bold;">+4.83</span> | **374.5** | <span style="color: #B22222; font-weight: bold;">425.0</span> | <span style="color: #DC143C; font-weight: bold;">372.0</span> |
 | **2020/05** | **2.08** | <span style="color: #8B0000; font-weight: bold;">+7.64</span> | <span style="color: #8B0000; font-weight: bold;">+4.33</span> | **408.5** | <span style="color: #B22222; font-weight: bold;">408.5</span> | <span style="color: #002818; font-weight: bold;">282.5</span> |
 | **2020/04** | **2.07** | <span style="color: #8B0000; font-weight: bold;">+2.2</span> | <span style="color: #8B0000; font-weight: bold;">+3.53</span> | **297** | <span style="color: #002818; font-weight: bold;">322.5</span> | <span style="color: #002818; font-weight: bold;">265.0</span> |
 | **2020/03** | **2.12** | <span style="color: #8B0000; font-weight: bold;">+6.59</span> | <span style="color: #8B0000; font-weight: bold;">+3.98</span> | **271.5** | <span style="color: #004225; font-weight: bold;">284.0</span> | <span style="color: #006400; font-weight: bold;">207.0</span> |
@@ -307,7 +307,7 @@ description: 月營收表 是方 (6561) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

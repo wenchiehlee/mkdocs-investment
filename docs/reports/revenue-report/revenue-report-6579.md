@@ -25,7 +25,7 @@ description: 月營收表 研揚 (6579) - 自動產生
     **:building_construction: 公司名稱**: 研揚  
     **:identification_card: 股票代號**: 6579  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 研揚 (6579) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **79.27** | **110.44** | **163.63** |
-| **P/E倍數** | **71.83** | **94.68** | **132.67** |
+| **EPS(元)** | **79.31** | **111.33** | **163.74** |
+| **P/E倍數** | **71.86** | **95.10** | **132.09** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 研揚 歷史平均獲利能力 (σup=53.19, σlo=31.18)
-    - **P/Ebase**: 研揚 歷史平均估值水準 (σup=37.99, σlo=22.85)
+    - **EPSbase**: 研揚 歷史平均獲利能力 (σup=52.41, σlo=32.02)
+    - **P/Ebase**: 研揚 歷史平均估值水準 (σup=36.99, σlo=23.24)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 研揚 (6579) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **10.34** | <span style="color: #FF6347; font-weight: bold;">+49.6</span> | <span style="color: #FF4500; font-weight: bold;">+30.5</span> | **134** | N/A | N/A |
-| **2026/10** | **9.87** | <span style="color: #FF6347; font-weight: bold;">+41.2</span> | <span style="color: #DC143C; font-weight: bold;">+28.6</span> | **137** | <span style="color: #B22222; font-weight: bold;">160.5</span> | <span style="color: #DC143C; font-weight: bold;">148.5</span> |
+| **2026/11** | **10.34** | <span style="color: #FF6347; font-weight: bold;">+49.6</span> | <span style="color: #FF4500; font-weight: bold;">+30.5</span> | **134** | <span style="color: #B22222; font-weight: bold;">144.5</span> | <span style="color: #B22222; font-weight: bold;">117.5</span> |
+| **2026/10** | **9.87** | <span style="color: #FF6347; font-weight: bold;">+41.2</span> | <span style="color: #DC143C; font-weight: bold;">+28.6</span> | **137** | <span style="color: #B22222; font-weight: bold;">160.5</span> | <span style="color: #DC143C; font-weight: bold;">135.0</span> |
 | **2026/09** | **9.74** | <span style="color: #B22222; font-weight: bold;">+19.7</span> | <span style="color: #DC143C; font-weight: bold;">+27.2</span> | **159** | <span style="color: #B22222; font-weight: bold;">161.5</span> | <span style="color: #DC143C; font-weight: bold;">142.5</span> |
 | **2026/08** | **9.85** | <span style="color: #DC143C; font-weight: bold;">+26.6</span> | <span style="color: #DC143C; font-weight: bold;">+28.4</span> | **146.5** | <span style="color: #DC143C; font-weight: bold;">187.0</span> | <span style="color: #DC143C; font-weight: bold;">142.0</span> |
 | **2026/07** | **9.14** | <span style="color: #DC143C; font-weight: bold;">+28.2</span> | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | **154** | <span style="color: #DC143C; font-weight: bold;">186.5</span> | <span style="color: #DC143C; font-weight: bold;">145.5</span> |
@@ -108,7 +108,7 @@ description: 月營收表 研揚 (6579) - 自動產生
 | **2024/09** | **5.95** | <span style="color: #006400; font-weight: bold;">-21.4</span> | <span style="color: #002818; font-weight: bold;">-9.79</span> | **150** | <span style="color: #B22222; font-weight: bold;">157.5</span> | <span style="color: #DC143C; font-weight: bold;">139.0</span> |
 | **2024/08** | **5.46** | <span style="color: #004225; font-weight: bold;">-15.9</span> | <span style="color: #002818; font-weight: bold;">-8.12</span> | **155.5** | <span style="color: #DC143C; font-weight: bold;">174.5</span> | <span style="color: #DC143C; font-weight: bold;">137.0</span> |
 | **2024/07** | **5.93** | <span style="color: #002818; font-weight: bold;">-9.61</span> | <span style="color: #002818; font-weight: bold;">-7.03</span> | **164.5** | <span style="color: #FF4500; font-weight: bold;">193.0</span> | <span style="color: #FF4500; font-weight: bold;">158.0</span> |
-| **2024/06** | **6.81** | <span style="color: #004225; font-weight: bold;">-11.1</span> | <span style="color: #002818; font-weight: bold;">-6.6</span> | **177** | <span style="color: #FF4500; font-weight: bold;">203.0</span> | <span style="color: #FF4500; font-weight: bold;">170.0</span> |
+| **2024/06** | **6.81** | <span style="color: #004225; font-weight: bold;">-11.1</span> | <span style="color: #002818; font-weight: bold;">-6.6</span> | **177** | <span style="color: #FF4500; font-weight: bold;">203.0</span> | <span style="color: #FF6347; font-weight: bold;">170.0</span> |
 | **2024/05** | **5.7** | <span style="color: #004225; font-weight: bold;">-18.8</span> | <span style="color: #002818; font-weight: bold;">-5.53</span> | **173** | <span style="color: #FF4500; font-weight: bold;">191.5</span> | <span style="color: #FF4500; font-weight: bold;">153.5</span> |
 | **2024/04** | **6.68** | <span style="color: #B22222; font-weight: bold;">+13.6</span> | <span style="color: #002818; font-weight: bold;">-1.83</span> | **155.5** | <span style="color: #DC143C; font-weight: bold;">167.0</span> | <span style="color: #DC143C; font-weight: bold;">145.0</span> |
 | **2024/03** | **6.41** | <span style="color: #002818; font-weight: bold;">-5.92</span> | <span style="color: #002818; font-weight: bold;">-6.54</span> | **165** | <span style="color: #DC143C; font-weight: bold;">172.5</span> | <span style="color: #DC143C; font-weight: bold;">148.0</span> |
@@ -302,7 +302,7 @@ description: 月營收表 研揚 (6579) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

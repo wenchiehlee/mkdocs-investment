@@ -25,7 +25,7 @@ description: 月營收表 技嘉 (2376) - 自動產生
     **:building_construction: 公司名稱**: 技嘉  
     **:identification_card: 股票代號**: 2376  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 技嘉 (2376) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **37.63** | **95.53** | **273.20** |
-| **P/E倍數** | **32.38** | **79.68** | **223.66** |
+| **EPS(元)** | **38.14** | **98.17** | **276.25** |
+| **P/E倍數** | **33.06** | **81.46** | **226.46** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 技嘉 歷史平均獲利能力 (σup=177.67, σlo=57.90)
-    - **P/Ebase**: 技嘉 歷史平均估值水準 (σup=143.97, σlo=47.31)
+    - **EPSbase**: 技嘉 歷史平均獲利能力 (σup=178.07, σlo=60.03)
+    - **P/Ebase**: 技嘉 歷史平均估值水準 (σup=145.00, σlo=48.40)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 技嘉 (2376) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **629.5** | <span style="color: #FF7F7F; font-weight: bold;">+104.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+74.1</span> | **270.5** | N/A | N/A |
-| **2026/10** | **670.4** | <span style="color: #FF7F7F; font-weight: bold;">+136.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+70.7</span> | **336** | <span style="color: #FF4500; font-weight: bold;">396.5</span> | <span style="color: #FF4500; font-weight: bold;">355.0</span> |
+| **2026/11** | **629.5** | <span style="color: #FF7F7F; font-weight: bold;">+104.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+74.1</span> | **270.5** | <span style="color: #DC143C; font-weight: bold;">342.0</span> | <span style="color: #DC143C; font-weight: bold;">242.5</span> |
+| **2026/10** | **670.4** | <span style="color: #FF7F7F; font-weight: bold;">+136.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+70.7</span> | **336** | <span style="color: #FF4500; font-weight: bold;">396.5</span> | <span style="color: #FF4500; font-weight: bold;">328.5</span> |
 | **2026/09** | **631** | <span style="color: #FF7F7F; font-weight: bold;">+125.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+63.2</span> | **358.5** | <span style="color: #FF4500; font-weight: bold;">376.0</span> | <span style="color: #FF4500; font-weight: bold;">341.0</span> |
 | **2026/08** | **474** | <span style="color: #FF7F7F; font-weight: bold;">+98.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+55.2</span> | **358** | <span style="color: #FF4500; font-weight: bold;">402.0</span> | <span style="color: #FF4500; font-weight: bold;">314.0</span> |
 | **2026/07** | **442.1** | <span style="color: #FF7F7F; font-weight: bold;">+59.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+50</span> | **336.5** | <span style="color: #DC143C; font-weight: bold;">358.0</span> | <span style="color: #FF4500; font-weight: bold;">312.0</span> |
@@ -99,7 +99,7 @@ description: 月營收表 技嘉 (2376) - 自動產生
 | **2025/06** | **254.5** | <span style="color: #B22222; font-weight: bold;">+11</span> | <span style="color: #FF4500; font-weight: bold;">+30.2</span> | **283** | <span style="color: #DC143C; font-weight: bold;">291.5</span> | <span style="color: #DC143C; font-weight: bold;">263.5</span> |
 | **2025/05** | **467.3** | <span style="color: #FF7F7F; font-weight: bold;">+107.9</span> | <span style="color: #FF4500; font-weight: bold;">+34.3</span> | **276** | <span style="color: #DC143C; font-weight: bold;">277.0</span> | <span style="color: #DC143C; font-weight: bold;">227.0</span> |
 | **2025/04** | **301** | <span style="color: #8B0000; font-weight: bold;">+5.51</span> | <span style="color: #B22222; font-weight: bold;">+14.5</span> | **228.5** | <span style="color: #B22222; font-weight: bold;">248.5</span> | <span style="color: #B22222; font-weight: bold;">180.0</span> |
-| **2025/03** | **223.2** | <span style="color: #002818; font-weight: bold;">-7.95</span> | <span style="color: #B22222; font-weight: bold;">+19.2</span> | **242** | <span style="color: #DC143C; font-weight: bold;">273.5</span> | <span style="color: #DC143C; font-weight: bold;">240.0</span> |
+| **2025/03** | **223.2** | <span style="color: #002818; font-weight: bold;">-7.95</span> | <span style="color: #B22222; font-weight: bold;">+19.2</span> | **242** | <span style="color: #B22222; font-weight: bold;">273.5</span> | <span style="color: #DC143C; font-weight: bold;">240.0</span> |
 | **2025/02** | **223.3** | <span style="color: #FF7F7F; font-weight: bold;">+59.8</span> | <span style="color: #FF6347; font-weight: bold;">+40.5</span> | **258.5** | <span style="color: #B22222; font-weight: bold;">269.0</span> | <span style="color: #DC143C; font-weight: bold;">230.0</span> |
 | **2025/01** | **210.9** | <span style="color: #DC143C; font-weight: bold;">+24.6</span> | <span style="color: #DC143C; font-weight: bold;">+24.6</span> | **253.5** | <span style="color: #DC143C; font-weight: bold;">293.5</span> | <span style="color: #DC143C; font-weight: bold;">248.0</span> |
 | **2024/12** | **176** | <span style="color: #FF4500; font-weight: bold;">+37</span> | <span style="color: #FF7F7F; font-weight: bold;">+93.7</span> | **272.5** | <span style="color: #DC143C; font-weight: bold;">285.0</span> | <span style="color: #DC143C; font-weight: bold;">259.0</span> |
@@ -129,9 +129,9 @@ description: 月營收表 技嘉 (2376) - 自動產生
 | **2022/12** | **87.72** | <span style="color: #B22222; font-weight: bold;">+14</span> | <span style="color: #004225; font-weight: bold;">-12</span> | **106.5** | <span style="color: #8B0000; font-weight: bold;">117.5</span> | <span style="color: #8B0000; font-weight: bold;">99.4</span> |
 | **2022/11** | **108.6** | <span style="color: #002818; font-weight: bold;">-8.27</span> | <span style="color: #004225; font-weight: bold;">-13.8</span> | **108** | <span style="color: #8B0000; font-weight: bold;">113.0</span> | <span style="color: #8B0000; font-weight: bold;">90.7</span> |
 | **2022/10** | **82.15** | <span style="color: #006400; font-weight: bold;">-24.8</span> | <span style="color: #004225; font-weight: bold;">-14.4</span> | **92.5** | <span style="color: #002818; font-weight: bold;">94.3</span> | <span style="color: #002818; font-weight: bold;">78.3</span> |
-| **2022/09** | **87.68** | <span style="color: #228B22; font-weight: bold;">-31.2</span> | <span style="color: #004225; font-weight: bold;">-13.2</span> | **88.3** | <span style="color: #8B0000; font-weight: bold;">96.6</span> | <span style="color: #8B0000; font-weight: bold;">80.2</span> |
+| **2022/09** | **87.68** | <span style="color: #228B22; font-weight: bold;">-31.2</span> | <span style="color: #004225; font-weight: bold;">-13.2</span> | **88.3** | <span style="color: #002818; font-weight: bold;">96.6</span> | <span style="color: #002818; font-weight: bold;">80.2</span> |
 | **2022/08** | **78.97** | <span style="color: #006400; font-weight: bold;">-23.6</span> | <span style="color: #004225; font-weight: bold;">-10.3</span> | **85.9** | <span style="color: #002818; font-weight: bold;">93.5</span> | <span style="color: #002818; font-weight: bold;">78.3</span> |
-| **2022/07** | **74.35** | <span style="color: #002818; font-weight: bold;">-9.52</span> | <span style="color: #002818; font-weight: bold;">-8.29</span> | **91.4** | <span style="color: #8B0000; font-weight: bold;">98.5</span> | <span style="color: #8B0000; font-weight: bold;">80.1</span> |
+| **2022/07** | **74.35** | <span style="color: #002818; font-weight: bold;">-9.52</span> | <span style="color: #002818; font-weight: bold;">-8.29</span> | **91.4** | <span style="color: #8B0000; font-weight: bold;">98.5</span> | <span style="color: #002818; font-weight: bold;">80.1</span> |
 | **2022/06** | **82.03** | <span style="color: #004225; font-weight: bold;">-10.3</span> | <span style="color: #002818; font-weight: bold;">-8.12</span> | **88.7** | <span style="color: #8B0000; font-weight: bold;">116.5</span> | <span style="color: #8B0000; font-weight: bold;">88.0</span> |
 | **2022/05** | **68.41** | <span style="color: #32CD32; font-weight: bold;">-41</span> | <span style="color: #002818; font-weight: bold;">-7.73</span> | **113** | <span style="color: #8B0000; font-weight: bold;">118.0</span> | <span style="color: #8B0000; font-weight: bold;">104.5</span> |
 | **2022/04** | **76.26** | <span style="color: #228B22; font-weight: bold;">-31</span> | <span style="color: #8B0000; font-weight: bold;">+2.09</span> | **108.5** | <span style="color: #8B0000; font-weight: bold;">131.0</span> | <span style="color: #8B0000; font-weight: bold;">105.0</span> |
@@ -142,7 +142,7 @@ description: 月營收表 技嘉 (2376) - 自動產生
 | **2021/11** | **118.4** | <span style="color: #DC143C; font-weight: bold;">+26</span> | <span style="color: #FF6347; font-weight: bold;">+46.6</span> | **136** | <span style="color: #8B0000; font-weight: bold;">148.0</span> | <span style="color: #8B0000; font-weight: bold;">115.0</span> |
 | **2021/10** | **109.2** | <span style="color: #FF6347; font-weight: bold;">+48.4</span> | <span style="color: #FF6347; font-weight: bold;">+49.4</span> | **112.5** | <span style="color: #8B0000; font-weight: bold;">117.0</span> | <span style="color: #8B0000; font-weight: bold;">83.0</span> |
 | **2021/09** | **127.4** | <span style="color: #FF7F7F; font-weight: bold;">+60.5</span> | <span style="color: #FF6347; font-weight: bold;">+49.6</span> | **86.8** | <span style="color: #002818; font-weight: bold;">94.4</span> | <span style="color: #8B0000; font-weight: bold;">84.9</span> |
-| **2021/08** | **103.4** | <span style="color: #FF6347; font-weight: bold;">+48.4</span> | <span style="color: #FF6347; font-weight: bold;">+47.9</span> | **87.8** | <span style="color: #8B0000; font-weight: bold;">101.5</span> | <span style="color: #8B0000; font-weight: bold;">80.5</span> |
+| **2021/08** | **103.4** | <span style="color: #FF6347; font-weight: bold;">+48.4</span> | <span style="color: #FF6347; font-weight: bold;">+47.9</span> | **87.8** | <span style="color: #8B0000; font-weight: bold;">101.5</span> | <span style="color: #002818; font-weight: bold;">80.5</span> |
 | **2021/07** | **82.18** | <span style="color: #8B0000; font-weight: bold;">+1.47</span> | <span style="color: #FF6347; font-weight: bold;">+47.9</span> | **100** | <span style="color: #8B0000; font-weight: bold;">114.0</span> | <span style="color: #8B0000; font-weight: bold;">95.2</span> |
 | **2021/06** | **91.39** | <span style="color: #DC143C; font-weight: bold;">+28.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+57.7</span> | **107.5** | <span style="color: #8B0000; font-weight: bold;">125.0</span> | <span style="color: #8B0000; font-weight: bold;">105.0</span> |
 | **2021/05** | **116** | <span style="color: #FF7F7F; font-weight: bold;">+52</span> | <span style="color: #FF7F7F; font-weight: bold;">+64.4</span> | **110** | <span style="color: #8B0000; font-weight: bold;">134.5</span> | <span style="color: #8B0000; font-weight: bold;">93.6</span> |
@@ -179,7 +179,7 @@ description: 月營收表 技嘉 (2376) - 自動產生
 | **2018/10** | **50.08** | <span style="color: #B22222; font-weight: bold;">+13.2</span> | <span style="color: #8B0000; font-weight: bold;">+8.63</span> | **40.45** | <span style="color: #004225; font-weight: bold;">49.35</span> | <span style="color: #004225; font-weight: bold;">36.2</span> |
 | **2018/09** | **45.18** | <span style="color: #006400; font-weight: bold;">-20.7</span> | <span style="color: #8B0000; font-weight: bold;">+8.17</span> | **48.2** | <span style="color: #004225; font-weight: bold;">53.5</span> | <span style="color: #004225; font-weight: bold;">47.6</span> |
 | **2018/08** | **44.83** | <span style="color: #004225; font-weight: bold;">-18.6</span> | <span style="color: #B22222; font-weight: bold;">+12.4</span> | **52.4** | <span style="color: #004225; font-weight: bold;">62.7</span> | <span style="color: #004225; font-weight: bold;">48.5</span> |
-| **2018/07** | **46.26** | <span style="color: #006400; font-weight: bold;">-21</span> | <span style="color: #B22222; font-weight: bold;">+17.6</span> | **61.4** | <span style="color: #002818; font-weight: bold;">68.4</span> | <span style="color: #002818; font-weight: bold;">57.0</span> |
+| **2018/07** | **46.26** | <span style="color: #006400; font-weight: bold;">-21</span> | <span style="color: #B22222; font-weight: bold;">+17.6</span> | **61.4** | <span style="color: #002818; font-weight: bold;">68.4</span> | <span style="color: #004225; font-weight: bold;">57.0</span> |
 | **2018/06** | **38.19** | <span style="color: #228B22; font-weight: bold;">-31</span> | <span style="color: #DC143C; font-weight: bold;">+25.9</span> | **67.4** | <span style="color: #002818; font-weight: bold;">81.5</span> | <span style="color: #002818; font-weight: bold;">65.3</span> |
 | **2018/05** | **53.55** | <span style="color: #B22222; font-weight: bold;">+19.5</span> | <span style="color: #FF6347; font-weight: bold;">+40.3</span> | **79.1** | <span style="color: #002818; font-weight: bold;">90.0</span> | <span style="color: #002818; font-weight: bold;">64.5</span> |
 | **2018/04** | **49.99** | <span style="color: #DC143C; font-weight: bold;">+26.7</span> | <span style="color: #FF6347; font-weight: bold;">+45.7</span> | **65.4** | <span style="color: #002818; font-weight: bold;">74.0</span> | <span style="color: #002818; font-weight: bold;">63.1</span> |
@@ -217,7 +217,7 @@ description: 月營收表 技嘉 (2376) - 自動產生
 | **2015/08** | **45.31** | <span style="color: #B22222; font-weight: bold;">+16.1</span> | <span style="color: #002818; font-weight: bold;">-7.63</span> | **27.55** | <span style="color: #006400; font-weight: bold;">28.15</span> | <span style="color: #006400; font-weight: bold;">23.55</span> |
 | **2015/07** | **44.6** | <span style="color: #002818; font-weight: bold;">-5.3</span> | <span style="color: #004225; font-weight: bold;">-10.5</span> | **25.1** | <span style="color: #006400; font-weight: bold;">32.25</span> | <span style="color: #006400; font-weight: bold;">24.45</span> |
 | **2015/06** | **40.42** | <span style="color: #8B0000; font-weight: bold;">+1.23</span> | <span style="color: #004225; font-weight: bold;">-11.4</span> | **31.3** | <span style="color: #006400; font-weight: bold;">34.7</span> | <span style="color: #006400; font-weight: bold;">30.85</span> |
-| **2015/05** | **38.52** | <span style="color: #004225; font-weight: bold;">-10.2</span> | <span style="color: #004225; font-weight: bold;">-13.5</span> | **34.4** | <span style="color: #004225; font-weight: bold;">37.7</span> | <span style="color: #004225; font-weight: bold;">33.8</span> |
+| **2015/05** | **38.52** | <span style="color: #004225; font-weight: bold;">-10.2</span> | <span style="color: #004225; font-weight: bold;">-13.5</span> | **34.4** | <span style="color: #006400; font-weight: bold;">37.7</span> | <span style="color: #004225; font-weight: bold;">33.8</span> |
 | **2015/04** | **38.02** | <span style="color: #002818; font-weight: bold;">-9.12</span> | <span style="color: #004225; font-weight: bold;">-14.2</span> | **37.3** | <span style="color: #004225; font-weight: bold;">38.9</span> | <span style="color: #004225; font-weight: bold;">36.9</span> |
 | **2015/03** | **43.91** | <span style="color: #002818; font-weight: bold;">-9.43</span> | <span style="color: #004225; font-weight: bold;">-15.6</span> | **38.8** | <span style="color: #004225; font-weight: bold;">40.35</span> | <span style="color: #004225; font-weight: bold;">37.75</span> |
 | **2015/02** | **32.16** | <span style="color: #006400; font-weight: bold;">-26.8</span> | <span style="color: #004225; font-weight: bold;">-18.5</span> | **40** | <span style="color: #004225; font-weight: bold;">40.65</span> | <span style="color: #004225; font-weight: bold;">38.6</span> |
@@ -413,7 +413,7 @@ description: 月營收表 技嘉 (2376) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

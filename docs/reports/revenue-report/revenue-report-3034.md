@@ -25,7 +25,7 @@ description: 月營收表 聯詠 (3034) - 自動產生
     **:building_construction: 公司名稱**: 聯詠  
     **:identification_card: 股票代號**: 3034  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 聯詠 (3034) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **123.89** | **240.62** | **498.83** |
-| **P/E倍數** | **105.88** | **207.47** | **430.18** |
+| **EPS(元)** | **123.56** | **244.26** | **501.06** |
+| **P/E倍數** | **106.12** | **209.96** | **432.70** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 聯詠 歷史平均獲利能力 (σup=258.21, σlo=116.73)
-    - **P/Ebase**: 聯詠 歷史平均估值水準 (σup=222.70, σlo=101.59)
+    - **EPSbase**: 聯詠 歷史平均獲利能力 (σup=256.80, σlo=120.71)
+    - **P/Ebase**: 聯詠 歷史平均估值水準 (σup=222.74, σlo=103.84)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 聯詠 (3034) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **96.32** | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | <span style="color: #8B0000; font-weight: bold;">+9.76</span> | **456.5** | N/A | N/A |
-| **2026/10** | **100.5** | <span style="color: #DC143C; font-weight: bold;">+27.6</span> | <span style="color: #8B0000; font-weight: bold;">+8.28</span> | **575** | <span style="color: #DC143C; font-weight: bold;">551.0</span> | <span style="color: #DC143C; font-weight: bold;">526.0</span> |
+| **2026/11** | **96.32** | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | <span style="color: #8B0000; font-weight: bold;">+9.76</span> | **456.5** | <span style="color: #DC143C; font-weight: bold;">587.0</span> | <span style="color: #B22222; font-weight: bold;">406.0</span> |
+| **2026/10** | **100.5** | <span style="color: #DC143C; font-weight: bold;">+27.6</span> | <span style="color: #8B0000; font-weight: bold;">+8.28</span> | **575** | <span style="color: #DC143C; font-weight: bold;">608.0</span> | <span style="color: #DC143C; font-weight: bold;">522.0</span> |
 | **2026/09** | **103.5** | <span style="color: #DC143C; font-weight: bold;">+25</span> | <span style="color: #8B0000; font-weight: bold;">+6.33</span> | **546** | <span style="color: #DC143C; font-weight: bold;">567.0</span> | <span style="color: #DC143C; font-weight: bold;">519.0</span> |
 | **2026/08** | **103.3** | <span style="color: #DC143C; font-weight: bold;">+26.3</span> | <span style="color: #8B0000; font-weight: bold;">+4.11</span> | **540** | <span style="color: #DC143C; font-weight: bold;">572.0</span> | <span style="color: #DC143C; font-weight: bold;">498.5</span> |
 | **2026/07** | **103** | <span style="color: #DC143C; font-weight: bold;">+26.8</span> | <span style="color: #8B0000; font-weight: bold;">+1.15</span> | **519** | <span style="color: #DC143C; font-weight: bold;">553.0</span> | <span style="color: #DC143C; font-weight: bold;">451.0</span> |
@@ -107,7 +107,7 @@ description: 月營收表 聯詠 (3034) - 自動產生
 | **2024/10** | **85.23** | <span style="color: #004225; font-weight: bold;">-10.5</span> | <span style="color: #002818; font-weight: bold;">-7.27</span> | **503** | <span style="color: #DC143C; font-weight: bold;">534.0</span> | <span style="color: #DC143C; font-weight: bold;">501.0</span> |
 | **2024/09** | **89.18** | <span style="color: #002818; font-weight: bold;">-6.71</span> | <span style="color: #002818; font-weight: bold;">-6.9</span> | **518** | <span style="color: #DC143C; font-weight: bold;">543.0</span> | <span style="color: #DC143C; font-weight: bold;">498.0</span> |
 | **2024/08** | **96.8** | <span style="color: #002818; font-weight: bold;">-0.14</span> | <span style="color: #002818; font-weight: bold;">-6.92</span> | **540** | <span style="color: #DC143C; font-weight: bold;">554.0</span> | <span style="color: #DC143C; font-weight: bold;">480.5</span> |
-| **2024/07** | **92.68** | <span style="color: #002818; font-weight: bold;">-4.2</span> | <span style="color: #002818; font-weight: bold;">-7.95</span> | **523** | <span style="color: #FF4500; font-weight: bold;">628.0</span> | <span style="color: #DC143C; font-weight: bold;">516.0</span> |
+| **2024/07** | **92.68** | <span style="color: #002818; font-weight: bold;">-4.2</span> | <span style="color: #002818; font-weight: bold;">-7.95</span> | **523** | <span style="color: #DC143C; font-weight: bold;">628.0</span> | <span style="color: #DC143C; font-weight: bold;">516.0</span> |
 | **2024/06** | **84.63** | <span style="color: #004225; font-weight: bold;">-16.3</span> | <span style="color: #002818; font-weight: bold;">-8.62</span> | **606** | <span style="color: #FF4500; font-weight: bold;">630.0</span> | <span style="color: #FF4500; font-weight: bold;">592.0</span> |
 | **2024/05** | **84.39** | <span style="color: #004225; font-weight: bold;">-17.5</span> | <span style="color: #002818; font-weight: bold;">-6.86</span> | **593** | <span style="color: #FF4500; font-weight: bold;">646.0</span> | <span style="color: #FF4500; font-weight: bold;">578.0</span> |
 | **2024/04** | **83.29** | <span style="color: #004225; font-weight: bold;">-16.4</span> | <span style="color: #002818; font-weight: bold;">-3.67</span> | **618** | <span style="color: #FF4500; font-weight: bold;">639.0</span> | <span style="color: #FF4500; font-weight: bold;">571.0</span> |
@@ -129,7 +129,7 @@ description: 月營收表 聯詠 (3034) - 自動產生
 | **2022/12** | **77.69** | <span style="color: #228B22; font-weight: bold;">-34.6</span> | <span style="color: #004225; font-weight: bold;">-18.8</span> | **315.5** | <span style="color: #8B0000; font-weight: bold;">329.0</span> | <span style="color: #8B0000; font-weight: bold;">292.0</span> |
 | **2022/11** | **77.79** | <span style="color: #228B22; font-weight: bold;">-35.5</span> | <span style="color: #004225; font-weight: bold;">-17.2</span> | **298.5** | <span style="color: #8B0000; font-weight: bold;">321.5</span> | <span style="color: #8B0000; font-weight: bold;">239.0</span> |
 | **2022/10** | **68.72** | <span style="color: #32CD32; font-weight: bold;">-45.4</span> | <span style="color: #004225; font-weight: bold;">-15.3</span> | **241** | <span style="color: #8B0000; font-weight: bold;">253.0</span> | <span style="color: #8B0000; font-weight: bold;">213.5</span> |
-| **2022/09** | **61.71** | <span style="color: #90EE90; font-weight: bold;">-52.3</span> | <span style="color: #004225; font-weight: bold;">-11.4</span> | **219** | <span style="color: #8B0000; font-weight: bold;">269.0</span> | <span style="color: #8B0000; font-weight: bold;">208.0</span> |
+| **2022/09** | **61.71** | <span style="color: #90EE90; font-weight: bold;">-52.3</span> | <span style="color: #004225; font-weight: bold;">-11.4</span> | **219** | <span style="color: #8B0000; font-weight: bold;">269.0</span> | <span style="color: #002818; font-weight: bold;">208.0</span> |
 | **2022/08** | **65.27** | <span style="color: #32CD32; font-weight: bold;">-49.4</span> | <span style="color: #002818; font-weight: bold;">-5.26</span> | **263.5** | <span style="color: #8B0000; font-weight: bold;">273.5</span> | <span style="color: #8B0000; font-weight: bold;">242.0</span> |
 | **2022/07** | **68.66** | <span style="color: #32CD32; font-weight: bold;">-45.1</span> | <span style="color: #8B0000; font-weight: bold;">+2.55</span> | **265** | <span style="color: #8B0000; font-weight: bold;">307.0</span> | <span style="color: #8B0000; font-weight: bold;">230.5</span> |
 | **2022/06** | **81.58** | <span style="color: #006400; font-weight: bold;">-29.5</span> | <span style="color: #B22222; font-weight: bold;">+12.4</span> | **302** | <span style="color: #B22222; font-weight: bold;">417.5</span> | <span style="color: #8B0000; font-weight: bold;">301.0</span> |
@@ -162,17 +162,17 @@ description: 月營收表 聯詠 (3034) - 自動產生
 | **2020/03** | **58.12** | <span style="color: #B22222; font-weight: bold;">+11.5</span> | <span style="color: #B22222; font-weight: bold;">+13</span> | **172** | <span style="color: #002818; font-weight: bold;">206.0</span> | <span style="color: #004225; font-weight: bold;">143.0</span> |
 | **2020/02** | **54.6** | <span style="color: #B22222; font-weight: bold;">+18.3</span> | <span style="color: #B22222; font-weight: bold;">+13.8</span> | **195.5** | <span style="color: #002818; font-weight: bold;">223.0</span> | <span style="color: #002818; font-weight: bold;">195.5</span> |
 | **2020/01** | **56.19** | <span style="color: #8B0000; font-weight: bold;">+9.78</span> | <span style="color: #8B0000; font-weight: bold;">+9.78</span> | **218** | <span style="color: #002818; font-weight: bold;">237.0</span> | <span style="color: #8B0000; font-weight: bold;">210.0</span> |
-| **2019/12** | **54.06** | <span style="color: #8B0000; font-weight: bold;">+5.89</span> | <span style="color: #B22222; font-weight: bold;">+17.4</span> | **219** | <span style="color: #002818; font-weight: bold;">239.0</span> | <span style="color: #8B0000; font-weight: bold;">208.0</span> |
+| **2019/12** | **54.06** | <span style="color: #8B0000; font-weight: bold;">+5.89</span> | <span style="color: #B22222; font-weight: bold;">+17.4</span> | **219** | <span style="color: #002818; font-weight: bold;">239.0</span> | <span style="color: #002818; font-weight: bold;">208.0</span> |
 | **2019/11** | **54.84** | <span style="color: #8B0000; font-weight: bold;">+9.72</span> | <span style="color: #B22222; font-weight: bold;">+18.6</span> | **223.5** | <span style="color: #002818; font-weight: bold;">237.5</span> | <span style="color: #002818; font-weight: bold;">196.0</span> |
 | **2019/10** | **56.35** | <span style="color: #8B0000; font-weight: bold;">+7.47</span> | <span style="color: #B22222; font-weight: bold;">+19.6</span> | **196** | <span style="color: #002818; font-weight: bold;">210.0</span> | <span style="color: #002818; font-weight: bold;">179.0</span> |
 | **2019/09** | **56.14** | <span style="color: #8B0000; font-weight: bold;">+2.98</span> | <span style="color: #DC143C; font-weight: bold;">+21.2</span> | **178** | <span style="color: #002818; font-weight: bold;">194.5</span> | <span style="color: #002818; font-weight: bold;">177.0</span> |
 | **2019/08** | **55.68** | <span style="color: #8B0000; font-weight: bold;">+5.46</span> | <span style="color: #DC143C; font-weight: bold;">+24.1</span> | **186** | <span style="color: #002818; font-weight: bold;">189.5</span> | <span style="color: #004225; font-weight: bold;">150.0</span> |
 | **2019/07** | **54.14** | <span style="color: #8B0000; font-weight: bold;">+7.71</span> | <span style="color: #DC143C; font-weight: bold;">+27.5</span> | **166** | <span style="color: #002818; font-weight: bold;">190.5</span> | <span style="color: #002818; font-weight: bold;">161.5</span> |
 | **2019/06** | **51.94** | <span style="color: #B22222; font-weight: bold;">+14.8</span> | <span style="color: #FF4500; font-weight: bold;">+31.7</span> | **173** | <span style="color: #004225; font-weight: bold;">175.0</span> | <span style="color: #004225; font-weight: bold;">149.5</span> |
-| **2019/05** | **55.91** | <span style="color: #DC143C; font-weight: bold;">+22.4</span> | <span style="color: #FF4500; font-weight: bold;">+35.7</span> | **167.5** | <span style="color: #002818; font-weight: bold;">224.0</span> | <span style="color: #002818; font-weight: bold;">158.0</span> |
+| **2019/05** | **55.91** | <span style="color: #DC143C; font-weight: bold;">+22.4</span> | <span style="color: #FF4500; font-weight: bold;">+35.7</span> | **167.5** | <span style="color: #002818; font-weight: bold;">224.0</span> | <span style="color: #004225; font-weight: bold;">158.0</span> |
 | **2019/04** | **55.2** | <span style="color: #FF4500; font-weight: bold;">+32.2</span> | <span style="color: #FF4500; font-weight: bold;">+39.8</span> | **201.5** | <span style="color: #002818; font-weight: bold;">208.0</span> | <span style="color: #002818; font-weight: bold;">191.0</span> |
 | **2019/03** | **52.12** | <span style="color: #FF4500; font-weight: bold;">+37.7</span> | <span style="color: #FF6347; font-weight: bold;">+42.8</span> | **198** | <span style="color: #002818; font-weight: bold;">199.0</span> | <span style="color: #002818; font-weight: bold;">168.0</span> |
-| **2019/02** | **46.16** | <span style="color: #FF7F7F; font-weight: bold;">+53.3</span> | <span style="color: #FF6347; font-weight: bold;">+45.7</span> | **171** | <span style="color: #004225; font-weight: bold;">181.5</span> | <span style="color: #002818; font-weight: bold;">157.0</span> |
+| **2019/02** | **46.16** | <span style="color: #FF7F7F; font-weight: bold;">+53.3</span> | <span style="color: #FF6347; font-weight: bold;">+45.7</span> | **171** | <span style="color: #004225; font-weight: bold;">181.5</span> | <span style="color: #004225; font-weight: bold;">157.0</span> |
 | **2019/01** | **51.19** | <span style="color: #FF4500; font-weight: bold;">+39.4</span> | <span style="color: #FF4500; font-weight: bold;">+39.4</span> | **158** | <span style="color: #004225; font-weight: bold;">159.5</span> | <span style="color: #004225; font-weight: bold;">130.5</span> |
 | **2018/12** | **51.05** | <span style="color: #FF6347; font-weight: bold;">+41.2</span> | <span style="color: #B22222; font-weight: bold;">+16.5</span> | **142** | <span style="color: #004225; font-weight: bold;">152.5</span> | <span style="color: #004225; font-weight: bold;">132.0</span> |
 | **2018/11** | **49.98** | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | <span style="color: #B22222; font-weight: bold;">+14.4</span> | **130** | <span style="color: #004225; font-weight: bold;">142.5</span> | <span style="color: #004225; font-weight: bold;">123.0</span> |
@@ -197,7 +197,7 @@ description: 月營收表 聯詠 (3034) - 自動產生
 | **2017/04** | **39.1** | <span style="color: #8B0000; font-weight: bold;">+2.09</span> | <span style="color: #8B0000; font-weight: bold;">+0.19</span> | **116** | <span style="color: #006400; font-weight: bold;">118.0</span> | <span style="color: #004225; font-weight: bold;">110.5</span> |
 | **2017/03** | **39.06** | <span style="color: #8B0000; font-weight: bold;">+2.24</span> | <span style="color: #002818; font-weight: bold;">-0.46</span> | **117.5** | <span style="color: #006400; font-weight: bold;">118.5</span> | <span style="color: #004225; font-weight: bold;">112.0</span> |
 | **2017/02** | **33.6** | <span style="color: #8B0000; font-weight: bold;">+8</span> | <span style="color: #002818; font-weight: bold;">-1.91</span> | **115** | <span style="color: #006400; font-weight: bold;">120.0</span> | <span style="color: #004225; font-weight: bold;">109.0</span> |
-| **2017/01** | **36.52** | <span style="color: #002818; font-weight: bold;">-9.56</span> | <span style="color: #002818; font-weight: bold;">-9.56</span> | **110.5** | <span style="color: #006400; font-weight: bold;">112.5</span> | <span style="color: #004225; font-weight: bold;">106.0</span> |
+| **2017/01** | **36.52** | <span style="color: #002818; font-weight: bold;">-9.56</span> | <span style="color: #002818; font-weight: bold;">-9.56</span> | **110.5** | <span style="color: #006400; font-weight: bold;">112.5</span> | <span style="color: #006400; font-weight: bold;">106.0</span> |
 | **2016/12** | **37.25** | <span style="color: #002818; font-weight: bold;">-7.05</span> | <span style="color: #004225; font-weight: bold;">-10.2</span> | **106.5** | <span style="color: #006400; font-weight: bold;">110.0</span> | <span style="color: #006400; font-weight: bold;">103.0</span> |
 | **2016/11** | **36.3** | <span style="color: #004225; font-weight: bold;">-13.6</span> | <span style="color: #004225; font-weight: bold;">-10.5</span> | **106** | <span style="color: #006400; font-weight: bold;">119.0</span> | <span style="color: #006400; font-weight: bold;">102.0</span> |
 | **2016/10** | **38.64** | <span style="color: #004225; font-weight: bold;">-12.6</span> | <span style="color: #004225; font-weight: bold;">-10.2</span> | **118.5** | <span style="color: #006400; font-weight: bold;">121.5</span> | <span style="color: #004225; font-weight: bold;">111.0</span> |
@@ -247,7 +247,7 @@ description: 月營收表 聯詠 (3034) - 自動產生
 | **2013/02** | **27.34** | <span style="color: #8B0000; font-weight: bold;">+8.54</span> | <span style="color: #DC143C; font-weight: bold;">+24.7</span> | **124** | <span style="color: #004225; font-weight: bold;">128.0</span> | <span style="color: #004225; font-weight: bold;">114.5</span> |
 | **2013/01** | **33.04** | <span style="color: #FF6347; font-weight: bold;">+42.2</span> | <span style="color: #FF6347; font-weight: bold;">+42.2</span> | **117.5** | <span style="color: #006400; font-weight: bold;">123.0</span> | <span style="color: #006400; font-weight: bold;">104.5</span> |
 | **2012/12** | **33.34** | <span style="color: #FF4500; font-weight: bold;">+30.6</span> | <span style="color: #8B0000; font-weight: bold;">+5.64</span> | **117.5** | <span style="color: #004225; font-weight: bold;">125.5</span> | <span style="color: #004225; font-weight: bold;">112.0</span> |
-| **2012/11** | **36.14** | <span style="color: #DC143C; font-weight: bold;">+27.7</span> | <span style="color: #8B0000; font-weight: bold;">+3.67</span> | **117** | <span style="color: #006400; font-weight: bold;">118.5</span> | <span style="color: #004225; font-weight: bold;">106.0</span> |
+| **2012/11** | **36.14** | <span style="color: #DC143C; font-weight: bold;">+27.7</span> | <span style="color: #8B0000; font-weight: bold;">+3.67</span> | **117** | <span style="color: #006400; font-weight: bold;">118.5</span> | <span style="color: #006400; font-weight: bold;">106.0</span> |
 | **2012/10** | **37.53** | <span style="color: #DC143C; font-weight: bold;">+26</span> | <span style="color: #8B0000; font-weight: bold;">+1.38</span> | **110** | <span style="color: #006400; font-weight: bold;">111.5</span> | <span style="color: #006400; font-weight: bold;">100.0</span> |
 | **2012/09** | **36.15** | <span style="color: #DC143C; font-weight: bold;">+24</span> | <span style="color: #002818; font-weight: bold;">-1.35</span> | **106** | <span style="color: #006400; font-weight: bold;">109.0</span> | <span style="color: #006400; font-weight: bold;">95.7</span> |
 | **2012/08** | **34.62** | <span style="color: #B22222; font-weight: bold;">+14.2</span> | <span style="color: #002818; font-weight: bold;">-4.47</span> | **96.5** | <span style="color: #006400; font-weight: bold;">97.5</span> | <span style="color: #006400; font-weight: bold;">84.6</span> |
@@ -413,7 +413,7 @@ description: 月營收表 聯詠 (3034) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

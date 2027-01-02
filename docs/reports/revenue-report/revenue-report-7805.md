@@ -25,7 +25,7 @@ description: 月營收表 威聯通 (7805) - 自動產生
     **:building_construction: 公司名稱**: 威聯通  
     **:identification_card: 股票代號**: 7805  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 威聯通 (7805) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **571.48** | **707.82** | **779.57** |
-| **P/E倍數** | **518.15** | **575.27** | **661.81** |
+| **EPS(元)** | **497.95** | **673.27** | **764.29** |
+| **P/E倍數** | **388.97** | **532.04** | **624.84** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 威聯通 歷史平均獲利能力 (σup=71.75, σlo=136.34)
-    - **P/Ebase**: 威聯通 歷史平均估值水準 (σup=86.54, σlo=57.13)
+    - **EPSbase**: 威聯通 歷史平均獲利能力 (σup=91.02, σlo=175.32)
+    - **P/Ebase**: 威聯通 歷史平均估值水準 (σup=92.80, σlo=143.07)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,18 +79,18 @@ description: 月營收表 威聯通 (7805) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **7.89** | <span style="color: #FF4500; font-weight: bold;">+32.2</span> | <span style="color: #B22222; font-weight: bold;">+17</span> | **342.5** | N/A | N/A |
-| **2026/10** | **7.19** | <span style="color: #FF4500; font-weight: bold;">+31.4</span> | <span style="color: #B22222; font-weight: bold;">+15.2</span> | **449.5** | <span style="color: #006400; font-weight: bold;">509.0</span> | <span style="color: #228B22; font-weight: bold;">488.0</span> |
-| **2026/09** | **6.21** | <span style="color: #B22222; font-weight: bold;">+19.1</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **494** | <span style="color: #006400; font-weight: bold;">525.0</span> | <span style="color: #228B22; font-weight: bold;">489.0</span> |
-| **2026/08** | **5.53** | <span style="color: #B22222; font-weight: bold;">+19.2</span> | <span style="color: #B22222; font-weight: bold;">+12.6</span> | **508** | <span style="color: #8B0000; font-weight: bold;">725.0</span> | <span style="color: #006400; font-weight: bold;">506.0</span> |
-| **2026/07** | **5.84** | <span style="color: #B22222; font-weight: bold;">+13.6</span> | <span style="color: #B22222; font-weight: bold;">+11.7</span> | **606** | <span style="color: #002818; font-weight: bold;">676.0</span> | <span style="color: #002818; font-weight: bold;">565.0</span> |
-| **2026/06** | **5.01** | <span style="color: #DC143C; font-weight: bold;">+28.1</span> | <span style="color: #B22222; font-weight: bold;">+11.4</span> | **661** | <span style="color: #FF4500; font-weight: bold;">816.0</span> | <span style="color: #B22222; font-weight: bold;">645.0</span> |
-| **2026/05** | **5.55** | <span style="color: #8B0000; font-weight: bold;">+6.7</span> | <span style="color: #8B0000; font-weight: bold;">+9</span> | **797** | <span style="color: #DC143C; font-weight: bold;">815.0</span> | <span style="color: #DC143C; font-weight: bold;">690.0</span> |
-| **2026/04** | **6.25** | <span style="color: #8B0000; font-weight: bold;">+9.99</span> | <span style="color: #8B0000; font-weight: bold;">+9.54</span> | **688** | <span style="color: #B22222; font-weight: bold;">774.0</span> | <span style="color: #B22222; font-weight: bold;">654.0</span> |
-| **2026/03** | **5.86** | <span style="color: #8B0000; font-weight: bold;">+1.95</span> | <span style="color: #8B0000; font-weight: bold;">+9.39</span> | **664** | <span style="color: #8B0000; font-weight: bold;">715.0</span> | <span style="color: #002818; font-weight: bold;">562.0</span> |
-| **2026/02** | **5.72** | <span style="color: #B22222; font-weight: bold;">+12</span> | <span style="color: #B22222; font-weight: bold;">+13.5</span> | **648** | <span style="color: #002818; font-weight: bold;">688.0</span> | <span style="color: #004225; font-weight: bold;">533.0</span> |
-| **2026/01** | **6.11** | <span style="color: #B22222; font-weight: bold;">+15</span> | <span style="color: #B22222; font-weight: bold;">+15</span> | **548** | <span style="color: #B22222; font-weight: bold;">769.0</span> | <span style="color: #004225; font-weight: bold;">545.0</span> |
-| **2025/12** | **5.08** | <span style="color: #B22222; font-weight: bold;">+17.9</span> | <span style="color: #8B0000; font-weight: bold;">+5.79</span> | **760** | <span style="color: #B22222; font-weight: bold;">774.0</span> | <span style="color: #B22222; font-weight: bold;">651.0</span> |
+| **2026/11** | **7.89** | <span style="color: #FF4500; font-weight: bold;">+32.2</span> | <span style="color: #B22222; font-weight: bold;">+17</span> | **342.5** | <span style="color: #006400; font-weight: bold;">453.5</span> | <span style="color: #228B22; font-weight: bold;">313.5</span> |
+| **2026/10** | **7.19** | <span style="color: #FF4500; font-weight: bold;">+31.4</span> | <span style="color: #B22222; font-weight: bold;">+15.2</span> | **449.5** | <span style="color: #004225; font-weight: bold;">509.0</span> | <span style="color: #004225; font-weight: bold;">439.5</span> |
+| **2026/09** | **6.21** | <span style="color: #B22222; font-weight: bold;">+19.1</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **494** | <span style="color: #004225; font-weight: bold;">525.0</span> | <span style="color: #002818; font-weight: bold;">489.0</span> |
+| **2026/08** | **5.53** | <span style="color: #B22222; font-weight: bold;">+19.2</span> | <span style="color: #B22222; font-weight: bold;">+12.6</span> | **508** | <span style="color: #B22222; font-weight: bold;">725.0</span> | <span style="color: #002818; font-weight: bold;">506.0</span> |
+| **2026/07** | **5.84** | <span style="color: #B22222; font-weight: bold;">+13.6</span> | <span style="color: #B22222; font-weight: bold;">+11.7</span> | **606** | <span style="color: #8B0000; font-weight: bold;">676.0</span> | <span style="color: #8B0000; font-weight: bold;">565.0</span> |
+| **2026/06** | **5.01** | <span style="color: #DC143C; font-weight: bold;">+28.1</span> | <span style="color: #B22222; font-weight: bold;">+11.4</span> | **661** | <span style="color: #FF4500; font-weight: bold;">816.0</span> | <span style="color: #DC143C; font-weight: bold;">645.0</span> |
+| **2026/05** | **5.55** | <span style="color: #8B0000; font-weight: bold;">+6.7</span> | <span style="color: #8B0000; font-weight: bold;">+9</span> | **797** | <span style="color: #FF4500; font-weight: bold;">815.0</span> | <span style="color: #FF4500; font-weight: bold;">690.0</span> |
+| **2026/04** | **6.25** | <span style="color: #8B0000; font-weight: bold;">+9.99</span> | <span style="color: #8B0000; font-weight: bold;">+9.54</span> | **688** | <span style="color: #DC143C; font-weight: bold;">774.0</span> | <span style="color: #DC143C; font-weight: bold;">654.0</span> |
+| **2026/03** | **5.86** | <span style="color: #8B0000; font-weight: bold;">+1.95</span> | <span style="color: #8B0000; font-weight: bold;">+9.39</span> | **664** | <span style="color: #8B0000; font-weight: bold;">715.0</span> | <span style="color: #8B0000; font-weight: bold;">562.0</span> |
+| **2026/02** | **5.72** | <span style="color: #B22222; font-weight: bold;">+12</span> | <span style="color: #B22222; font-weight: bold;">+13.5</span> | **648** | <span style="color: #8B0000; font-weight: bold;">688.0</span> | <span style="color: #8B0000; font-weight: bold;">533.0</span> |
+| **2026/01** | **6.11** | <span style="color: #B22222; font-weight: bold;">+15</span> | <span style="color: #B22222; font-weight: bold;">+15</span> | **548** | <span style="color: #DC143C; font-weight: bold;">769.0</span> | <span style="color: #8B0000; font-weight: bold;">545.0</span> |
+| **2025/12** | **5.08** | <span style="color: #B22222; font-weight: bold;">+17.9</span> | <span style="color: #8B0000; font-weight: bold;">+5.79</span> | **760** | <span style="color: #DC143C; font-weight: bold;">774.0</span> | <span style="color: #DC143C; font-weight: bold;">651.0</span> |
 | **2025/11** | **5.97** | <span style="color: #B22222; font-weight: bold;">+11.4</span> | <span style="color: #8B0000; font-weight: bold;">+4.84</span> | **-** | N/A | N/A |
 | **2025/10** | **5.47** | <span style="color: #002818; font-weight: bold;">-9.83</span> | <span style="color: #8B0000; font-weight: bold;">+4.12</span> | **-** | N/A | N/A |
 | **2025/09** | **5.22** | <span style="color: #B22222; font-weight: bold;">+11.6</span> | <span style="color: #8B0000; font-weight: bold;">+6.08</span> | **-** | N/A | N/A |
@@ -199,7 +199,7 @@ description: 月營收表 威聯通 (7805) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

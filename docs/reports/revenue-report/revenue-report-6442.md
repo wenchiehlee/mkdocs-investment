@@ -25,7 +25,7 @@ description: 月營收表 光聖 (6442) - 自動產生
     **:building_construction: 公司名稱**: 光聖  
     **:identification_card: 股票代號**: 6442  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 光聖 (6442) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **51.18** | **290.95** | **1429.51** |
-| **P/E倍數** | **43.48** | **210.28** | **1020.48** |
+| **EPS(元)** | **51.26** | **304.93** | **1422.13** |
+| **P/E倍數** | **43.53** | **216.24** | **993.89** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 光聖 歷史平均獲利能力 (σup=1138.56, σlo=239.77)
-    - **P/Ebase**: 光聖 歷史平均估值水準 (σup=810.20, σlo=166.80)
+    - **EPSbase**: 光聖 歷史平均獲利能力 (σup=1117.21, σlo=253.67)
+    - **P/Ebase**: 光聖 歷史平均估值水準 (σup=777.65, σlo=172.71)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,15 +79,15 @@ description: 月營收表 光聖 (6442) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **16.27** | <span style="color: #FF7F7F; font-weight: bold;">+100.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+58.1</span> | **1040** | N/A | N/A |
-| **2026/10** | **18.37** | <span style="color: #FF7F7F; font-weight: bold;">+82.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+54</span> | **1230** | <span style="color: #DC143C; font-weight: bold;">1815.0</span> | <span style="color: #FF4500; font-weight: bold;">1465.0</span> |
+| **2026/11** | **16.27** | <span style="color: #FF7F7F; font-weight: bold;">+100.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+58.1</span> | **1040** | <span style="color: #B22222; font-weight: bold;">1280.0</span> | <span style="color: #B22222; font-weight: bold;">779.0</span> |
+| **2026/10** | **18.37** | <span style="color: #FF7F7F; font-weight: bold;">+82.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+54</span> | **1230** | <span style="color: #DC143C; font-weight: bold;">1815.0</span> | <span style="color: #DC143C; font-weight: bold;">1185.0</span> |
 | **2026/09** | **20.61** | <span style="color: #FF7F7F; font-weight: bold;">+97.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+50.2</span> | **1490** | <span style="color: #DC143C; font-weight: bold;">1920.0</span> | <span style="color: #FF4500; font-weight: bold;">1480.0</span> |
 | **2026/08** | **16.28** | <span style="color: #FF7F7F; font-weight: bold;">+152.2</span> | <span style="color: #FF6347; font-weight: bold;">+42.6</span> | **1630** | <span style="color: #DC143C; font-weight: bold;">1705.0</span> | <span style="color: #DC143C; font-weight: bold;">1175.0</span> |
-| **2026/07** | **12.29** | <span style="color: #FF6347; font-weight: bold;">+49.2</span> | <span style="color: #FF4500; font-weight: bold;">+30.5</span> | **1155** | <span style="color: #DC143C; font-weight: bold;">1710.0</span> | <span style="color: #B22222; font-weight: bold;">1000.0</span> |
+| **2026/07** | **12.29** | <span style="color: #FF6347; font-weight: bold;">+49.2</span> | <span style="color: #FF4500; font-weight: bold;">+30.5</span> | **1155** | <span style="color: #DC143C; font-weight: bold;">1710.0</span> | <span style="color: #DC143C; font-weight: bold;">1000.0</span> |
 | **2026/06** | **10.69** | <span style="color: #8B0000; font-weight: bold;">+1.64</span> | <span style="color: #DC143C; font-weight: bold;">+27.4</span> | **1640** | <span style="color: #FF4500; font-weight: bold;">2200.0</span> | <span style="color: #FF4500; font-weight: bold;">1575.0</span> |
 | **2026/05** | **17.26** | <span style="color: #FF7F7F; font-weight: bold;">+116</span> | <span style="color: #FF4500; font-weight: bold;">+34.2</span> | **1845** | <span style="color: #FF4500; font-weight: bold;">2305.0</span> | <span style="color: #FF4500; font-weight: bold;">1690.0</span> |
 | **2026/04** | **8.86** | <span style="color: #004225; font-weight: bold;">-16.2</span> | <span style="color: #B22222; font-weight: bold;">+13.6</span> | **2110** | <span style="color: #FF4500; font-weight: bold;">2460.0</span> | <span style="color: #FF4500; font-weight: bold;">1700.0</span> |
-| **2026/03** | **10.13** | <span style="color: #FF7F7F; font-weight: bold;">+75.6</span> | <span style="color: #DC143C; font-weight: bold;">+28.6</span> | **1900** | <span style="color: #FF4500; font-weight: bold;">2540.0</span> | <span style="color: #FF4500; font-weight: bold;">1615.0</span> |
+| **2026/03** | **10.13** | <span style="color: #FF7F7F; font-weight: bold;">+75.6</span> | <span style="color: #DC143C; font-weight: bold;">+28.6</span> | **1900** | <span style="color: #FF6347; font-weight: bold;">2540.0</span> | <span style="color: #FF4500; font-weight: bold;">1615.0</span> |
 | **2026/02** | **7.39** | <span style="color: #FF6347; font-weight: bold;">+44.1</span> | <span style="color: #B22222; font-weight: bold;">+10.8</span> | **2145** | <span style="color: #FF4500; font-weight: bold;">2260.0</span> | <span style="color: #FF4500; font-weight: bold;">1595.0</span> |
 | **2026/01** | **9.55** | <span style="color: #002818; font-weight: bold;">-5.96</span> | <span style="color: #002818; font-weight: bold;">-5.96</span> | **1785** | <span style="color: #DC143C; font-weight: bold;">1845.0</span> | <span style="color: #DC143C; font-weight: bold;">1200.0</span> |
 | **2025/12** | **11.85** | <span style="color: #004225; font-weight: bold;">-12.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+64.2</span> | **1360** | <span style="color: #DC143C; font-weight: bold;">1440.0</span> | <span style="color: #DC143C; font-weight: bold;">1105.0</span> |
@@ -331,7 +331,7 @@ description: 月營收表 光聖 (6442) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -25,7 +25,7 @@ description: 月營收表 旺宏 (2337) - 自動產生
     **:building_construction: 公司名稱**: 旺宏  
     **:identification_card: 股票代號**: 2337  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 旺宏 (2337) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **12.39** | **27.95** | **71.02** |
-| **P/E倍數** | **10.30** | **22.32** | **52.65** |
+| **EPS(元)** | **12.64** | **28.62** | **72.71** |
+| **P/E倍數** | **10.31** | **22.64** | **52.22** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 旺宏 歷史平均獲利能力 (σup=43.07, σlo=15.57)
-    - **P/Ebase**: 旺宏 歷史平均估值水準 (σup=30.34, σlo=12.02)
+    - **EPSbase**: 旺宏 歷史平均獲利能力 (σup=44.09, σlo=15.99)
+    - **P/Ebase**: 旺宏 歷史平均估值水準 (σup=29.58, σlo=12.33)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 旺宏 (2337) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **79.8** | <span style="color: #FF7F7F; font-weight: bold;">+226.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+167.5</span> | **70.1** | N/A | N/A |
-| **2026/10** | **84.13** | <span style="color: #FF7F7F; font-weight: bold;">+217.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+161.5</span> | **95.4** | <span style="color: #FF6347; font-weight: bold;">123.0</span> | <span style="color: #FF7F7F; font-weight: bold;">114.0</span> |
+| **2026/11** | **79.8** | <span style="color: #FF7F7F; font-weight: bold;">+226.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+167.5</span> | **70.1** | <span style="color: #FF4500; font-weight: bold;">96.9</span> | <span style="color: #DC143C; font-weight: bold;">57.4</span> |
+| **2026/10** | **84.13** | <span style="color: #FF7F7F; font-weight: bold;">+217.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+161.5</span> | **95.4** | <span style="color: #FF6347; font-weight: bold;">123.0</span> | <span style="color: #FF6347; font-weight: bold;">93.2</span> |
 | **2026/09** | **83.67** | <span style="color: #FF7F7F; font-weight: bold;">+188.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+154.5</span> | **122.5** | <span style="color: #FF6347; font-weight: bold;">130.0</span> | <span style="color: #FF7F7F; font-weight: bold;">114.0</span> |
 | **2026/08** | **81.45** | <span style="color: #FF7F7F; font-weight: bold;">+218.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+149.1</span> | **126** | <span style="color: #FF6347; font-weight: bold;">144.5</span> | <span style="color: #FF6347; font-weight: bold;">102.0</span> |
 | **2026/07** | **77.25** | <span style="color: #FF7F7F; font-weight: bold;">+180.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+137.8</span> | **100.5** | <span style="color: #FF6347; font-weight: bold;">156.5</span> | <span style="color: #FF6347; font-weight: bold;">91.8</span> |
@@ -105,12 +105,12 @@ description: 月營收表 旺宏 (2337) - 自動產生
 | **2024/12** | **18.16** | <span style="color: #002818; font-weight: bold;">-0.9</span> | <span style="color: #002818; font-weight: bold;">-6.29</span> | **19.8** | <span style="color: #002818; font-weight: bold;">23.35</span> | <span style="color: #002818; font-weight: bold;">19.5</span> |
 | **2024/11** | **19.61** | <span style="color: #8B0000; font-weight: bold;">+8.42</span> | <span style="color: #002818; font-weight: bold;">-6.68</span> | **20.95** | <span style="color: #002818; font-weight: bold;">23.55</span> | <span style="color: #002818; font-weight: bold;">20.7</span> |
 | **2024/10** | **21.35** | <span style="color: #002818; font-weight: bold;">-1.42</span> | <span style="color: #002818; font-weight: bold;">-7.82</span> | **24.15** | <span style="color: #002818; font-weight: bold;">27.1</span> | <span style="color: #8B0000; font-weight: bold;">24.0</span> |
-| **2024/09** | **26.53** | <span style="color: #8B0000; font-weight: bold;">+6.07</span> | <span style="color: #002818; font-weight: bold;">-8.45</span> | **26.8** | <span style="color: #8B0000; font-weight: bold;">28.1</span> | <span style="color: #8B0000; font-weight: bold;">24.5</span> |
+| **2024/09** | **26.53** | <span style="color: #8B0000; font-weight: bold;">+6.07</span> | <span style="color: #002818; font-weight: bold;">-8.45</span> | **26.8** | <span style="color: #002818; font-weight: bold;">28.1</span> | <span style="color: #8B0000; font-weight: bold;">24.5</span> |
 | **2024/08** | **26.96** | <span style="color: #8B0000; font-weight: bold;">+3.65</span> | <span style="color: #004225; font-weight: bold;">-10.3</span> | **27.7** | <span style="color: #8B0000; font-weight: bold;">31.0</span> | <span style="color: #8B0000; font-weight: bold;">25.15</span> |
 | **2024/07** | **24.06** | <span style="color: #B22222; font-weight: bold;">+10.3</span> | <span style="color: #004225; font-weight: bold;">-12.5</span> | **29.4** | <span style="color: #8B0000; font-weight: bold;">29.4</span> | <span style="color: #8B0000; font-weight: bold;">25.2</span> |
-| **2024/06** | **21.78** | <span style="color: #8B0000; font-weight: bold;">+1.77</span> | <span style="color: #004225; font-weight: bold;">-15.9</span> | **26.05** | <span style="color: #8B0000; font-weight: bold;">28.0</span> | <span style="color: #8B0000; font-weight: bold;">25.7</span> |
-| **2024/05** | **21.6** | <span style="color: #002818; font-weight: bold;">-5.29</span> | <span style="color: #004225; font-weight: bold;">-19</span> | **27.15** | <span style="color: #8B0000; font-weight: bold;">28.1</span> | <span style="color: #8B0000; font-weight: bold;">26.3</span> |
-| **2024/04** | **21.18** | <span style="color: #006400; font-weight: bold;">-29.6</span> | <span style="color: #006400; font-weight: bold;">-22.1</span> | **27.6** | <span style="color: #8B0000; font-weight: bold;">28.15</span> | <span style="color: #8B0000; font-weight: bold;">25.1</span> |
+| **2024/06** | **21.78** | <span style="color: #8B0000; font-weight: bold;">+1.77</span> | <span style="color: #004225; font-weight: bold;">-15.9</span> | **26.05** | <span style="color: #002818; font-weight: bold;">28.0</span> | <span style="color: #8B0000; font-weight: bold;">25.7</span> |
+| **2024/05** | **21.6** | <span style="color: #002818; font-weight: bold;">-5.29</span> | <span style="color: #004225; font-weight: bold;">-19</span> | **27.15** | <span style="color: #002818; font-weight: bold;">28.1</span> | <span style="color: #8B0000; font-weight: bold;">26.3</span> |
+| **2024/04** | **21.18** | <span style="color: #006400; font-weight: bold;">-29.6</span> | <span style="color: #006400; font-weight: bold;">-22.1</span> | **27.6** | <span style="color: #002818; font-weight: bold;">28.15</span> | <span style="color: #8B0000; font-weight: bold;">25.1</span> |
 | **2024/03** | **21.13** | <span style="color: #006400; font-weight: bold;">-25.2</span> | <span style="color: #004225; font-weight: bold;">-18.9</span> | **26.7** | <span style="color: #8B0000; font-weight: bold;">28.85</span> | <span style="color: #8B0000; font-weight: bold;">26.4</span> |
 | **2024/02** | **17.33** | <span style="color: #004225; font-weight: bold;">-16.2</span> | <span style="color: #004225; font-weight: bold;">-14.8</span> | **28.45** | <span style="color: #8B0000; font-weight: bold;">29.3</span> | <span style="color: #8B0000; font-weight: bold;">28.0</span> |
 | **2024/01** | **19.14** | <span style="color: #004225; font-weight: bold;">-13.4</span> | <span style="color: #004225; font-weight: bold;">-13.4</span> | **29.2** | <span style="color: #8B0000; font-weight: bold;">31.85</span> | <span style="color: #8B0000; font-weight: bold;">28.3</span> |
@@ -148,7 +148,7 @@ description: 月營收表 旺宏 (2337) - 自動產生
 | **2021/05** | **40.06** | <span style="color: #FF6347; font-weight: bold;">+41.3</span> | <span style="color: #B22222; font-weight: bold;">+11.2</span> | **42.2** | <span style="color: #8B0000; font-weight: bold;">47.1</span> | <span style="color: #8B0000; font-weight: bold;">34.55</span> |
 | **2021/04** | **38.11** | <span style="color: #B22222; font-weight: bold;">+11.2</span> | <span style="color: #8B0000; font-weight: bold;">+4.62</span> | **45.85** | <span style="color: #8B0000; font-weight: bold;">49.15</span> | <span style="color: #B22222; font-weight: bold;">43.9</span> |
 | **2021/03** | **36.08** | <span style="color: #002818; font-weight: bold;">-7.05</span> | <span style="color: #8B0000; font-weight: bold;">+2.25</span> | **44.35** | <span style="color: #8B0000; font-weight: bold;">48.75</span> | <span style="color: #B22222; font-weight: bold;">39.85</span> |
-| **2021/02** | **30.13** | <span style="color: #8B0000; font-weight: bold;">+8.48</span> | <span style="color: #8B0000; font-weight: bold;">+8.78</span> | **47.2** | <span style="color: #B22222; font-weight: bold;">50.0</span> | <span style="color: #B22222; font-weight: bold;">38.6</span> |
+| **2021/02** | **30.13** | <span style="color: #8B0000; font-weight: bold;">+8.48</span> | <span style="color: #8B0000; font-weight: bold;">+8.78</span> | **47.2** | <span style="color: #8B0000; font-weight: bold;">50.0</span> | <span style="color: #B22222; font-weight: bold;">38.6</span> |
 | **2021/01** | **30.06** | <span style="color: #8B0000; font-weight: bold;">+9.08</span> | <span style="color: #8B0000; font-weight: bold;">+9.08</span> | **39.3** | <span style="color: #8B0000; font-weight: bold;">43.5</span> | <span style="color: #8B0000; font-weight: bold;">37.25</span> |
 | **2020/12** | **33.06** | <span style="color: #DC143C; font-weight: bold;">+24.2</span> | <span style="color: #B22222; font-weight: bold;">+13.7</span> | **42.3** | <span style="color: #8B0000; font-weight: bold;">46.9</span> | <span style="color: #B22222; font-weight: bold;">38.35</span> |
 | **2020/11** | **30.1** | <span style="color: #002818; font-weight: bold;">-7.45</span> | <span style="color: #B22222; font-weight: bold;">+12.9</span> | **38.5** | <span style="color: #8B0000; font-weight: bold;">39.15</span> | <span style="color: #8B0000; font-weight: bold;">30.6</span> |
@@ -173,14 +173,14 @@ description: 月營收表 旺宏 (2337) - 自動產生
 | **2019/04** | **20.85** | <span style="color: #006400; font-weight: bold;">-28.1</span> | <span style="color: #228B22; font-weight: bold;">-32.2</span> | **23.95** | <span style="color: #002818; font-weight: bold;">25.1</span> | <span style="color: #002818; font-weight: bold;">20.95</span> |
 | **2019/03** | **19.64** | <span style="color: #228B22; font-weight: bold;">-39.6</span> | <span style="color: #228B22; font-weight: bold;">-33.5</span> | **20.9** | <span style="color: #002818; font-weight: bold;">23.65</span> | <span style="color: #002818; font-weight: bold;">20.65</span> |
 | **2019/02** | **18.05** | <span style="color: #228B22; font-weight: bold;">-33.6</span> | <span style="color: #006400; font-weight: bold;">-30</span> | **23.35** | <span style="color: #002818; font-weight: bold;">24.45</span> | <span style="color: #002818; font-weight: bold;">19.15</span> |
-| **2019/01** | **22.6** | <span style="color: #006400; font-weight: bold;">-26.9</span> | <span style="color: #006400; font-weight: bold;">-26.9</span> | **19.4** | <span style="color: #002818; font-weight: bold;">20.5</span> | <span style="color: #002818; font-weight: bold;">16.85</span> |
+| **2019/01** | **22.6** | <span style="color: #006400; font-weight: bold;">-26.9</span> | <span style="color: #006400; font-weight: bold;">-26.9</span> | **19.4** | <span style="color: #004225; font-weight: bold;">20.5</span> | <span style="color: #002818; font-weight: bold;">16.85</span> |
 | **2018/12** | **20.43** | <span style="color: #228B22; font-weight: bold;">-34.6</span> | <span style="color: #8B0000; font-weight: bold;">+8.05</span> | **18.35** | <span style="color: #002818; font-weight: bold;">22.85</span> | <span style="color: #002818; font-weight: bold;">16.9</span> |
 | **2018/11** | **30.44** | <span style="color: #002818; font-weight: bold;">-7.42</span> | <span style="color: #B22222; font-weight: bold;">+12.4</span> | **20.5** | <span style="color: #002818; font-weight: bold;">21.95</span> | <span style="color: #002818; font-weight: bold;">16.85</span> |
 | **2018/10** | **38.94** | <span style="color: #002818; font-weight: bold;">-6.01</span> | <span style="color: #B22222; font-weight: bold;">+14.7</span> | **17.15** | <span style="color: #002818; font-weight: bold;">26.85</span> | <span style="color: #004225; font-weight: bold;">15.15</span> |
 | **2018/09** | **37.49** | <span style="color: #002818; font-weight: bold;">-9.66</span> | <span style="color: #B22222; font-weight: bold;">+18.3</span> | **25.45** | <span style="color: #8B0000; font-weight: bold;">33.35</span> | <span style="color: #8B0000; font-weight: bold;">25.4</span> |
 | **2018/08** | **32.36** | <span style="color: #002818; font-weight: bold;">-5.91</span> | <span style="color: #DC143C; font-weight: bold;">+24.3</span> | **33** | <span style="color: #8B0000; font-weight: bold;">43.1</span> | <span style="color: #8B0000; font-weight: bold;">31.0</span> |
 | **2018/07** | **30.46** | <span style="color: #8B0000; font-weight: bold;">+5.81</span> | <span style="color: #FF4500; font-weight: bold;">+30.8</span> | **42.5** | <span style="color: #8B0000; font-weight: bold;">44.8</span> | <span style="color: #B22222; font-weight: bold;">40.35</span> |
-| **2018/06** | **27.93** | <span style="color: #B22222; font-weight: bold;">+15.2</span> | <span style="color: #FF4500; font-weight: bold;">+36.2</span> | **43.4** | <span style="color: #B22222; font-weight: bold;">50.6</span> | <span style="color: #B22222; font-weight: bold;">42.6</span> |
+| **2018/06** | **27.93** | <span style="color: #B22222; font-weight: bold;">+15.2</span> | <span style="color: #FF4500; font-weight: bold;">+36.2</span> | **43.4** | <span style="color: #8B0000; font-weight: bold;">50.6</span> | <span style="color: #B22222; font-weight: bold;">42.6</span> |
 | **2018/05** | **31.86** | <span style="color: #FF7F7F; font-weight: bold;">+52.4</span> | <span style="color: #FF6347; font-weight: bold;">+40.9</span> | **49.5** | <span style="color: #B22222; font-weight: bold;">51.5</span> | <span style="color: #B22222; font-weight: bold;">40.8</span> |
 | **2018/04** | **29.02** | <span style="color: #FF6347; font-weight: bold;">+41.7</span> | <span style="color: #FF4500; font-weight: bold;">+38.2</span> | **47.55** | <span style="color: #B22222; font-weight: bold;">55.5</span> | <span style="color: #B22222; font-weight: bold;">42.55</span> |
 | **2018/03** | **32.53** | <span style="color: #FF4500; font-weight: bold;">+34.9</span> | <span style="color: #FF4500; font-weight: bold;">+37.1</span> | **53.2** | <span style="color: #B22222; font-weight: bold;">53.5</span> | <span style="color: #B22222; font-weight: bold;">41.2</span> |
@@ -212,8 +212,8 @@ description: 月營收表 旺宏 (2337) - 自動產生
 | **2016/01** | **16.83** | <span style="color: #8B0000; font-weight: bold;">+7.32</span> | <span style="color: #8B0000; font-weight: bold;">+7.32</span> | **3.83** | <span style="color: #006400; font-weight: bold;">4.84</span> | <span style="color: #228B22; font-weight: bold;">3.6</span> |
 | **2015/12** | **17.2** | <span style="color: #8B0000; font-weight: bold;">+2.62</span> | <span style="color: #002818; font-weight: bold;">-6.63</span> | **4.78** | <span style="color: #006400; font-weight: bold;">4.93</span> | <span style="color: #006400; font-weight: bold;">4.39</span> |
 | **2015/11** | **19.56** | <span style="color: #8B0000; font-weight: bold;">+3.04</span> | <span style="color: #002818; font-weight: bold;">-7.37</span> | **4.6** | <span style="color: #006400; font-weight: bold;">4.96</span> | <span style="color: #006400; font-weight: bold;">4.37</span> |
-| **2015/10** | **19.23** | <span style="color: #004225; font-weight: bold;">-19.4</span> | <span style="color: #002818; font-weight: bold;">-8.42</span> | **4.77** | <span style="color: #006400; font-weight: bold;">5.36</span> | <span style="color: #228B22; font-weight: bold;">4.15</span> |
-| **2015/09** | **18.98** | <span style="color: #228B22; font-weight: bold;">-34.5</span> | <span style="color: #002818; font-weight: bold;">-6.83</span> | **4.2** | <span style="color: #006400; font-weight: bold;">4.98</span> | <span style="color: #228B22; font-weight: bold;">4.16</span> |
+| **2015/10** | **19.23** | <span style="color: #004225; font-weight: bold;">-19.4</span> | <span style="color: #002818; font-weight: bold;">-8.42</span> | **4.77** | <span style="color: #006400; font-weight: bold;">5.36</span> | <span style="color: #006400; font-weight: bold;">4.15</span> |
+| **2015/09** | **18.98** | <span style="color: #228B22; font-weight: bold;">-34.5</span> | <span style="color: #002818; font-weight: bold;">-6.83</span> | **4.2** | <span style="color: #006400; font-weight: bold;">4.98</span> | <span style="color: #006400; font-weight: bold;">4.16</span> |
 | **2015/08** | **18.98** | <span style="color: #002818; font-weight: bold;">-3.52</span> | <span style="color: #002818; font-weight: bold;">-0.93</span> | **4.55** | <span style="color: #006400; font-weight: bold;">4.88</span> | <span style="color: #228B22; font-weight: bold;">3.83</span> |
 | **2015/07** | **18.51** | <span style="color: #8B0000; font-weight: bold;">+1.34</span> | <span style="color: #002818; font-weight: bold;">-0.48</span> | **4.65** | <span style="color: #006400; font-weight: bold;">6.03</span> | <span style="color: #006400; font-weight: bold;">4.44</span> |
 | **2015/06** | **18.22** | <span style="color: #8B0000; font-weight: bold;">+2.61</span> | <span style="color: #002818; font-weight: bold;">-0.83</span> | **5.97** | <span style="color: #006400; font-weight: bold;">7.05</span> | <span style="color: #006400; font-weight: bold;">5.85</span> |
@@ -273,7 +273,7 @@ description: 月營收表 旺宏 (2337) - 自動產生
 | **2010/12** | **17.37** | <span style="color: #006400; font-weight: bold;">-22.1</span> | <span style="color: #8B0000; font-weight: bold;">+4.51</span> | **20.4** | <span style="color: #002818; font-weight: bold;">20.7</span> | <span style="color: #002818; font-weight: bold;">18.3</span> |
 | **2010/11** | **16.93** | <span style="color: #228B22; font-weight: bold;">-31.4</span> | <span style="color: #8B0000; font-weight: bold;">+6.97</span> | **18.3** | <span style="color: #004225; font-weight: bold;">19.0</span> | <span style="color: #002818; font-weight: bold;">17.45</span> |
 | **2010/10** | **20.76** | <span style="color: #006400; font-weight: bold;">-23.2</span> | <span style="color: #B22222; font-weight: bold;">+11.3</span> | **18.85** | <span style="color: #004225; font-weight: bold;">20.0</span> | <span style="color: #002818; font-weight: bold;">18.2</span> |
-| **2010/09** | **30.05** | <span style="color: #004225; font-weight: bold;">-10.3</span> | <span style="color: #B22222; font-weight: bold;">+16.3</span> | **19.45** | <span style="color: #002818; font-weight: bold;">20.3</span> | <span style="color: #002818; font-weight: bold;">17.1</span> |
+| **2010/09** | **30.05** | <span style="color: #004225; font-weight: bold;">-10.3</span> | <span style="color: #B22222; font-weight: bold;">+16.3</span> | **19.45** | <span style="color: #004225; font-weight: bold;">20.3</span> | <span style="color: #002818; font-weight: bold;">17.1</span> |
 | **2010/08** | **27.02** | <span style="color: #002818; font-weight: bold;">-4.8</span> | <span style="color: #DC143C; font-weight: bold;">+22</span> | **17.05** | <span style="color: #002818; font-weight: bold;">21.7</span> | <span style="color: #002818; font-weight: bold;">16.95</span> |
 | **2010/07** | **24.5** | <span style="color: #B22222; font-weight: bold;">+17.3</span> | <span style="color: #DC143C; font-weight: bold;">+27.9</span> | **21.35** | <span style="color: #002818; font-weight: bold;">22.3</span> | <span style="color: #002818; font-weight: bold;">20.5</span> |
 | **2010/06** | **25.87** | <span style="color: #DC143C; font-weight: bold;">+26.3</span> | <span style="color: #FF4500; font-weight: bold;">+30</span> | **21.35** | <span style="color: #002818; font-weight: bold;">22.75</span> | <span style="color: #002818; font-weight: bold;">20.0</span> |
@@ -413,7 +413,7 @@ description: 月營收表 旺宏 (2337) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

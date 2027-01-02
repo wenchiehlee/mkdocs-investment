@@ -25,7 +25,7 @@ description: 月營收表 朋億 (6613) - 自動產生
     **:building_construction: 公司名稱**: 朋億  
     **:identification_card: 股票代號**: 6613  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 朋億 (6613) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **137.00** | **176.32** | **243.83** |
-| **P/E倍數** | **119.97** | **152.14** | **193.25** |
+| **EPS(元)** | **137.88** | **177.54** | **245.70** |
+| **P/E倍數** | **120.07** | **152.56** | **191.55** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 朋億 歷史平均獲利能力 (σup=67.52, σlo=39.32)
-    - **P/Ebase**: 朋億 歷史平均估值水準 (σup=41.11, σlo=32.17)
+    - **EPSbase**: 朋億 歷史平均獲利能力 (σup=68.16, σlo=39.66)
+    - **P/Ebase**: 朋億 歷史平均估值水準 (σup=38.99, σlo=32.49)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,11 +79,11 @@ description: 月營收表 朋億 (6613) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **24.11** | <span style="color: #FF7F7F; font-weight: bold;">+170.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+84.6</span> | **218.5** | N/A | N/A |
-| **2026/10** | **13.36** | <span style="color: #FF7F7F; font-weight: bold;">+89.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+73.5</span> | **244** | <span style="color: #FF4500; font-weight: bold;">293.5</span> | <span style="color: #FF6347; font-weight: bold;">274.0</span> |
-| **2026/09** | **15.97** | <span style="color: #FF7F7F; font-weight: bold;">+139.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+71.7</span> | **274** | <span style="color: #FF4500; font-weight: bold;">279.0</span> | <span style="color: #FF6347; font-weight: bold;">249.5</span> |
+| **2026/11** | **24.11** | <span style="color: #FF7F7F; font-weight: bold;">+170.7</span> | <span style="color: #FF7F7F; font-weight: bold;">+84.6</span> | **218.5** | <span style="color: #DC143C; font-weight: bold;">246.0</span> | <span style="color: #B22222; font-weight: bold;">185.5</span> |
+| **2026/10** | **13.36** | <span style="color: #FF7F7F; font-weight: bold;">+89.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+73.5</span> | **244** | <span style="color: #FF4500; font-weight: bold;">293.5</span> | <span style="color: #FF6347; font-weight: bold;">240.0</span> |
+| **2026/09** | **15.97** | <span style="color: #FF7F7F; font-weight: bold;">+139.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+71.7</span> | **274** | <span style="color: #DC143C; font-weight: bold;">279.0</span> | <span style="color: #FF6347; font-weight: bold;">249.5</span> |
 | **2026/08** | **16.91** | <span style="color: #FF7F7F; font-weight: bold;">+186.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+63.6</span> | **278.5** | <span style="color: #FF6347; font-weight: bold;">337.0</span> | <span style="color: #FF6347; font-weight: bold;">243.0</span> |
-| **2026/07** | **12.93** | <span style="color: #FF7F7F; font-weight: bold;">+64.3</span> | <span style="color: #FF6347; font-weight: bold;">+49</span> | **271** | <span style="color: #FF7F7F; font-weight: bold;">381.0</span> | <span style="color: #FF6347; font-weight: bold;">249.5</span> |
+| **2026/07** | **12.93** | <span style="color: #FF7F7F; font-weight: bold;">+64.3</span> | <span style="color: #FF6347; font-weight: bold;">+49</span> | **271** | <span style="color: #FF6347; font-weight: bold;">381.0</span> | <span style="color: #FF6347; font-weight: bold;">249.5</span> |
 | **2026/06** | **19.93** | <span style="color: #FF7F7F; font-weight: bold;">+120.4</span> | <span style="color: #FF6347; font-weight: bold;">+46.2</span> | **364.5** | <span style="color: #FF7F7F; font-weight: bold;">397.0</span> | <span style="color: #FF6347; font-weight: bold;">239.0</span> |
 | **2026/05** | **10.83** | <span style="color: #FF7F7F; font-weight: bold;">+81.7</span> | <span style="color: #DC143C; font-weight: bold;">+25.8</span> | **264.5** | <span style="color: #FF4500; font-weight: bold;">285.0</span> | <span style="color: #FF4500; font-weight: bold;">229.5</span> |
 | **2026/04** | **7.11** | <span style="color: #FF4500; font-weight: bold;">+30.8</span> | <span style="color: #B22222; font-weight: bold;">+13.4</span> | **228** | <span style="color: #DC143C; font-weight: bold;">252.0</span> | <span style="color: #DC143C; font-weight: bold;">201.0</span> |
@@ -116,8 +116,8 @@ description: 月營收表 朋億 (6613) - 自動產生
 | **2024/01** | **8.57** | <span style="color: #FF7F7F; font-weight: bold;">+86.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+86.4</span> | **139** | <span style="color: #004225; font-weight: bold;">141.0</span> | <span style="color: #004225; font-weight: bold;">133.5</span> |
 | **2023/12** | **9.37** | <span style="color: #B22222; font-weight: bold;">+13.9</span> | <span style="color: #8B0000; font-weight: bold;">+6.36</span> | **140.5** | <span style="color: #004225; font-weight: bold;">141.5</span> | <span style="color: #004225; font-weight: bold;">132.5</span> |
 | **2023/11** | **9.54** | <span style="color: #004225; font-weight: bold;">-11.4</span> | <span style="color: #8B0000; font-weight: bold;">+5.57</span> | **132.5** | <span style="color: #006400; font-weight: bold;">135.5</span> | <span style="color: #006400; font-weight: bold;">119.0</span> |
-| **2023/10** | **7.95** | <span style="color: #DC143C; font-weight: bold;">+27</span> | <span style="color: #8B0000; font-weight: bold;">+8.3</span> | **124** | <span style="color: #004225; font-weight: bold;">137.5</span> | <span style="color: #004225; font-weight: bold;">122.5</span> |
-| **2023/09** | **7.7** | <span style="color: #004225; font-weight: bold;">-14.1</span> | <span style="color: #8B0000; font-weight: bold;">+6.36</span> | **128** | <span style="color: #006400; font-weight: bold;">130.5</span> | <span style="color: #004225; font-weight: bold;">120.0</span> |
+| **2023/10** | **7.95** | <span style="color: #DC143C; font-weight: bold;">+27</span> | <span style="color: #8B0000; font-weight: bold;">+8.3</span> | **124** | <span style="color: #006400; font-weight: bold;">137.5</span> | <span style="color: #004225; font-weight: bold;">122.5</span> |
+| **2023/09** | **7.7** | <span style="color: #004225; font-weight: bold;">-14.1</span> | <span style="color: #8B0000; font-weight: bold;">+6.36</span> | **128** | <span style="color: #006400; font-weight: bold;">130.5</span> | <span style="color: #006400; font-weight: bold;">120.0</span> |
 | **2023/08** | **8.13** | <span style="color: #8B0000; font-weight: bold;">+3.58</span> | <span style="color: #8B0000; font-weight: bold;">+9.9</span> | **124** | <span style="color: #006400; font-weight: bold;">128.5</span> | <span style="color: #006400; font-weight: bold;">108.5</span> |
 | **2023/07** | **8.29** | <span style="color: #002818; font-weight: bold;">-2.06</span> | <span style="color: #B22222; font-weight: bold;">+11</span> | **108.5** | <span style="color: #228B22; font-weight: bold;">110.0</span> | <span style="color: #228B22; font-weight: bold;">101.5</span> |
 | **2023/06** | **9.21** | <span style="color: #B22222; font-weight: bold;">+13.1</span> | <span style="color: #B22222; font-weight: bold;">+14.2</span> | **101** | <span style="color: #228B22; font-weight: bold;">112.0</span> | <span style="color: #228B22; font-weight: bold;">100.5</span> |
@@ -160,7 +160,7 @@ description: 月營收表 朋億 (6613) - 自動產生
 | **2020/05** | **3.9** | <span style="color: #002818; font-weight: bold;">-5.66</span> | <span style="color: #004225; font-weight: bold;">-15.8</span> | **151** | <span style="color: #004225; font-weight: bold;">155.0</span> | <span style="color: #002818; font-weight: bold;">144.0</span> |
 | **2020/04** | **3.74** | <span style="color: #002818; font-weight: bold;">-3.44</span> | <span style="color: #004225; font-weight: bold;">-18.4</span> | **152** | <span style="color: #004225; font-weight: bold;">152.5</span> | <span style="color: #004225; font-weight: bold;">130.0</span> |
 | **2020/03** | **3.9** | <span style="color: #004225; font-weight: bold;">-19.3</span> | <span style="color: #006400; font-weight: bold;">-23.2</span> | **131.5** | <span style="color: #004225; font-weight: bold;">156.0</span> | <span style="color: #004225; font-weight: bold;">124.5</span> |
-| **2020/02** | **2.59** | <span style="color: #FF4500; font-weight: bold;">+30</span> | <span style="color: #006400; font-weight: bold;">-25.7</span> | **152.5** | <span style="color: #002818; font-weight: bold;">157.5</span> | <span style="color: #002818; font-weight: bold;">142.5</span> |
+| **2020/02** | **2.59** | <span style="color: #FF4500; font-weight: bold;">+30</span> | <span style="color: #006400; font-weight: bold;">-25.7</span> | **152.5** | <span style="color: #004225; font-weight: bold;">157.5</span> | <span style="color: #002818; font-weight: bold;">142.5</span> |
 | **2020/01** | **2.93** | <span style="color: #32CD32; font-weight: bold;">-46.1</span> | <span style="color: #32CD32; font-weight: bold;">-46.1</span> | **151** | <span style="color: #002818; font-weight: bold;">170.0</span> | <span style="color: #002818; font-weight: bold;">150.0</span> |
 | **2019/12** | **3.47** | <span style="color: #8B0000; font-weight: bold;">+1.8</span> | <span style="color: #002818; font-weight: bold;">-9.46</span> | **166** | <span style="color: #002818; font-weight: bold;">174.5</span> | <span style="color: #002818; font-weight: bold;">151.5</span> |
 | **2019/11** | **4.56** | <span style="color: #FF7F7F; font-weight: bold;">+81.3</span> | <span style="color: #004225; font-weight: bold;">-10.3</span> | **155.5** | <span style="color: #002818; font-weight: bold;">163.5</span> | <span style="color: #002818; font-weight: bold;">150.5</span> |
@@ -168,8 +168,8 @@ description: 月營收表 朋億 (6613) - 自動產生
 | **2019/09** | **4.27** | <span style="color: #002818; font-weight: bold;">-9.59</span> | <span style="color: #004225; font-weight: bold;">-16.2</span> | **149.5** | <span style="color: #004225; font-weight: bold;">154.5</span> | <span style="color: #002818; font-weight: bold;">145.5</span> |
 | **2019/08** | **3.43** | <span style="color: #002818; font-weight: bold;">-1.11</span> | <span style="color: #004225; font-weight: bold;">-17.1</span> | **146** | <span style="color: #004225; font-weight: bold;">152.0</span> | <span style="color: #002818; font-weight: bold;">141.0</span> |
 | **2019/07** | **2.97** | <span style="color: #DC143C; font-weight: bold;">+22.3</span> | <span style="color: #004225; font-weight: bold;">-18.9</span> | **152** | <span style="color: #002818; font-weight: bold;">164.0</span> | <span style="color: #002818; font-weight: bold;">150.0</span> |
-| **2019/06** | **2.11** | <span style="color: #90EE90; font-weight: bold;">-64.3</span> | <span style="color: #006400; font-weight: bold;">-22.4</span> | **160** | <span style="color: #8B0000; font-weight: bold;">176.5</span> | <span style="color: #8B0000; font-weight: bold;">159.0</span> |
-| **2019/05** | **4.14** | <span style="color: #004225; font-weight: bold;">-15.4</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **176** | <span style="color: #8B0000; font-weight: bold;">177.5</span> | <span style="color: #8B0000; font-weight: bold;">168.0</span> |
+| **2019/06** | **2.11** | <span style="color: #90EE90; font-weight: bold;">-64.3</span> | <span style="color: #006400; font-weight: bold;">-22.4</span> | **160** | <span style="color: #002818; font-weight: bold;">176.5</span> | <span style="color: #8B0000; font-weight: bold;">159.0</span> |
+| **2019/05** | **4.14** | <span style="color: #004225; font-weight: bold;">-15.4</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **176** | <span style="color: #002818; font-weight: bold;">177.5</span> | <span style="color: #8B0000; font-weight: bold;">168.0</span> |
 | **2019/04** | **3.87** | <span style="color: #006400; font-weight: bold;">-25.3</span> | <span style="color: #004225; font-weight: bold;">-10.5</span> | **171** | <span style="color: #8B0000; font-weight: bold;">178.0</span> | <span style="color: #8B0000; font-weight: bold;">170.0</span> |
 | **2019/03** | **4.83** | <span style="color: #004225; font-weight: bold;">-19.9</span> | <span style="color: #002818; font-weight: bold;">-4.57</span> | **171** | <span style="color: #002818; font-weight: bold;">176.0</span> | <span style="color: #8B0000; font-weight: bold;">168.0</span> |
 | **2019/02** | **1.99** | <span style="color: #006400; font-weight: bold;">-28.7</span> | <span style="color: #8B0000; font-weight: bold;">+8.99</span> | **173.5** | <span style="color: #002818; font-weight: bold;">175.5</span> | <span style="color: #002818; font-weight: bold;">141.0</span> |
@@ -183,7 +183,7 @@ description: 月營收表 朋億 (6613) - 自動產生
 | **2018/06** | **5.92** | <span style="color: #FF7F7F; font-weight: bold;">+110.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+98.7</span> | **175.5** | <span style="color: #8B0000; font-weight: bold;">190.5</span> | <span style="color: #8B0000; font-weight: bold;">171.0</span> |
 | **2018/05** | **4.89** | <span style="color: #FF7F7F; font-weight: bold;">+137.3</span> | <span style="color: #FF7F7F; font-weight: bold;">+95.9</span> | **182.5** | <span style="color: #8B0000; font-weight: bold;">205.0</span> | <span style="color: #B22222; font-weight: bold;">174.0</span> |
 | **2018/04** | **5.18** | <span style="color: #FF7F7F; font-weight: bold;">+600.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+87.1</span> | **203** | <span style="color: #B22222; font-weight: bold;">219.0</span> | <span style="color: #B22222; font-weight: bold;">182.5</span> |
-| **2018/03** | **6.03** | <span style="color: #FF7F7F; font-weight: bold;">+97.8</span> | <span style="color: #FF6347; font-weight: bold;">+44.4</span> | **188** | <span style="color: #8B0000; font-weight: bold;">191.0</span> | <span style="color: #8B0000; font-weight: bold;">172.5</span> |
+| **2018/03** | **6.03** | <span style="color: #FF7F7F; font-weight: bold;">+97.8</span> | <span style="color: #FF6347; font-weight: bold;">+44.4</span> | **188** | <span style="color: #8B0000; font-weight: bold;">191.0</span> | <span style="color: #B22222; font-weight: bold;">172.5</span> |
 | **2018/02** | **2.8** | <span style="color: #004225; font-weight: bold;">-13.7</span> | <span style="color: #B22222; font-weight: bold;">+16.6</span> | **183.5** | <span style="color: #8B0000; font-weight: bold;">192.0</span> | <span style="color: #8B0000; font-weight: bold;">156.5</span> |
 | **2018/01** | **4.02** | <span style="color: #FF7F7F; font-weight: bold;">+54.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+54.1</span> | **171.5** | <span style="color: #8B0000; font-weight: bold;">183.5</span> | <span style="color: #8B0000; font-weight: bold;">164.0</span> |
 | **2017/12** | **4.01** | <span style="color: #FF7F7F; font-weight: bold;">+165.6</span> | <span style="color: #DC143C; font-weight: bold;">+26.1</span> | **179** | <span style="color: #8B0000; font-weight: bold;">187.0</span> | <span style="color: #B22222; font-weight: bold;">173.0</span> |
@@ -296,7 +296,7 @@ description: 月營收表 朋億 (6613) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

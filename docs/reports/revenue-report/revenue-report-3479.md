@@ -25,7 +25,7 @@ description: 月營收表 安勤 (3479) - 自動產生
     **:building_construction: 公司名稱**: 安勤  
     **:identification_card: 股票代號**: 3479  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 安勤 (3479) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **47.73** | **68.70** | **110.14** |
-| **P/E倍數** | **42.19** | **59.30** | **94.31** |
+| **EPS(元)** | **47.77** | **69.22** | **110.52** |
+| **P/E倍數** | **42.21** | **59.51** | **93.76** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 安勤 歷史平均獲利能力 (σup=41.43, σlo=20.98)
-    - **P/Ebase**: 安勤 歷史平均估值水準 (σup=35.02, σlo=17.11)
+    - **EPSbase**: 安勤 歷史平均獲利能力 (σup=41.30, σlo=21.44)
+    - **P/Ebase**: 安勤 歷史平均估值水準 (σup=34.24, σlo=17.30)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 安勤 (3479) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **9.59** | <span style="color: #FF7F7F; font-weight: bold;">+53.4</span> | <span style="color: #B22222; font-weight: bold;">+19.5</span> | **94.6** | N/A | N/A |
-| **2026/10** | **8.75** | <span style="color: #B22222; font-weight: bold;">+12.2</span> | <span style="color: #B22222; font-weight: bold;">+16.5</span> | **116** | <span style="color: #FF4500; font-weight: bold;">138.5</span> | <span style="color: #FF6347; font-weight: bold;">131.5</span> |
+| **2026/11** | **9.59** | <span style="color: #FF7F7F; font-weight: bold;">+53.4</span> | <span style="color: #B22222; font-weight: bold;">+19.5</span> | **94.6** | <span style="color: #DC143C; font-weight: bold;">119.5</span> | <span style="color: #B22222; font-weight: bold;">85.4</span> |
+| **2026/10** | **8.75** | <span style="color: #B22222; font-weight: bold;">+12.2</span> | <span style="color: #B22222; font-weight: bold;">+16.5</span> | **116** | <span style="color: #FF4500; font-weight: bold;">138.5</span> | <span style="color: #FF4500; font-weight: bold;">114.5</span> |
 | **2026/09** | **9.53** | <span style="color: #B22222; font-weight: bold;">+15.3</span> | <span style="color: #B22222; font-weight: bold;">+17</span> | **136** | <span style="color: #FF4500; font-weight: bold;">140.0</span> | <span style="color: #FF4500; font-weight: bold;">122.0</span> |
 | **2026/08** | **9.61** | <span style="color: #FF4500; font-weight: bold;">+35.4</span> | <span style="color: #B22222; font-weight: bold;">+17.3</span> | **126.5** | <span style="color: #FF4500; font-weight: bold;">145.5</span> | <span style="color: #FF4500; font-weight: bold;">125.5</span> |
 | **2026/07** | **9.57** | <span style="color: #B22222; font-weight: bold;">+19.7</span> | <span style="color: #B22222; font-weight: bold;">+14.6</span> | **130.5** | <span style="color: #FF6347; font-weight: bold;">162.0</span> | <span style="color: #FF4500; font-weight: bold;">126.5</span> |
@@ -103,7 +103,7 @@ description: 月營收表 安勤 (3479) - 自動產生
 | **2025/02** | **6.58** | <span style="color: #DC143C; font-weight: bold;">+28</span> | <span style="color: #DC143C; font-weight: bold;">+21</span> | **108.5** | <span style="color: #DC143C; font-weight: bold;">122.0</span> | <span style="color: #B22222; font-weight: bold;">89.5</span> |
 | **2025/01** | **5.95** | <span style="color: #B22222; font-weight: bold;">+14.1</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **90.1** | <span style="color: #B22222; font-weight: bold;">93.3</span> | <span style="color: #B22222; font-weight: bold;">85.7</span> |
 | **2024/12** | **6.88** | <span style="color: #8B0000; font-weight: bold;">+5.5</span> | <span style="color: #002818; font-weight: bold;">-7.67</span> | **89.4** | <span style="color: #B22222; font-weight: bold;">100.5</span> | <span style="color: #B22222; font-weight: bold;">84.9</span> |
-| **2024/11** | **5.86** | <span style="color: #8B0000; font-weight: bold;">+6.93</span> | <span style="color: #002818; font-weight: bold;">-8.8</span> | **97.5** | <span style="color: #B22222; font-weight: bold;">102.0</span> | <span style="color: #B22222; font-weight: bold;">94.0</span> |
+| **2024/11** | **5.86** | <span style="color: #8B0000; font-weight: bold;">+6.93</span> | <span style="color: #002818; font-weight: bold;">-8.8</span> | **97.5** | <span style="color: #B22222; font-weight: bold;">102.0</span> | <span style="color: #DC143C; font-weight: bold;">94.0</span> |
 | **2024/10** | **6.88** | <span style="color: #002818; font-weight: bold;">-1.05</span> | <span style="color: #002818; font-weight: bold;">-10</span> | **99.9** | <span style="color: #B22222; font-weight: bold;">109.5</span> | <span style="color: #DC143C; font-weight: bold;">99.3</span> |
 | **2024/09** | **6.63** | <span style="color: #004225; font-weight: bold;">-12.8</span> | <span style="color: #004225; font-weight: bold;">-11</span> | **108.5** | <span style="color: #DC143C; font-weight: bold;">121.5</span> | <span style="color: #DC143C; font-weight: bold;">106.5</span> |
 | **2024/08** | **7.17** | <span style="color: #002818; font-weight: bold;">-3.1</span> | <span style="color: #004225; font-weight: bold;">-10.8</span> | **106** | <span style="color: #B22222; font-weight: bold;">106.5</span> | <span style="color: #B22222; font-weight: bold;">82.7</span> |
@@ -148,19 +148,19 @@ description: 月營收表 安勤 (3479) - 自動產生
 | **2021/05** | **3.92** | <span style="color: #B22222; font-weight: bold;">+14.3</span> | <span style="color: #004225; font-weight: bold;">-16.4</span> | **50.5** | <span style="color: #004225; font-weight: bold;">57.0</span> | <span style="color: #004225; font-weight: bold;">45.5</span> |
 | **2021/04** | **3.73** | <span style="color: #B22222; font-weight: bold;">+19</span> | <span style="color: #006400; font-weight: bold;">-22.2</span> | **57** | <span style="color: #002818; font-weight: bold;">66.2</span> | <span style="color: #002818; font-weight: bold;">55.5</span> |
 | **2021/03** | **4.21** | <span style="color: #002818; font-weight: bold;">-0.58</span> | <span style="color: #228B22; font-weight: bold;">-30.6</span> | **55.6** | <span style="color: #002818; font-weight: bold;">61.0</span> | <span style="color: #004225; font-weight: bold;">50.6</span> |
-| **2021/02** | **2.84** | <span style="color: #228B22; font-weight: bold;">-31.4</span> | <span style="color: #32CD32; font-weight: bold;">-42</span> | **51.6** | <span style="color: #004225; font-weight: bold;">52.8</span> | <span style="color: #002818; font-weight: bold;">50.8</span> |
+| **2021/02** | **2.84** | <span style="color: #228B22; font-weight: bold;">-31.4</span> | <span style="color: #32CD32; font-weight: bold;">-42</span> | **51.6** | <span style="color: #004225; font-weight: bold;">52.8</span> | <span style="color: #004225; font-weight: bold;">50.8</span> |
 | **2021/01** | **3.6** | <span style="color: #32CD32; font-weight: bold;">-48.3</span> | <span style="color: #32CD32; font-weight: bold;">-48.3</span> | **51.8** | <span style="color: #004225; font-weight: bold;">56.5</span> | <span style="color: #004225; font-weight: bold;">50.6</span> |
 | **2020/12** | **3.98** | <span style="color: #228B22; font-weight: bold;">-35</span> | <span style="color: #006400; font-weight: bold;">-23.7</span> | **55.5** | <span style="color: #004225; font-weight: bold;">58.2</span> | <span style="color: #002818; font-weight: bold;">53.2</span> |
 | **2020/11** | **3.45** | <span style="color: #32CD32; font-weight: bold;">-47.2</span> | <span style="color: #006400; font-weight: bold;">-22.4</span> | **57.4** | <span style="color: #002818; font-weight: bold;">58.5</span> | <span style="color: #004225; font-weight: bold;">49.75</span> |
 | **2020/10** | **3.3** | <span style="color: #90EE90; font-weight: bold;">-52.3</span> | <span style="color: #004225; font-weight: bold;">-19.1</span> | **50.1** | <span style="color: #004225; font-weight: bold;">52.2</span> | <span style="color: #004225; font-weight: bold;">49.5</span> |
 | **2020/09** | **3.89** | <span style="color: #006400; font-weight: bold;">-20.9</span> | <span style="color: #004225; font-weight: bold;">-13.6</span> | **51.2** | <span style="color: #004225; font-weight: bold;">57.0</span> | <span style="color: #004225; font-weight: bold;">50.1</span> |
-| **2020/08** | **2.67** | <span style="color: #32CD32; font-weight: bold;">-45.1</span> | <span style="color: #004225; font-weight: bold;">-12.6</span> | **57** | <span style="color: #002818; font-weight: bold;">58.4</span> | <span style="color: #002818; font-weight: bold;">51.6</span> |
+| **2020/08** | **2.67** | <span style="color: #32CD32; font-weight: bold;">-45.1</span> | <span style="color: #004225; font-weight: bold;">-12.6</span> | **57** | <span style="color: #004225; font-weight: bold;">58.4</span> | <span style="color: #002818; font-weight: bold;">51.6</span> |
 | **2020/07** | **4.33** | <span style="color: #004225; font-weight: bold;">-18.2</span> | <span style="color: #002818; font-weight: bold;">-7.71</span> | **58.5** | <span style="color: #002818; font-weight: bold;">68.2</span> | <span style="color: #002818; font-weight: bold;">55.2</span> |
 | **2020/06** | **3.37** | <span style="color: #228B22; font-weight: bold;">-33.7</span> | <span style="color: #002818; font-weight: bold;">-5.65</span> | **67.3** | <span style="color: #8B0000; font-weight: bold;">70.3</span> | <span style="color: #8B0000; font-weight: bold;">64.0</span> |
 | **2020/05** | **3.43** | <span style="color: #228B22; font-weight: bold;">-39.4</span> | <span style="color: #8B0000; font-weight: bold;">+0.92</span> | **66.6** | <span style="color: #8B0000; font-weight: bold;">70.9</span> | <span style="color: #8B0000; font-weight: bold;">64.0</span> |
 | **2020/04** | **3.14** | <span style="color: #004225; font-weight: bold;">-17.9</span> | <span style="color: #B22222; font-weight: bold;">+15.1</span> | **70.1** | <span style="color: #8B0000; font-weight: bold;">70.8</span> | <span style="color: #8B0000; font-weight: bold;">59.7</span> |
 | **2020/03** | **4.23** | <span style="color: #002818; font-weight: bold;">-1.8</span> | <span style="color: #DC143C; font-weight: bold;">+25.4</span> | **60.3** | <span style="color: #8B0000; font-weight: bold;">81.4</span> | <span style="color: #002818; font-weight: bold;">51.3</span> |
-| **2020/02** | **4.15** | <span style="color: #DC143C; font-weight: bold;">+25.1</span> | <span style="color: #FF6347; font-weight: bold;">+40.2</span> | **81.3** | <span style="color: #B22222; font-weight: bold;">89.7</span> | <span style="color: #8B0000; font-weight: bold;">68.0</span> |
+| **2020/02** | **4.15** | <span style="color: #DC143C; font-weight: bold;">+25.1</span> | <span style="color: #FF6347; font-weight: bold;">+40.2</span> | **81.3** | <span style="color: #8B0000; font-weight: bold;">89.7</span> | <span style="color: #8B0000; font-weight: bold;">68.0</span> |
 | **2020/01** | **6.96** | <span style="color: #FF7F7F; font-weight: bold;">+51.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+51.1</span> | **72.9** | <span style="color: #8B0000; font-weight: bold;">81.6</span> | <span style="color: #8B0000; font-weight: bold;">72.2</span> |
 | **2019/12** | **6.13** | <span style="color: #8B0000; font-weight: bold;">+7.69</span> | <span style="color: #DC143C; font-weight: bold;">+22.4</span> | **76.4** | <span style="color: #8B0000; font-weight: bold;">79.8</span> | <span style="color: #8B0000; font-weight: bold;">74.5</span> |
 | **2019/11** | **6.54** | <span style="color: #FF7F7F; font-weight: bold;">+52.5</span> | <span style="color: #DC143C; font-weight: bold;">+24.2</span> | **79.8** | <span style="color: #8B0000; font-weight: bold;">85.2</span> | <span style="color: #8B0000; font-weight: bold;">76.4</span> |
@@ -183,7 +183,7 @@ description: 月營收表 安勤 (3479) - 自動產生
 | **2018/06** | **3.72** | <span style="color: #002818; font-weight: bold;">-6.37</span> | <span style="color: #8B0000; font-weight: bold;">+2.76</span> | **44.5** | <span style="color: #006400; font-weight: bold;">47.7</span> | <span style="color: #004225; font-weight: bold;">44.15</span> |
 | **2018/05** | **4.15** | <span style="color: #8B0000; font-weight: bold;">+2.04</span> | <span style="color: #8B0000; font-weight: bold;">+4.69</span> | **45.7** | <span style="color: #006400; font-weight: bold;">46.3</span> | <span style="color: #004225; font-weight: bold;">44.95</span> |
 | **2018/04** | **3.72** | <span style="color: #8B0000; font-weight: bold;">+7.77</span> | <span style="color: #8B0000; font-weight: bold;">+5.42</span> | **45.35** | <span style="color: #004225; font-weight: bold;">48.25</span> | <span style="color: #004225; font-weight: bold;">44.9</span> |
-| **2018/03** | **4.6** | <span style="color: #8B0000; font-weight: bold;">+3.94</span> | <span style="color: #8B0000; font-weight: bold;">+4.71</span> | **46.6** | <span style="color: #004225; font-weight: bold;">47.75</span> | <span style="color: #004225; font-weight: bold;">45.6</span> |
+| **2018/03** | **4.6** | <span style="color: #8B0000; font-weight: bold;">+3.94</span> | <span style="color: #8B0000; font-weight: bold;">+4.71</span> | **46.6** | <span style="color: #006400; font-weight: bold;">47.75</span> | <span style="color: #004225; font-weight: bold;">45.6</span> |
 | **2018/02** | **3.56** | <span style="color: #DC143C; font-weight: bold;">+20.4</span> | <span style="color: #8B0000; font-weight: bold;">+5.2</span> | **46.7** | <span style="color: #004225; font-weight: bold;">50.1</span> | <span style="color: #004225; font-weight: bold;">45.8</span> |
 | **2018/01** | **3.65** | <span style="color: #002818; font-weight: bold;">-6.28</span> | <span style="color: #002818; font-weight: bold;">-6.28</span> | **49.3** | <span style="color: #004225; font-weight: bold;">51.4</span> | <span style="color: #004225; font-weight: bold;">45.2</span> |
 | **2017/12** | **4.87** | <span style="color: #B22222; font-weight: bold;">+13.8</span> | <span style="color: #002818; font-weight: bold;">-4.02</span> | **45.7** | <span style="color: #004225; font-weight: bold;">48.2</span> | <span style="color: #004225; font-weight: bold;">45.2</span> |
@@ -192,7 +192,7 @@ description: 月營收表 安勤 (3479) - 自動產生
 | **2017/09** | **4.69** | <span style="color: #FF7F7F; font-weight: bold;">+61.2</span> | <span style="color: #002818; font-weight: bold;">-9.95</span> | **48.05** | <span style="color: #004225; font-weight: bold;">50.4</span> | <span style="color: #004225; font-weight: bold;">46.7</span> |
 | **2017/08** | **4.53** | <span style="color: #002818; font-weight: bold;">-4.31</span> | <span style="color: #004225; font-weight: bold;">-15.6</span> | **49.7** | <span style="color: #004225; font-weight: bold;">51.8</span> | <span style="color: #004225; font-weight: bold;">44.15</span> |
 | **2017/07** | **3.59** | <span style="color: #004225; font-weight: bold;">-17.2</span> | <span style="color: #004225; font-weight: bold;">-17.3</span> | **51.2** | <span style="color: #004225; font-weight: bold;">54.0</span> | <span style="color: #002818; font-weight: bold;">50.9</span> |
-| **2017/06** | **3.97** | <span style="color: #004225; font-weight: bold;">-12.5</span> | <span style="color: #004225; font-weight: bold;">-17.3</span> | **50.8** | <span style="color: #004225; font-weight: bold;">55.5</span> | <span style="color: #002818; font-weight: bold;">50.8</span> |
+| **2017/06** | **3.97** | <span style="color: #004225; font-weight: bold;">-12.5</span> | <span style="color: #004225; font-weight: bold;">-17.3</span> | **50.8** | <span style="color: #004225; font-weight: bold;">55.5</span> | <span style="color: #004225; font-weight: bold;">50.8</span> |
 | **2017/05** | **4.07** | <span style="color: #006400; font-weight: bold;">-24.2</span> | <span style="color: #004225; font-weight: bold;">-18.2</span> | **51** | <span style="color: #004225; font-weight: bold;">56.3</span> | <span style="color: #004225; font-weight: bold;">50.6</span> |
 | **2017/04** | **3.46** | <span style="color: #002818; font-weight: bold;">-4.22</span> | <span style="color: #004225; font-weight: bold;">-16.4</span> | **56.1** | <span style="color: #002818; font-weight: bold;">60.7</span> | <span style="color: #002818; font-weight: bold;">55.4</span> |
 | **2017/03** | **4.42** | <span style="color: #004225; font-weight: bold;">-11.1</span> | <span style="color: #004225; font-weight: bold;">-19.6</span> | **60.3** | <span style="color: #002818; font-weight: bold;">62.7</span> | <span style="color: #002818; font-weight: bold;">57.6</span> |
@@ -206,7 +206,7 @@ description: 月營收表 安勤 (3479) - 自動產生
 | **2016/07** | **4.33** | <span style="color: #DC143C; font-weight: bold;">+24.8</span> | <span style="color: #FF6347; font-weight: bold;">+43.7</span> | **65.3** | <span style="color: #8B0000; font-weight: bold;">72.8</span> | <span style="color: #8B0000; font-weight: bold;">63.5</span> |
 | **2016/06** | **4.54** | <span style="color: #FF7F7F; font-weight: bold;">+57.5</span> | <span style="color: #FF6347; font-weight: bold;">+47.2</span> | **72.1** | <span style="color: #8B0000; font-weight: bold;">79.8</span> | <span style="color: #8B0000; font-weight: bold;">70.0</span> |
 | **2016/05** | **5.37** | <span style="color: #FF7F7F; font-weight: bold;">+85.2</span> | <span style="color: #FF6347; font-weight: bold;">+45.4</span> | **75.7** | <span style="color: #8B0000; font-weight: bold;">78.7</span> | <span style="color: #8B0000; font-weight: bold;">60.4</span> |
-| **2016/04** | **3.61** | <span style="color: #B22222; font-weight: bold;">+16.6</span> | <span style="color: #FF4500; font-weight: bold;">+36.4</span> | **77.8** | <span style="color: #8B0000; font-weight: bold;">88.3</span> | <span style="color: #8B0000; font-weight: bold;">76.7</span> |
+| **2016/04** | **3.61** | <span style="color: #B22222; font-weight: bold;">+16.6</span> | <span style="color: #FF4500; font-weight: bold;">+36.4</span> | **77.8** | <span style="color: #8B0000; font-weight: bold;">88.3</span> | <span style="color: #B22222; font-weight: bold;">76.7</span> |
 | **2016/03** | **4.97** | <span style="color: #FF7F7F; font-weight: bold;">+62.2</span> | <span style="color: #FF6347; font-weight: bold;">+42.7</span> | **81.5** | <span style="color: #B22222; font-weight: bold;">91.3</span> | <span style="color: #8B0000; font-weight: bold;">76.0</span> |
 | **2016/02** | **3.84** | <span style="color: #DC143C; font-weight: bold;">+28.3</span> | <span style="color: #FF4500; font-weight: bold;">+33.8</span> | **80.3** | <span style="color: #8B0000; font-weight: bold;">86.3</span> | <span style="color: #8B0000; font-weight: bold;">65.2</span> |
 | **2016/01** | **5.2** | <span style="color: #FF4500; font-weight: bold;">+38.2</span> | <span style="color: #FF4500; font-weight: bold;">+38.2</span> | **69.7** | <span style="color: #8B0000; font-weight: bold;">72.9</span> | <span style="color: #002818; font-weight: bold;">53.9</span> |
@@ -240,7 +240,7 @@ description: 月營收表 安勤 (3479) - 自動產生
 | **2013/09** | **3.74** | <span style="color: #8B0000; font-weight: bold;">+8.34</span> | <span style="color: #002818; font-weight: bold;">-7.08</span> | **42** | <span style="color: #006400; font-weight: bold;">47.4</span> | <span style="color: #006400; font-weight: bold;">41.4</span> |
 | **2013/08** | **3.01** | <span style="color: #004225; font-weight: bold;">-13.5</span> | <span style="color: #002818; font-weight: bold;">-9.29</span> | **45.6** | <span style="color: #004225; font-weight: bold;">49.2</span> | <span style="color: #004225; font-weight: bold;">42.4</span> |
 | **2013/07** | **3.6** | <span style="color: #004225; font-weight: bold;">-16.2</span> | <span style="color: #002818; font-weight: bold;">-8.58</span> | **42.35** | <span style="color: #006400; font-weight: bold;">44.75</span> | <span style="color: #006400; font-weight: bold;">40.5</span> |
-| **2013/06** | **2.47** | <span style="color: #006400; font-weight: bold;">-28.2</span> | <span style="color: #002818; font-weight: bold;">-6.58</span> | **43** | <span style="color: #006400; font-weight: bold;">45.7</span> | <span style="color: #004225; font-weight: bold;">42.2</span> |
+| **2013/06** | **2.47** | <span style="color: #006400; font-weight: bold;">-28.2</span> | <span style="color: #002818; font-weight: bold;">-6.58</span> | **43** | <span style="color: #006400; font-weight: bold;">45.7</span> | <span style="color: #006400; font-weight: bold;">42.2</span> |
 | **2013/05** | **2.95** | <span style="color: #8B0000; font-weight: bold;">+5.03</span> | <span style="color: #002818; font-weight: bold;">-0.83</span> | **42.75** | <span style="color: #006400; font-weight: bold;">43.9</span> | <span style="color: #006400; font-weight: bold;">42.15</span> |
 | **2013/04** | **2.62** | <span style="color: #8B0000; font-weight: bold;">+2.33</span> | <span style="color: #002818; font-weight: bold;">-2.45</span> | **43.1** | <span style="color: #006400; font-weight: bold;">44.7</span> | <span style="color: #006400; font-weight: bold;">42.0</span> |
 | **2013/03** | **2.52** | <span style="color: #8B0000; font-weight: bold;">+3.7</span> | <span style="color: #002818; font-weight: bold;">-4.07</span> | **44.5** | <span style="color: #006400; font-weight: bold;">45.8</span> | <span style="color: #004225; font-weight: bold;">42.5</span> |
@@ -258,7 +258,7 @@ description: 月營收表 安勤 (3479) - 自動產生
 | **2012/03** | **2.43** | <span style="color: #004225; font-weight: bold;">-19.3</span> | <span style="color: #002818; font-weight: bold;">-5.07</span> | **32** | <span style="color: #228B22; font-weight: bold;">34.3</span> | <span style="color: #228B22; font-weight: bold;">27.35</span> |
 | **2012/02** | **2.68** | <span style="color: #FF4500; font-weight: bold;">+32.6</span> | <span style="color: #8B0000; font-weight: bold;">+3.57</span> | **28.7** | <span style="color: #228B22; font-weight: bold;">30.4</span> | <span style="color: #228B22; font-weight: bold;">27.2</span> |
 | **2012/01** | **2.46** | <span style="color: #004225; font-weight: bold;">-16.4</span> | <span style="color: #004225; font-weight: bold;">-16.4</span> | **27.2** | <span style="color: #228B22; font-weight: bold;">27.3</span> | <span style="color: #32CD32; font-weight: bold;">23.2</span> |
-| **2011/12** | **3.14** | <span style="color: #DC143C; font-weight: bold;">+28.4</span> | <span style="color: #B22222; font-weight: bold;">+10.6</span> | **23.6** | <span style="color: #32CD32; font-weight: bold;">26.4</span> | <span style="color: #32CD32; font-weight: bold;">19.35</span> |
+| **2011/12** | **3.14** | <span style="color: #DC143C; font-weight: bold;">+28.4</span> | <span style="color: #B22222; font-weight: bold;">+10.6</span> | **23.6** | <span style="color: #228B22; font-weight: bold;">26.4</span> | <span style="color: #32CD32; font-weight: bold;">19.35</span> |
 | **2011/11** | **2.32** | <span style="color: #B22222; font-weight: bold;">+10.2</span> | <span style="color: #8B0000; font-weight: bold;">+8.9</span> | **25.35** | <span style="color: #228B22; font-weight: bold;">32.8</span> | <span style="color: #32CD32; font-weight: bold;">24.1</span> |
 | **2011/10** | **2.3** | <span style="color: #8B0000; font-weight: bold;">+4.94</span> | <span style="color: #8B0000; font-weight: bold;">+8.78</span> | **32.9** | <span style="color: #228B22; font-weight: bold;">34.2</span> | <span style="color: #228B22; font-weight: bold;">30.4</span> |
 | **2011/09** | **2.26** | <span style="color: #004225; font-weight: bold;">-10.1</span> | <span style="color: #8B0000; font-weight: bold;">+9.18</span> | **32** | <span style="color: #006400; font-weight: bold;">37.5</span> | <span style="color: #228B22; font-weight: bold;">29.0</span> |
@@ -413,7 +413,7 @@ description: 月營收表 安勤 (3479) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

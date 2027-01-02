@@ -25,7 +25,7 @@ description: 月營收表 碩網 (7547) - 自動產生
     **:building_construction: 公司名稱**: 碩網  
     **:identification_card: 股票代號**: 7547  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 碩網 (7547) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **65.07** | **83.58** | **119.76** |
-| **P/E倍數** | **51.48** | **63.96** | **88.11** |
+| **EPS(元)** | **65.97** | **82.62** | **119.55** |
+| **P/E倍數** | **49.69** | **61.69** | **87.66** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 碩網 歷史平均獲利能力 (σup=36.19, σlo=18.51)
-    - **P/Ebase**: 碩網 歷史平均估值水準 (σup=24.14, σlo=12.49)
+    - **EPSbase**: 碩網 歷史平均獲利能力 (σup=36.93, σlo=16.65)
+    - **P/Ebase**: 碩網 歷史平均估值水準 (σup=25.96, σlo=12.01)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,18 +79,18 @@ description: 月營收表 碩網 (7547) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **0.318** | <span style="color: #002818; font-weight: bold;">-4.56</span> | <span style="color: #B22222; font-weight: bold;">+17.8</span> | **44.6** | N/A | N/A |
-| **2026/10** | **0.352** | <span style="color: #8B0000; font-weight: bold;">+0.6</span> | <span style="color: #DC143C; font-weight: bold;">+20.4</span> | **57.2** | <span style="color: #004225; font-weight: bold;">68.0</span> | <span style="color: #004225; font-weight: bold;">57.3</span> |
+| **2026/11** | **0.318** | <span style="color: #002818; font-weight: bold;">-4.56</span> | <span style="color: #B22222; font-weight: bold;">+17.8</span> | **44.6** | <span style="color: #004225; font-weight: bold;">68.0</span> | <span style="color: #228B22; font-weight: bold;">42.65</span> |
+| **2026/10** | **0.352** | <span style="color: #8B0000; font-weight: bold;">+0.6</span> | <span style="color: #DC143C; font-weight: bold;">+20.4</span> | **57.2** | <span style="color: #004225; font-weight: bold;">68.0</span> | <span style="color: #002818; font-weight: bold;">56.2</span> |
 | **2026/09** | **0.393** | <span style="color: #8B0000; font-weight: bold;">+0.1</span> | <span style="color: #DC143C; font-weight: bold;">+23.2</span> | **64.8** | <span style="color: #004225; font-weight: bold;">66.3</span> | <span style="color: #006400; font-weight: bold;">47.85</span> |
 | **2026/08** | **0.336** | <span style="color: #002818; font-weight: bold;">-2.25</span> | <span style="color: #DC143C; font-weight: bold;">+27.5</span> | **50.7** | <span style="color: #006400; font-weight: bold;">58.5</span> | <span style="color: #006400; font-weight: bold;">45.8</span> |
-| **2026/07** | **0.377** | <span style="color: #DC143C; font-weight: bold;">+23</span> | <span style="color: #FF4500; font-weight: bold;">+33.4</span> | **45.8** | <span style="color: #006400; font-weight: bold;">60.3</span> | <span style="color: #228B22; font-weight: bold;">44.25</span> |
-| **2026/06** | **0.444** | <span style="color: #FF4500; font-weight: bold;">+36.2</span> | <span style="color: #FF4500; font-weight: bold;">+35.6</span> | **56.9** | <span style="color: #006400; font-weight: bold;">64.9</span> | <span style="color: #004225; font-weight: bold;">55.8</span> |
+| **2026/07** | **0.377** | <span style="color: #DC143C; font-weight: bold;">+23</span> | <span style="color: #FF4500; font-weight: bold;">+33.4</span> | **45.8** | <span style="color: #006400; font-weight: bold;">60.3</span> | <span style="color: #006400; font-weight: bold;">44.25</span> |
+| **2026/06** | **0.444** | <span style="color: #FF4500; font-weight: bold;">+36.2</span> | <span style="color: #FF4500; font-weight: bold;">+35.6</span> | **56.9** | <span style="color: #006400; font-weight: bold;">64.9</span> | <span style="color: #002818; font-weight: bold;">55.8</span> |
 | **2026/05** | **0.357** | <span style="color: #FF4500; font-weight: bold;">+37.6</span> | <span style="color: #FF4500; font-weight: bold;">+35.4</span> | **60.9** | <span style="color: #002818; font-weight: bold;">81.2</span> | <span style="color: #002818; font-weight: bold;">60.5</span> |
 | **2026/04** | **0.245** | <span style="color: #8B0000; font-weight: bold;">+3.14</span> | <span style="color: #FF4500; font-weight: bold;">+34.7</span> | **69** | <span style="color: #8B0000; font-weight: bold;">94.2</span> | <span style="color: #8B0000; font-weight: bold;">67.1</span> |
-| **2026/03** | **0.354** | <span style="color: #FF6347; font-weight: bold;">+46.3</span> | <span style="color: #FF6347; font-weight: bold;">+46.8</span> | **83.2** | <span style="color: #8B0000; font-weight: bold;">90.5</span> | <span style="color: #006400; font-weight: bold;">49.9</span> |
-| **2026/02** | **0.272** | <span style="color: #FF6347; font-weight: bold;">+49.8</span> | <span style="color: #FF6347; font-weight: bold;">+47.1</span> | **55.8** | <span style="color: #006400; font-weight: bold;">56.8</span> | <span style="color: #004225; font-weight: bold;">52.5</span> |
+| **2026/03** | **0.354** | <span style="color: #FF6347; font-weight: bold;">+46.3</span> | <span style="color: #FF6347; font-weight: bold;">+46.8</span> | **83.2** | <span style="color: #8B0000; font-weight: bold;">90.5</span> | <span style="color: #004225; font-weight: bold;">49.9</span> |
+| **2026/02** | **0.272** | <span style="color: #FF6347; font-weight: bold;">+49.8</span> | <span style="color: #FF6347; font-weight: bold;">+47.1</span> | **55.8** | <span style="color: #228B22; font-weight: bold;">56.8</span> | <span style="color: #004225; font-weight: bold;">52.5</span> |
 | **2026/01** | **0.282** | <span style="color: #FF6347; font-weight: bold;">+44.7</span> | <span style="color: #FF6347; font-weight: bold;">+44.7</span> | **55.3** | <span style="color: #006400; font-weight: bold;">61.8</span> | <span style="color: #004225; font-weight: bold;">55.0</span> |
-| **2025/12** | **0.311** | <span style="color: #228B22; font-weight: bold;">-33.8</span> | <span style="color: #8B0000; font-weight: bold;">+2.44</span> | **57.2** | <span style="color: #004225; font-weight: bold;">72.0</span> | <span style="color: #004225; font-weight: bold;">57.0</span> |
+| **2025/12** | **0.311** | <span style="color: #228B22; font-weight: bold;">-33.8</span> | <span style="color: #8B0000; font-weight: bold;">+2.44</span> | **57.2** | <span style="color: #004225; font-weight: bold;">72.0</span> | <span style="color: #002818; font-weight: bold;">57.0</span> |
 | **2025/11** | **0.333** | <span style="color: #8B0000; font-weight: bold;">+2.5</span> | <span style="color: #B22222; font-weight: bold;">+10.5</span> | **71.1** | <span style="color: #002818; font-weight: bold;">77.7</span> | <span style="color: #8B0000; font-weight: bold;">65.4</span> |
 | **2025/10** | **0.35** | <span style="color: #B22222; font-weight: bold;">+14.1</span> | <span style="color: #B22222; font-weight: bold;">+11.5</span> | **75.4** | <span style="color: #8B0000; font-weight: bold;">92.0</span> | <span style="color: #8B0000; font-weight: bold;">73.8</span> |
 | **2025/09** | **0.393** | <span style="color: #B22222; font-weight: bold;">+11.4</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **90.1** | <span style="color: #B22222; font-weight: bold;">113.0</span> | <span style="color: #DC143C; font-weight: bold;">89.2</span> |
@@ -252,7 +252,7 @@ description: 月營收表 碩網 (7547) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

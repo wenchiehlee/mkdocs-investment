@@ -25,7 +25,7 @@ description: 月營收表 廣運 (6125) - 自動產生
     **:building_construction: 公司名稱**: 廣運  
     **:identification_card: 股票代號**: 6125  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 廣運 (6125) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **16.94** | **33.03** | **73.93** |
-| **P/E倍數** | **14.35** | **27.01** | **58.43** |
+| **EPS(元)** | **16.94** | **33.01** | **74.21** |
+| **P/E倍數** | **14.30** | **26.89** | **58.30** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 廣運 歷史平均獲利能力 (σup=40.90, σlo=16.09)
-    - **P/Ebase**: 廣運 歷史平均估值水準 (σup=31.42, σlo=12.66)
+    - **EPSbase**: 廣運 歷史平均獲利能力 (σup=41.20, σlo=16.07)
+    - **P/Ebase**: 廣運 歷史平均估值水準 (σup=31.41, σlo=12.59)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 廣運 (6125) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **3.47** | <span style="color: #8B0000; font-weight: bold;">+0.94</span> | <span style="color: #B22222; font-weight: bold;">+18.6</span> | **35.1** | N/A | N/A |
-| **2026/10** | **3.39** | <span style="color: #8B0000; font-weight: bold;">+6.52</span> | <span style="color: #DC143C; font-weight: bold;">+20.8</span> | **44.8** | <span style="color: #8B0000; font-weight: bold;">52.1</span> | <span style="color: #B22222; font-weight: bold;">49.5</span> |
+| **2026/11** | **3.47** | <span style="color: #8B0000; font-weight: bold;">+0.94</span> | <span style="color: #B22222; font-weight: bold;">+18.6</span> | **35.1** | <span style="color: #8B0000; font-weight: bold;">46.0</span> | <span style="color: #8B0000; font-weight: bold;">28.5</span> |
+| **2026/10** | **3.39** | <span style="color: #8B0000; font-weight: bold;">+6.52</span> | <span style="color: #DC143C; font-weight: bold;">+20.8</span> | **44.8** | <span style="color: #8B0000; font-weight: bold;">52.1</span> | <span style="color: #B22222; font-weight: bold;">44.3</span> |
 | **2026/09** | **3.46** | <span style="color: #002818; font-weight: bold;">-1.19</span> | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | **49.9** | <span style="color: #B22222; font-weight: bold;">55.2</span> | <span style="color: #B22222; font-weight: bold;">47.5</span> |
 | **2026/08** | **3.39** | <span style="color: #002818; font-weight: bold;">-1.49</span> | <span style="color: #DC143C; font-weight: bold;">+26.9</span> | **50.5** | <span style="color: #B22222; font-weight: bold;">56.9</span> | <span style="color: #B22222; font-weight: bold;">45.15</span> |
 | **2026/07** | **3.65** | <span style="color: #8B0000; font-weight: bold;">+4.03</span> | <span style="color: #FF4500; font-weight: bold;">+32.8</span> | **45** | <span style="color: #B22222; font-weight: bold;">61.3</span> | <span style="color: #8B0000; font-weight: bold;">42.4</span> |
@@ -123,7 +123,7 @@ description: 月營收表 廣運 (6125) - 自動產生
 | **2023/06** | **6** | <span style="color: #B22222; font-weight: bold;">+17.9</span> | <span style="color: #B22222; font-weight: bold;">+19.2</span> | **68.8** | <span style="color: #B22222; font-weight: bold;">68.8</span> | <span style="color: #8B0000; font-weight: bold;">32.85</span> |
 | **2023/05** | **5.98** | <span style="color: #FF4500; font-weight: bold;">+30.8</span> | <span style="color: #B22222; font-weight: bold;">+19.5</span> | **34.5** | <span style="color: #8B0000; font-weight: bold;">35.45</span> | <span style="color: #8B0000; font-weight: bold;">28.1</span> |
 | **2023/04** | **5.12** | <span style="color: #DC143C; font-weight: bold;">+24.6</span> | <span style="color: #B22222; font-weight: bold;">+16.2</span> | **31.7** | <span style="color: #002818; font-weight: bold;">32.9</span> | <span style="color: #8B0000; font-weight: bold;">28.6</span> |
-| **2023/03** | **5.26** | <span style="color: #FF4500; font-weight: bold;">+33.1</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **29.05** | <span style="color: #002818; font-weight: bold;">30.5</span> | <span style="color: #002818; font-weight: bold;">27.0</span> |
+| **2023/03** | **5.26** | <span style="color: #FF4500; font-weight: bold;">+33.1</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **29.05** | <span style="color: #002818; font-weight: bold;">30.5</span> | <span style="color: #8B0000; font-weight: bold;">27.0</span> |
 | **2023/02** | **4.52** | <span style="color: #B22222; font-weight: bold;">+12.7</span> | <span style="color: #8B0000; font-weight: bold;">+3.36</span> | **27.8** | <span style="color: #002818; font-weight: bold;">28.2</span> | <span style="color: #002818; font-weight: bold;">26.1</span> |
 | **2023/01** | **3.61** | <span style="color: #002818; font-weight: bold;">-6.34</span> | <span style="color: #002818; font-weight: bold;">-6.34</span> | **26.6** | <span style="color: #002818; font-weight: bold;">26.75</span> | <span style="color: #002818; font-weight: bold;">25.1</span> |
 | **2022/12** | **4.56** | <span style="color: #8B0000; font-weight: bold;">+5.14</span> | <span style="color: #FF4500; font-weight: bold;">+31.3</span> | **25.4** | <span style="color: #002818; font-weight: bold;">27.6</span> | <span style="color: #002818; font-weight: bold;">24.6</span> |
@@ -413,7 +413,7 @@ description: 月營收表 廣運 (6125) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

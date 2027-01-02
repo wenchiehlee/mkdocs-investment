@@ -25,7 +25,7 @@ description: 月營收表 緯穎 (6669) - 自動產生
     **:building_construction: 公司名稱**: 緯穎  
     **:identification_card: 股票代號**: 6669  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 緯穎 (6669) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **866.16** | **1920.89** | **4118.28** |
-| **P/E倍數** | **717.50** | **1480.09** | **3029.43** |
+| **EPS(元)** | **884.04** | **1918.21** | **4117.50** |
+| **P/E倍數** | **722.84** | **1472.90** | **3003.33** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 緯穎 歷史平均獲利能力 (σup=2197.39, σlo=1054.72)
-    - **P/Ebase**: 緯穎 歷史平均估值水準 (σup=1549.34, σlo=762.58)
+    - **EPSbase**: 緯穎 歷史平均獲利能力 (σup=2199.29, σlo=1034.17)
+    - **P/Ebase**: 緯穎 歷史平均估值水準 (σup=1530.43, σlo=750.07)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 緯穎 (6669) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **1716** | <span style="color: #FF7F7F; font-weight: bold;">+77.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+56.7</span> | **1735** | N/A | N/A |
-| **2026/10** | **1651** | <span style="color: #FF7F7F; font-weight: bold;">+80.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+54</span> | **1810** | <span style="color: #8B0000; font-weight: bold;">2335.0</span> | <span style="color: #8B0000; font-weight: bold;">2080.0</span> |
+| **2026/11** | **1716** | <span style="color: #FF7F7F; font-weight: bold;">+77.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+56.7</span> | **1735** | <span style="color: #002818; font-weight: bold;">1840.0</span> | <span style="color: #002818; font-weight: bold;">1275.0</span> |
+| **2026/10** | **1651** | <span style="color: #FF7F7F; font-weight: bold;">+80.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+54</span> | **1810** | <span style="color: #8B0000; font-weight: bold;">2335.0</span> | <span style="color: #8B0000; font-weight: bold;">1770.0</span> |
 | **2026/09** | **1726** | <span style="color: #FF7F7F; font-weight: bold;">+100</span> | <span style="color: #FF7F7F; font-weight: bold;">+50.3</span> | **2090** | <span style="color: #FF6347; font-weight: bold;">7800.0</span> | <span style="color: #8B0000; font-weight: bold;">2075.0</span> |
 | **2026/08** | **1443** | <span style="color: #FF7F7F; font-weight: bold;">+50.4</span> | <span style="color: #FF6347; font-weight: bold;">+42.8</span> | **7095** | <span style="color: #FF6347; font-weight: bold;">7360.0</span> | <span style="color: #FF6347; font-weight: bold;">5475.0</span> |
 | **2026/07** | **1177** | <span style="color: #FF4500; font-weight: bold;">+39.2</span> | <span style="color: #FF6347; font-weight: bold;">+41.3</span> | **5390** | <span style="color: #FF4500; font-weight: bold;">5835.0</span> | <span style="color: #FF6347; font-weight: bold;">4620.0</span> |
@@ -118,14 +118,14 @@ description: 月營收表 緯穎 (6669) - 自動產生
 | **2023/11** | **193.9** | <span style="color: #32CD32; font-weight: bold;">-42</span> | <span style="color: #004225; font-weight: bold;">-15.5</span> | **1760** | <span style="color: #8B0000; font-weight: bold;">1970.0</span> | <span style="color: #8B0000; font-weight: bold;">1485.0</span> |
 | **2023/10** | **189.4** | <span style="color: #004225; font-weight: bold;">-19.3</span> | <span style="color: #004225; font-weight: bold;">-11.6</span> | **1520** | <span style="color: #002818; font-weight: bold;">1705.0</span> | <span style="color: #002818; font-weight: bold;">1425.0</span> |
 | **2023/09** | **157.1** | <span style="color: #90EE90; font-weight: bold;">-50.1</span> | <span style="color: #004225; font-weight: bold;">-10.8</span> | **1495** | <span style="color: #002818; font-weight: bold;">1605.0</span> | <span style="color: #002818; font-weight: bold;">1325.0</span> |
-| **2023/08** | **194.5** | <span style="color: #006400; font-weight: bold;">-26.2</span> | <span style="color: #002818; font-weight: bold;">-3.62</span> | **1560** | <span style="color: #002818; font-weight: bold;">1875.0</span> | <span style="color: #002818; font-weight: bold;">1475.0</span> |
+| **2023/08** | **194.5** | <span style="color: #006400; font-weight: bold;">-26.2</span> | <span style="color: #002818; font-weight: bold;">-3.62</span> | **1560** | <span style="color: #002818; font-weight: bold;">1875.0</span> | <span style="color: #8B0000; font-weight: bold;">1475.0</span> |
 | **2023/07** | **176.6** | <span style="color: #004225; font-weight: bold;">-19.1</span> | <span style="color: #8B0000; font-weight: bold;">+0.41</span> | **1780** | <span style="color: #8B0000; font-weight: bold;">2145.0</span> | <span style="color: #002818; font-weight: bold;">1420.0</span> |
 | **2023/06** | **226.1** | <span style="color: #228B22; font-weight: bold;">-35.2</span> | <span style="color: #8B0000; font-weight: bold;">+3.79</span> | **1420** | <span style="color: #002818; font-weight: bold;">1420.0</span> | <span style="color: #004225; font-weight: bold;">1080.0</span> |
 | **2023/05** | **155.2** | <span style="color: #006400; font-weight: bold;">-23.3</span> | <span style="color: #B22222; font-weight: bold;">+18.8</span> | **1160** | <span style="color: #004225; font-weight: bold;">1245.0</span> | <span style="color: #004225; font-weight: bold;">992.0</span> |
 | **2023/04** | **181.8** | <span style="color: #002818; font-weight: bold;">-8.69</span> | <span style="color: #FF4500; font-weight: bold;">+30.8</span> | **1165** | <span style="color: #004225; font-weight: bold;">1255.0</span> | <span style="color: #004225; font-weight: bold;">1070.0</span> |
 | **2023/03** | **348.1** | <span style="color: #FF6347; font-weight: bold;">+43.4</span> | <span style="color: #FF6347; font-weight: bold;">+46.4</span> | **1125** | <span style="color: #004225; font-weight: bold;">1165.0</span> | <span style="color: #004225; font-weight: bold;">898.0</span> |
 | **2023/02** | **229.9** | <span style="color: #FF7F7F; font-weight: bold;">+67.6</span> | <span style="color: #FF6347; font-weight: bold;">+49.2</span> | **969** | <span style="color: #004225; font-weight: bold;">998.0</span> | <span style="color: #004225; font-weight: bold;">753.0</span> |
-| **2023/01** | **164.2** | <span style="color: #DC143C; font-weight: bold;">+29.2</span> | <span style="color: #DC143C; font-weight: bold;">+29.2</span> | **750** | <span style="color: #006400; font-weight: bold;">820.0</span> | <span style="color: #004225; font-weight: bold;">718.0</span> |
+| **2023/01** | **164.2** | <span style="color: #DC143C; font-weight: bold;">+29.2</span> | <span style="color: #DC143C; font-weight: bold;">+29.2</span> | **750** | <span style="color: #006400; font-weight: bold;">820.0</span> | <span style="color: #006400; font-weight: bold;">718.0</span> |
 | **2022/12** | **305.2** | <span style="color: #FF6347; font-weight: bold;">+41.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+52</span> | **797** | <span style="color: #004225; font-weight: bold;">948.0</span> | <span style="color: #004225; font-weight: bold;">787.0</span> |
 | **2022/11** | **334.6** | <span style="color: #FF7F7F; font-weight: bold;">+62.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+53.4</span> | **880** | <span style="color: #004225; font-weight: bold;">886.0</span> | <span style="color: #004225; font-weight: bold;">725.0</span> |
 | **2022/10** | **234.7** | <span style="color: #FF7F7F; font-weight: bold;">+59.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+52.1</span> | **724** | <span style="color: #006400; font-weight: bold;">840.0</span> | <span style="color: #006400; font-weight: bold;">610.0</span> |
@@ -155,7 +155,7 @@ description: 月營收表 緯穎 (6669) - 自動產生
 | **2020/10** | **198.3** | <span style="color: #DC143C; font-weight: bold;">+28</span> | <span style="color: #B22222; font-weight: bold;">+19.1</span> | **727** | <span style="color: #006400; font-weight: bold;">767.0</span> | <span style="color: #006400; font-weight: bold;">655.0</span> |
 | **2020/09** | **168.1** | <span style="color: #FF7F7F; font-weight: bold;">+51.9</span> | <span style="color: #B22222; font-weight: bold;">+17.9</span> | **653** | <span style="color: #006400; font-weight: bold;">812.0</span> | <span style="color: #006400; font-weight: bold;">643.0</span> |
 | **2020/08** | **147.8** | <span style="color: #FF4500; font-weight: bold;">+34.3</span> | <span style="color: #B22222; font-weight: bold;">+14.2</span> | **782** | <span style="color: #006400; font-weight: bold;">855.0</span> | <span style="color: #004225; font-weight: bold;">745.0</span> |
-| **2020/07** | **156.1** | <span style="color: #FF4500; font-weight: bold;">+38.5</span> | <span style="color: #B22222; font-weight: bold;">+11.8</span> | **784** | <span style="color: #004225; font-weight: bold;">872.0</span> | <span style="color: #004225; font-weight: bold;">746.0</span> |
+| **2020/07** | **156.1** | <span style="color: #FF4500; font-weight: bold;">+38.5</span> | <span style="color: #B22222; font-weight: bold;">+11.8</span> | **784** | <span style="color: #006400; font-weight: bold;">872.0</span> | <span style="color: #004225; font-weight: bold;">746.0</span> |
 | **2020/06** | **224** | <span style="color: #FF4500; font-weight: bold;">+36</span> | <span style="color: #8B0000; font-weight: bold;">+8.07</span> | **802** | <span style="color: #006400; font-weight: bold;">857.0</span> | <span style="color: #004225; font-weight: bold;">743.0</span> |
 | **2020/05** | **164.6** | <span style="color: #DC143C; font-weight: bold;">+21.9</span> | <span style="color: #8B0000; font-weight: bold;">+0.9</span> | **801** | <span style="color: #004225; font-weight: bold;">888.0</span> | <span style="color: #004225; font-weight: bold;">741.0</span> |
 | **2020/04** | **132.1** | <span style="color: #8B0000; font-weight: bold;">+7.48</span> | <span style="color: #002818; font-weight: bold;">-4.69</span> | **770** | <span style="color: #006400; font-weight: bold;">785.0</span> | <span style="color: #006400; font-weight: bold;">640.0</span> |
@@ -167,8 +167,8 @@ description: 月營收表 緯穎 (6669) - 自動產生
 | **2019/10** | **154.9** | <span style="color: #002818; font-weight: bold;">-7.21</span> | <span style="color: #004225; font-weight: bold;">-14.3</span> | **579** | <span style="color: #006400; font-weight: bold;">583.0</span> | <span style="color: #006400; font-weight: bold;">436.0</span> |
 | **2019/09** | **110.7** | <span style="color: #32CD32; font-weight: bold;">-42.7</span> | <span style="color: #004225; font-weight: bold;">-15.2</span> | **441.5** | <span style="color: #006400; font-weight: bold;">474.0</span> | <span style="color: #006400; font-weight: bold;">413.5</span> |
 | **2019/08** | **110.1** | <span style="color: #228B22; font-weight: bold;">-35.2</span> | <span style="color: #004225; font-weight: bold;">-10.5</span> | **430** | <span style="color: #006400; font-weight: bold;">465.0</span> | <span style="color: #006400; font-weight: bold;">361.5</span> |
-| **2019/07** | **112.7** | <span style="color: #002818; font-weight: bold;">-7.62</span> | <span style="color: #002818; font-weight: bold;">-6.26</span> | **382** | <span style="color: #006400; font-weight: bold;">400.5</span> | <span style="color: #006400; font-weight: bold;">345.0</span> |
-| **2019/06** | **164.7** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #002818; font-weight: bold;">-6.07</span> | **353.5** | <span style="color: #006400; font-weight: bold;">360.0</span> | <span style="color: #228B22; font-weight: bold;">300.5</span> |
+| **2019/07** | **112.7** | <span style="color: #002818; font-weight: bold;">-7.62</span> | <span style="color: #002818; font-weight: bold;">-6.26</span> | **382** | <span style="color: #006400; font-weight: bold;">400.5</span> | <span style="color: #228B22; font-weight: bold;">345.0</span> |
+| **2019/06** | **164.7** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #002818; font-weight: bold;">-6.07</span> | **353.5** | <span style="color: #228B22; font-weight: bold;">360.0</span> | <span style="color: #228B22; font-weight: bold;">300.5</span> |
 | **2019/05** | **135.1** | <span style="color: #004225; font-weight: bold;">-17.1</span> | <span style="color: #004225; font-weight: bold;">-10.6</span> | **327** | <span style="color: #006400; font-weight: bold;">374.5</span> | <span style="color: #228B22; font-weight: bold;">321.0</span> |
 | **2019/04** | **122.9** | <span style="color: #006400; font-weight: bold;">-23.1</span> | <span style="color: #002818; font-weight: bold;">-8.66</span> | **321.5** | <span style="color: #006400; font-weight: bold;">397.5</span> | <span style="color: #228B22; font-weight: bold;">308.5</span> |
 | **2019/03** | **120.4** | <span style="color: #006400; font-weight: bold;">-29.9</span> | <span style="color: #002818; font-weight: bold;">-2.82</span> | **392.5** | <span style="color: #006400; font-weight: bold;">398.0</span> | <span style="color: #006400; font-weight: bold;">362.0</span> |
@@ -284,7 +284,7 @@ description: 月營收表 緯穎 (6669) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

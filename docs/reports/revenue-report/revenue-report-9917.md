@@ -25,7 +25,7 @@ description: 月營收表 中保科 (9917) - 自動產生
     **:building_construction: 公司名稱**: 中保科  
     **:identification_card: 股票代號**: 9917  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 中保科 (9917) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **59.42** | **85.49** | **108.02** |
-| **P/E倍數** | **54.64** | **80.32** | **101.23** |
+| **EPS(元)** | **59.65** | **86.05** | **108.28** |
+| **P/E倍數** | **54.77** | **80.85** | **101.35** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 中保科 歷史平均獲利能力 (σup=22.53, σlo=26.07)
-    - **P/Ebase**: 中保科 歷史平均估值水準 (σup=20.91, σlo=25.68)
+    - **EPSbase**: 中保科 歷史平均獲利能力 (σup=22.23, σlo=26.40)
+    - **P/Ebase**: 中保科 歷史平均估值水準 (σup=20.50, σlo=26.09)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 中保科 (9917) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **16.71** | <span style="color: #8B0000; font-weight: bold;">+0.61</span> | <span style="color: #8B0000; font-weight: bold;">+2.17</span> | **105** | N/A | N/A |
-| **2026/10** | **15.73** | <span style="color: #8B0000; font-weight: bold;">+2.18</span> | <span style="color: #8B0000; font-weight: bold;">+2.34</span> | **108** | <span style="color: #B22222; font-weight: bold;">107.5</span> | <span style="color: #DC143C; font-weight: bold;">105.5</span> |
+| **2026/11** | **16.71** | <span style="color: #8B0000; font-weight: bold;">+0.61</span> | <span style="color: #8B0000; font-weight: bold;">+2.17</span> | **105** | <span style="color: #DC143C; font-weight: bold;">109.5</span> | <span style="color: #B22222; font-weight: bold;">101.0</span> |
+| **2026/10** | **15.73** | <span style="color: #8B0000; font-weight: bold;">+2.18</span> | <span style="color: #8B0000; font-weight: bold;">+2.34</span> | **108** | <span style="color: #DC143C; font-weight: bold;">109.5</span> | <span style="color: #DC143C; font-weight: bold;">105.5</span> |
 | **2026/09** | **16.22** | <span style="color: #8B0000; font-weight: bold;">+2.18</span> | <span style="color: #8B0000; font-weight: bold;">+2.36</span> | **105.5** | <span style="color: #DC143C; font-weight: bold;">108.5</span> | <span style="color: #DC143C; font-weight: bold;">105.0</span> |
 | **2026/08** | **16.36** | <span style="color: #8B0000; font-weight: bold;">+4.4</span> | <span style="color: #8B0000; font-weight: bold;">+2.38</span> | **106** | <span style="color: #DC143C; font-weight: bold;">111.5</span> | <span style="color: #DC143C; font-weight: bold;">105.0</span> |
 | **2026/07** | **16.18** | <span style="color: #8B0000; font-weight: bold;">+4.93</span> | <span style="color: #8B0000; font-weight: bold;">+2.09</span> | **109** | <span style="color: #DC143C; font-weight: bold;">112.5</span> | <span style="color: #DC143C; font-weight: bold;">105.0</span> |
@@ -109,7 +109,7 @@ description: 月營收表 中保科 (9917) - 自動產生
 | **2024/08** | **14.74** | <span style="color: #8B0000; font-weight: bold;">+2.03</span> | <span style="color: #8B0000; font-weight: bold;">+3.29</span> | **147.5** | <span style="color: #FF6347; font-weight: bold;">149.0</span> | <span style="color: #FF6347; font-weight: bold;">127.5</span> |
 | **2024/07** | **14.86** | <span style="color: #8B0000; font-weight: bold;">+3.83</span> | <span style="color: #8B0000; font-weight: bold;">+3.47</span> | **132** | <span style="color: #FF6347; font-weight: bold;">136.0</span> | <span style="color: #FF6347; font-weight: bold;">128.5</span> |
 | **2024/06** | **14.38** | <span style="color: #002818; font-weight: bold;">-0.24</span> | <span style="color: #8B0000; font-weight: bold;">+3.41</span> | **131.5** | <span style="color: #FF6347; font-weight: bold;">135.5</span> | <span style="color: #FF6347; font-weight: bold;">122.5</span> |
-| **2024/05** | **14.7** | <span style="color: #8B0000; font-weight: bold;">+2.21</span> | <span style="color: #8B0000; font-weight: bold;">+4.18</span> | **123.5** | <span style="color: #FF6347; font-weight: bold;">133.0</span> | <span style="color: #FF4500; font-weight: bold;">122.0</span> |
+| **2024/05** | **14.7** | <span style="color: #8B0000; font-weight: bold;">+2.21</span> | <span style="color: #8B0000; font-weight: bold;">+4.18</span> | **123.5** | <span style="color: #FF6347; font-weight: bold;">133.0</span> | <span style="color: #FF6347; font-weight: bold;">122.0</span> |
 | **2024/04** | **14.32** | <span style="color: #8B0000; font-weight: bold;">+2.99</span> | <span style="color: #8B0000; font-weight: bold;">+4.7</span> | **128.5** | <span style="color: #FF4500; font-weight: bold;">130.0</span> | <span style="color: #FF4500; font-weight: bold;">121.5</span> |
 | **2024/03** | **14.46** | <span style="color: #8B0000; font-weight: bold;">+5.94</span> | <span style="color: #8B0000; font-weight: bold;">+5.28</span> | **122** | <span style="color: #FF4500; font-weight: bold;">125.5</span> | <span style="color: #FF4500; font-weight: bold;">117.5</span> |
 | **2024/02** | **13.95** | <span style="color: #002818; font-weight: bold;">-0.46</span> | <span style="color: #8B0000; font-weight: bold;">+4.95</span> | **118.5** | <span style="color: #DC143C; font-weight: bold;">118.5</span> | <span style="color: #FF4500; font-weight: bold;">116.0</span> |
@@ -209,7 +209,7 @@ description: 月營收表 中保科 (9917) - 自動產生
 | **2016/04** | **11.07** | <span style="color: #8B0000; font-weight: bold;">+1.54</span> | <span style="color: #002818; font-weight: bold;">-1.46</span> | **90.8** | <span style="color: #8B0000; font-weight: bold;">93.0</span> | <span style="color: #8B0000; font-weight: bold;">90.7</span> |
 | **2016/03** | **10.94** | <span style="color: #8B0000; font-weight: bold;">+4.64</span> | <span style="color: #002818; font-weight: bold;">-2.46</span> | **93** | <span style="color: #8B0000; font-weight: bold;">93.5</span> | <span style="color: #B22222; font-weight: bold;">91.5</span> |
 | **2016/02** | **10.03** | <span style="color: #002818; font-weight: bold;">-4.24</span> | <span style="color: #002818; font-weight: bold;">-5.77</span> | **92.5** | <span style="color: #8B0000; font-weight: bold;">96.5</span> | <span style="color: #B22222; font-weight: bold;">92.1</span> |
-| **2016/01** | **11.13** | <span style="color: #002818; font-weight: bold;">-7.11</span> | <span style="color: #002818; font-weight: bold;">-7.11</span> | **93** | <span style="color: #B22222; font-weight: bold;">97.0</span> | <span style="color: #B22222; font-weight: bold;">91.7</span> |
+| **2016/01** | **11.13** | <span style="color: #002818; font-weight: bold;">-7.11</span> | <span style="color: #002818; font-weight: bold;">-7.11</span> | **93** | <span style="color: #8B0000; font-weight: bold;">97.0</span> | <span style="color: #B22222; font-weight: bold;">91.7</span> |
 | **2015/12** | **11.87** | <span style="color: #002818; font-weight: bold;">-2.32</span> | <span style="color: #8B0000; font-weight: bold;">+1.65</span> | **97.5** | <span style="color: #B22222; font-weight: bold;">97.5</span> | <span style="color: #8B0000; font-weight: bold;">90.0</span> |
 | **2015/11** | **11.12** | <span style="color: #002818; font-weight: bold;">-4.02</span> | <span style="color: #8B0000; font-weight: bold;">+2.06</span> | **95.8** | <span style="color: #B22222; font-weight: bold;">101.0</span> | <span style="color: #B22222; font-weight: bold;">95.3</span> |
 | **2015/10** | **10.96** | <span style="color: #8B0000; font-weight: bold;">+1.44</span> | <span style="color: #8B0000; font-weight: bold;">+2.72</span> | **97.7** | <span style="color: #B22222; font-weight: bold;">97.7</span> | <span style="color: #B22222; font-weight: bold;">92.2</span> |
@@ -219,7 +219,7 @@ description: 月營收表 中保科 (9917) - 自動產生
 | **2015/06** | **11.2** | <span style="color: #8B0000; font-weight: bold;">+6.42</span> | <span style="color: #8B0000; font-weight: bold;">+4.18</span> | **92.8** | <span style="color: #8B0000; font-weight: bold;">96.3</span> | <span style="color: #8B0000; font-weight: bold;">90.3</span> |
 | **2015/05** | **10.94** | <span style="color: #8B0000; font-weight: bold;">+0.56</span> | <span style="color: #8B0000; font-weight: bold;">+3.73</span> | **92** | <span style="color: #8B0000; font-weight: bold;">94.3</span> | <span style="color: #8B0000; font-weight: bold;">87.0</span> |
 | **2015/04** | **10.9** | <span style="color: #8B0000; font-weight: bold;">+4.21</span> | <span style="color: #8B0000; font-weight: bold;">+4.55</span> | **92.2** | <span style="color: #8B0000; font-weight: bold;">94.5</span> | <span style="color: #8B0000; font-weight: bold;">84.3</span> |
-| **2015/03** | **10.45** | <span style="color: #002818; font-weight: bold;">-1.52</span> | <span style="color: #8B0000; font-weight: bold;">+4.67</span> | **84.5** | <span style="color: #8B0000; font-weight: bold;">85.5</span> | <span style="color: #8B0000; font-weight: bold;">83.5</span> |
+| **2015/03** | **10.45** | <span style="color: #002818; font-weight: bold;">-1.52</span> | <span style="color: #8B0000; font-weight: bold;">+4.67</span> | **84.5** | <span style="color: #002818; font-weight: bold;">85.5</span> | <span style="color: #8B0000; font-weight: bold;">83.5</span> |
 | **2015/02** | **10.47** | <span style="color: #8B0000; font-weight: bold;">+5.43</span> | <span style="color: #8B0000; font-weight: bold;">+7.83</span> | **83.7** | <span style="color: #002818; font-weight: bold;">84.2</span> | <span style="color: #8B0000; font-weight: bold;">81.6</span> |
 | **2015/01** | **11.98** | <span style="color: #B22222; font-weight: bold;">+10</span> | <span style="color: #B22222; font-weight: bold;">+10</span> | **82** | <span style="color: #002818; font-weight: bold;">83.2</span> | <span style="color: #8B0000; font-weight: bold;">81.5</span> |
 | **2014/12** | **12.15** | <span style="color: #8B0000; font-weight: bold;">+7.31</span> | <span style="color: #8B0000; font-weight: bold;">+3.64</span> | **83** | <span style="color: #002818; font-weight: bold;">83.5</span> | <span style="color: #002818; font-weight: bold;">80.0</span> |
@@ -281,7 +281,7 @@ description: 月營收表 中保科 (9917) - 自動產生
 | **2010/04** | **-** | N/A | N/A | **51** | <span style="color: #006400; font-weight: bold;">53.0</span> | <span style="color: #006400; font-weight: bold;">50.3</span> |
 | **2010/03** | **-** | N/A | N/A | **50.8** | <span style="color: #006400; font-weight: bold;">51.4</span> | <span style="color: #006400; font-weight: bold;">50.0</span> |
 | **2010/02** | **-** | N/A | N/A | **50.5** | <span style="color: #006400; font-weight: bold;">52.7</span> | <span style="color: #006400; font-weight: bold;">49.7</span> |
-| **2010/01** | **-** | N/A | N/A | **51.5** | <span style="color: #004225; font-weight: bold;">59.5</span> | <span style="color: #006400; font-weight: bold;">50.1</span> |
+| **2010/01** | **-** | N/A | N/A | **51.5** | <span style="color: #006400; font-weight: bold;">59.5</span> | <span style="color: #006400; font-weight: bold;">50.1</span> |
 | **2009/12** | **-** | N/A | N/A | **53.8** | <span style="color: #006400; font-weight: bold;">54.5</span> | <span style="color: #006400; font-weight: bold;">46.6</span> |
 | **2009/11** | **-** | N/A | N/A | **46.6** | <span style="color: #006400; font-weight: bold;">51.3</span> | <span style="color: #006400; font-weight: bold;">46.3</span> |
 | **2009/10** | **-** | N/A | N/A | **50.1** | <span style="color: #006400; font-weight: bold;">51.3</span> | <span style="color: #006400; font-weight: bold;">49.4</span> |
@@ -413,7 +413,7 @@ description: 月營收表 中保科 (9917) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

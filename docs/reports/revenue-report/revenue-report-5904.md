@@ -25,7 +25,7 @@ description: 月營收表 寶雅 (5904) - 自動產生
     **:building_construction: 公司名稱**: 寶雅  
     **:identification_card: 股票代號**: 5904  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 寶雅 (5904) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **63.14** | **299.83** | **500.25** |
-| **P/E倍數** | **57.12** | **264.89** | **444.21** |
+| **EPS(元)** | **64.71** | **301.42** | **500.46** |
+| **P/E倍數** | **58.37** | **266.23** | **444.38** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 寶雅 歷史平均獲利能力 (σup=200.42, σlo=236.69)
-    - **P/Ebase**: 寶雅 歷史平均估值水準 (σup=179.32, σlo=207.77)
+    - **EPSbase**: 寶雅 歷史平均獲利能力 (σup=199.04, σlo=236.71)
+    - **P/Ebase**: 寶雅 歷史平均估值水準 (σup=178.15, σlo=207.86)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 寶雅 (5904) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **22.86** | <span style="color: #8B0000; font-weight: bold;">+5.03</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **69.2** | N/A | N/A |
-| **2026/10** | **24.58** | <span style="color: #B22222; font-weight: bold;">+14.4</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **72.5** | <span style="color: #004225; font-weight: bold;">73.0</span> | <span style="color: #004225; font-weight: bold;">68.2</span> |
+| **2026/11** | **22.86** | <span style="color: #8B0000; font-weight: bold;">+5.03</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **69.2** | <span style="color: #004225; font-weight: bold;">77.8</span> | <span style="color: #004225; font-weight: bold;">60.8</span> |
+| **2026/10** | **24.58** | <span style="color: #B22222; font-weight: bold;">+14.4</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **72.5** | <span style="color: #004225; font-weight: bold;">75.3</span> | <span style="color: #004225; font-weight: bold;">68.2</span> |
 | **2026/09** | **24.22** | <span style="color: #B22222; font-weight: bold;">+15.7</span> | <span style="color: #B22222; font-weight: bold;">+14.1</span> | **69.7** | <span style="color: #004225; font-weight: bold;">75.0</span> | <span style="color: #004225; font-weight: bold;">68.6</span> |
 | **2026/08** | **24.65** | <span style="color: #B22222; font-weight: bold;">+10.3</span> | <span style="color: #B22222; font-weight: bold;">+13.9</span> | **75** | <span style="color: #004225; font-weight: bold;">92.3</span> | <span style="color: #004225; font-weight: bold;">73.2</span> |
 | **2026/07** | **24.72** | <span style="color: #B22222; font-weight: bold;">+19.2</span> | <span style="color: #B22222; font-weight: bold;">+14.5</span> | **720** | <span style="color: #FF6347; font-weight: bold;">767.0</span> | <span style="color: #FF4500; font-weight: bold;">601.0</span> |
@@ -184,7 +184,7 @@ description: 月營收表 寶雅 (5904) - 自動產生
 | **2018/05** | **11.87** | <span style="color: #8B0000; font-weight: bold;">+9.65</span> | <span style="color: #8B0000; font-weight: bold;">+6.1</span> | **318** | <span style="color: #8B0000; font-weight: bold;">360.0</span> | <span style="color: #8B0000; font-weight: bold;">305.5</span> |
 | **2018/04** | **11.15** | <span style="color: #8B0000; font-weight: bold;">+6.07</span> | <span style="color: #8B0000; font-weight: bold;">+5.21</span> | **329** | <span style="color: #8B0000; font-weight: bold;">367.5</span> | <span style="color: #8B0000; font-weight: bold;">291.0</span> |
 | **2018/03** | **10.7** | <span style="color: #B22222; font-weight: bold;">+11.2</span> | <span style="color: #8B0000; font-weight: bold;">+4.93</span> | **363.5** | <span style="color: #8B0000; font-weight: bold;">380.0</span> | <span style="color: #B22222; font-weight: bold;">363.0</span> |
-| **2018/02** | **12.29** | <span style="color: #B22222; font-weight: bold;">+15.4</span> | <span style="color: #8B0000; font-weight: bold;">+2.26</span> | **377.5** | <span style="color: #8B0000; font-weight: bold;">382.5</span> | <span style="color: #B22222; font-weight: bold;">355.0</span> |
+| **2018/02** | **12.29** | <span style="color: #B22222; font-weight: bold;">+15.4</span> | <span style="color: #8B0000; font-weight: bold;">+2.26</span> | **377.5** | <span style="color: #8B0000; font-weight: bold;">382.5</span> | <span style="color: #8B0000; font-weight: bold;">355.0</span> |
 | **2018/01** | **11** | <span style="color: #002818; font-weight: bold;">-9.26</span> | <span style="color: #002818; font-weight: bold;">-9.26</span> | **373.5** | <span style="color: #8B0000; font-weight: bold;">382.0</span> | <span style="color: #B22222; font-weight: bold;">363.0</span> |
 | **2017/12** | **12.26** | <span style="color: #8B0000; font-weight: bold;">+6.35</span> | <span style="color: #8B0000; font-weight: bold;">+6.74</span> | **372.5** | <span style="color: #8B0000; font-weight: bold;">379.5</span> | <span style="color: #B22222; font-weight: bold;">363.0</span> |
 | **2017/11** | **10.08** | <span style="color: #8B0000; font-weight: bold;">+6.16</span> | <span style="color: #8B0000; font-weight: bold;">+6.78</span> | **372** | <span style="color: #8B0000; font-weight: bold;">390.0</span> | <span style="color: #B22222; font-weight: bold;">361.5</span> |
@@ -250,7 +250,7 @@ description: 月營收表 寶雅 (5904) - 自動產生
 | **2012/11** | **5.1** | <span style="color: #8B0000; font-weight: bold;">+4.12</span> | <span style="color: #8B0000; font-weight: bold;">+6.19</span> | **73** | <span style="color: #004225; font-weight: bold;">73.0</span> | <span style="color: #004225; font-weight: bold;">66.5</span> |
 | **2012/10** | **5.59** | <span style="color: #8B0000; font-weight: bold;">+3.09</span> | <span style="color: #8B0000; font-weight: bold;">+6.38</span> | **68.6** | <span style="color: #004225; font-weight: bold;">72.4</span> | <span style="color: #004225; font-weight: bold;">64.9</span> |
 | **2012/09** | **6.32** | <span style="color: #B22222; font-weight: bold;">+10.4</span> | <span style="color: #8B0000; font-weight: bold;">+6.77</span> | **64.9** | <span style="color: #004225; font-weight: bold;">69.0</span> | <span style="color: #004225; font-weight: bold;">61.9</span> |
-| **2012/08** | **5.84** | <span style="color: #8B0000; font-weight: bold;">+3.1</span> | <span style="color: #8B0000; font-weight: bold;">+6.26</span> | **62.3** | <span style="color: #004225; font-weight: bold;">63.4</span> | <span style="color: #004225; font-weight: bold;">59.5</span> |
+| **2012/08** | **5.84** | <span style="color: #8B0000; font-weight: bold;">+3.1</span> | <span style="color: #8B0000; font-weight: bold;">+6.26</span> | **62.3** | <span style="color: #006400; font-weight: bold;">63.4</span> | <span style="color: #004225; font-weight: bold;">59.5</span> |
 | **2012/07** | **5.8** | <span style="color: #8B0000; font-weight: bold;">+3.14</span> | <span style="color: #8B0000; font-weight: bold;">+6.77</span> | **61.3** | <span style="color: #006400; font-weight: bold;">61.6</span> | <span style="color: #006400; font-weight: bold;">52.9</span> |
 | **2012/06** | **5.34** | <span style="color: #8B0000; font-weight: bold;">+3.85</span> | <span style="color: #8B0000; font-weight: bold;">+7.45</span> | **54.6** | <span style="color: #006400; font-weight: bold;">55.3</span> | <span style="color: #006400; font-weight: bold;">50.1</span> |
 | **2012/05** | **5.3** | <span style="color: #B22222; font-weight: bold;">+12.7</span> | <span style="color: #8B0000; font-weight: bold;">+8.21</span> | **53.6** | <span style="color: #006400; font-weight: bold;">55.5</span> | <span style="color: #006400; font-weight: bold;">49.0</span> |
@@ -413,7 +413,7 @@ description: 月營收表 寶雅 (5904) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -25,7 +25,7 @@ description: 月營收表 美利達 (9914) - 自動產生
     **:building_construction: 公司名稱**: 美利達  
     **:identification_card: 股票代號**: 9914  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 美利達 (9914) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **78.72** | **156.03** | **240.24** |
-| **P/E倍數** | **66.77** | **133.15** | **204.50** |
+| **EPS(元)** | **80.09** | **156.82** | **240.39** |
+| **P/E倍數** | **68.12** | **133.79** | **204.92** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 美利達 歷史平均獲利能力 (σup=84.21, σlo=77.31)
-    - **P/Ebase**: 美利達 歷史平均估值水準 (σup=71.35, σlo=66.38)
+    - **EPSbase**: 美利達 歷史平均獲利能力 (σup=83.58, σlo=76.73)
+    - **P/Ebase**: 美利達 歷史平均估值水準 (σup=71.13, σlo=65.67)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 美利達 (9914) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **13.58** | <span style="color: #004225; font-weight: bold;">-18</span> | <span style="color: #004225; font-weight: bold;">-15.8</span> | **56.9** | N/A | N/A |
-| **2026/10** | **13.38** | <span style="color: #006400; font-weight: bold;">-20.1</span> | <span style="color: #004225; font-weight: bold;">-15.7</span> | **61.6** | <span style="color: #006400; font-weight: bold;">68.9</span> | <span style="color: #006400; font-weight: bold;">65.9</span> |
+| **2026/11** | **13.58** | <span style="color: #004225; font-weight: bold;">-18</span> | <span style="color: #004225; font-weight: bold;">-15.8</span> | **56.9** | <span style="color: #006400; font-weight: bold;">64.5</span> | <span style="color: #006400; font-weight: bold;">54.6</span> |
+| **2026/10** | **13.38** | <span style="color: #006400; font-weight: bold;">-20.1</span> | <span style="color: #004225; font-weight: bold;">-15.7</span> | **61.6** | <span style="color: #006400; font-weight: bold;">70.5</span> | <span style="color: #006400; font-weight: bold;">61.3</span> |
 | **2026/09** | **16.9** | <span style="color: #006400; font-weight: bold;">-25.5</span> | <span style="color: #004225; font-weight: bold;">-15.3</span> | **68.3** | <span style="color: #004225; font-weight: bold;">83.0</span> | <span style="color: #006400; font-weight: bold;">65.9</span> |
 | **2026/08** | **19.59** | <span style="color: #006400; font-weight: bold;">-20.7</span> | <span style="color: #004225; font-weight: bold;">-14.2</span> | **81.9** | <span style="color: #004225; font-weight: bold;">96.8</span> | <span style="color: #004225; font-weight: bold;">75.3</span> |
 | **2026/07** | **24.57** | <span style="color: #002818; font-weight: bold;">-1.07</span> | <span style="color: #004225; font-weight: bold;">-13.2</span> | **76.8** | <span style="color: #004225; font-weight: bold;">88.0</span> | <span style="color: #004225; font-weight: bold;">72.8</span> |
@@ -93,7 +93,7 @@ description: 月營收表 美利達 (9914) - 自動產生
 | **2025/12** | **15.97** | <span style="color: #004225; font-weight: bold;">-11.2</span> | <span style="color: #002818; font-weight: bold;">-9.82</span> | **82.7** | <span style="color: #004225; font-weight: bold;">94.9</span> | <span style="color: #004225; font-weight: bold;">81.4</span> |
 | **2025/11** | **16.57** | <span style="color: #004225; font-weight: bold;">-16.3</span> | <span style="color: #002818; font-weight: bold;">-9.73</span> | **92.5** | <span style="color: #004225; font-weight: bold;">103.5</span> | <span style="color: #004225; font-weight: bold;">87.0</span> |
 | **2025/10** | **16.75** | <span style="color: #004225; font-weight: bold;">-16.1</span> | <span style="color: #002818; font-weight: bold;">-9.23</span> | **100** | <span style="color: #004225; font-weight: bold;">110.0</span> | <span style="color: #004225; font-weight: bold;">95.6</span> |
-| **2025/09** | **22.69** | <span style="color: #004225; font-weight: bold;">-11.2</span> | <span style="color: #002818; font-weight: bold;">-8.66</span> | **101.5** | <span style="color: #004225; font-weight: bold;">117.0</span> | <span style="color: #002818; font-weight: bold;">100.0</span> |
+| **2025/09** | **22.69** | <span style="color: #004225; font-weight: bold;">-11.2</span> | <span style="color: #002818; font-weight: bold;">-8.66</span> | **101.5** | <span style="color: #004225; font-weight: bold;">117.0</span> | <span style="color: #004225; font-weight: bold;">100.0</span> |
 | **2025/08** | **24.7** | <span style="color: #004225; font-weight: bold;">-15.5</span> | <span style="color: #002818; font-weight: bold;">-8.35</span> | **113.5** | <span style="color: #002818; font-weight: bold;">120.0</span> | <span style="color: #002818; font-weight: bold;">101.5</span> |
 | **2025/07** | **24.83** | <span style="color: #006400; font-weight: bold;">-23.4</span> | <span style="color: #002818; font-weight: bold;">-7.22</span> | **116.5** | <span style="color: #002818; font-weight: bold;">121.0</span> | <span style="color: #004225; font-weight: bold;">97.3</span> |
 | **2025/06** | **25.25** | <span style="color: #006400; font-weight: bold;">-21.2</span> | <span style="color: #002818; font-weight: bold;">-3.75</span> | **103** | <span style="color: #002818; font-weight: bold;">119.0</span> | <span style="color: #004225; font-weight: bold;">95.4</span> |
@@ -169,7 +169,7 @@ description: 月營收表 美利達 (9914) - 自動產生
 | **2019/08** | **26.31** | <span style="color: #002818; font-weight: bold;">-2.14</span> | <span style="color: #8B0000; font-weight: bold;">+2.93</span> | **181.5** | <span style="color: #B22222; font-weight: bold;">199.0</span> | <span style="color: #B22222; font-weight: bold;">170.5</span> |
 | **2019/07** | **28.29** | <span style="color: #B22222; font-weight: bold;">+13.7</span> | <span style="color: #8B0000; font-weight: bold;">+3.82</span> | **195** | <span style="color: #B22222; font-weight: bold;">203.0</span> | <span style="color: #B22222; font-weight: bold;">178.0</span> |
 | **2019/06** | **25.34** | <span style="color: #8B0000; font-weight: bold;">+7.57</span> | <span style="color: #8B0000; font-weight: bold;">+1.9</span> | **183.5** | <span style="color: #8B0000; font-weight: bold;">195.0</span> | <span style="color: #B22222; font-weight: bold;">169.5</span> |
-| **2019/05** | **23.94** | <span style="color: #004225; font-weight: bold;">-15.1</span> | <span style="color: #8B0000; font-weight: bold;">+0.63</span> | **172** | <span style="color: #8B0000; font-weight: bold;">196.5</span> | <span style="color: #B22222; font-weight: bold;">169.0</span> |
+| **2019/05** | **23.94** | <span style="color: #004225; font-weight: bold;">-15.1</span> | <span style="color: #8B0000; font-weight: bold;">+0.63</span> | **172** | <span style="color: #8B0000; font-weight: bold;">196.5</span> | <span style="color: #8B0000; font-weight: bold;">169.0</span> |
 | **2019/04** | **25.8** | <span style="color: #FF4500; font-weight: bold;">+35.8</span> | <span style="color: #8B0000; font-weight: bold;">+6.43</span> | **180** | <span style="color: #8B0000; font-weight: bold;">182.0</span> | <span style="color: #8B0000; font-weight: bold;">158.0</span> |
 | **2019/03** | **18.3** | <span style="color: #006400; font-weight: bold;">-21.2</span> | <span style="color: #002818; font-weight: bold;">-3.24</span> | **172** | <span style="color: #8B0000; font-weight: bold;">181.5</span> | <span style="color: #8B0000; font-weight: bold;">158.0</span> |
 | **2019/02** | **17.31** | <span style="color: #B22222; font-weight: bold;">+11.1</span> | <span style="color: #8B0000; font-weight: bold;">+8.87</span> | **161** | <span style="color: #8B0000; font-weight: bold;">165.0</span> | <span style="color: #8B0000; font-weight: bold;">143.0</span> |
@@ -242,9 +242,9 @@ description: 月營收表 美利達 (9914) - 自動產生
 | **2013/07** | **28.61** | <span style="color: #B22222; font-weight: bold;">+15.5</span> | <span style="color: #B22222; font-weight: bold;">+11.8</span> | **200** | <span style="color: #B22222; font-weight: bold;">220.0</span> | <span style="color: #B22222; font-weight: bold;">177.5</span> |
 | **2013/06** | **20.65** | <span style="color: #002818; font-weight: bold;">-0.6</span> | <span style="color: #B22222; font-weight: bold;">+10.9</span> | **178** | <span style="color: #8B0000; font-weight: bold;">195.0</span> | <span style="color: #8B0000; font-weight: bold;">155.5</span> |
 | **2013/05** | **19.35** | <span style="color: #8B0000; font-weight: bold;">+5.52</span> | <span style="color: #B22222; font-weight: bold;">+13.9</span> | **192** | <span style="color: #B22222; font-weight: bold;">199.5</span> | <span style="color: #B22222; font-weight: bold;">180.0</span> |
-| **2013/04** | **17.56** | <span style="color: #DC143C; font-weight: bold;">+28.5</span> | <span style="color: #B22222; font-weight: bold;">+16.5</span> | **180** | <span style="color: #8B0000; font-weight: bold;">189.0</span> | <span style="color: #B22222; font-weight: bold;">169.0</span> |
+| **2013/04** | **17.56** | <span style="color: #DC143C; font-weight: bold;">+28.5</span> | <span style="color: #B22222; font-weight: bold;">+16.5</span> | **180** | <span style="color: #8B0000; font-weight: bold;">189.0</span> | <span style="color: #8B0000; font-weight: bold;">169.0</span> |
 | **2013/03** | **19.37** | <span style="color: #B22222; font-weight: bold;">+12.3</span> | <span style="color: #B22222; font-weight: bold;">+12.9</span> | **175.5** | <span style="color: #8B0000; font-weight: bold;">182.5</span> | <span style="color: #8B0000; font-weight: bold;">145.0</span> |
-| **2013/02** | **13.78** | <span style="color: #006400; font-weight: bold;">-22.2</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **144.5** | <span style="color: #002818; font-weight: bold;">149.5</span> | <span style="color: #8B0000; font-weight: bold;">133.5</span> |
+| **2013/02** | **13.78** | <span style="color: #006400; font-weight: bold;">-22.2</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **144.5** | <span style="color: #002818; font-weight: bold;">149.5</span> | <span style="color: #002818; font-weight: bold;">133.5</span> |
 | **2013/01** | **19.64** | <span style="color: #FF7F7F; font-weight: bold;">+66.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+66.8</span> | **135** | <span style="color: #002818; font-weight: bold;">135.0</span> | <span style="color: #002818; font-weight: bold;">122.0</span> |
 | **2012/12** | **15.82** | <span style="color: #002818; font-weight: bold;">-9.7</span> | <span style="color: #8B0000; font-weight: bold;">+9.23</span> | **130** | <span style="color: #002818; font-weight: bold;">136.0</span> | <span style="color: #002818; font-weight: bold;">120.0</span> |
 | **2012/11** | **17.56** | <span style="color: #DC143C; font-weight: bold;">+25.1</span> | <span style="color: #B22222; font-weight: bold;">+11.8</span> | **118.5** | <span style="color: #002818; font-weight: bold;">122.0</span> | <span style="color: #002818; font-weight: bold;">108.0</span> |
@@ -253,7 +253,7 @@ description: 月營收表 美利達 (9914) - 自動產生
 | **2012/08** | **18.21** | <span style="color: #DC143C; font-weight: bold;">+27.6</span> | <span style="color: #8B0000; font-weight: bold;">+8.78</span> | **99.6** | <span style="color: #002818; font-weight: bold;">133.5</span> | <span style="color: #004225; font-weight: bold;">99.1</span> |
 | **2012/07** | **15.59** | <span style="color: #FF4500; font-weight: bold;">+37</span> | <span style="color: #8B0000; font-weight: bold;">+4.9</span> | **130** | <span style="color: #002818; font-weight: bold;">130.5</span> | <span style="color: #002818; font-weight: bold;">108.0</span> |
 | **2012/06** | **12.49** | <span style="color: #FF4500; font-weight: bold;">+32.1</span> | <span style="color: #002818; font-weight: bold;">-1.39</span> | **108** | <span style="color: #004225; font-weight: bold;">113.0</span> | <span style="color: #004225; font-weight: bold;">99.8</span> |
-| **2012/05** | **9.72** | <span style="color: #DC143C; font-weight: bold;">+29.5</span> | <span style="color: #002818; font-weight: bold;">-7.93</span> | **108** | <span style="color: #002818; font-weight: bold;">118.0</span> | <span style="color: #004225; font-weight: bold;">98.7</span> |
+| **2012/05** | **9.72** | <span style="color: #DC143C; font-weight: bold;">+29.5</span> | <span style="color: #002818; font-weight: bold;">-7.93</span> | **108** | <span style="color: #004225; font-weight: bold;">118.0</span> | <span style="color: #004225; font-weight: bold;">98.7</span> |
 | **2012/04** | **4.62** | <span style="color: #006400; font-weight: bold;">-26</span> | <span style="color: #004225; font-weight: bold;">-14.8</span> | **110** | <span style="color: #004225; font-weight: bold;">110.0</span> | <span style="color: #004225; font-weight: bold;">89.4</span> |
 | **2012/03** | **8.7** | <span style="color: #228B22; font-weight: bold;">-33.5</span> | <span style="color: #004225; font-weight: bold;">-12.8</span> | **94.8** | <span style="color: #004225; font-weight: bold;">99.8</span> | <span style="color: #004225; font-weight: bold;">84.0</span> |
 | **2012/02** | **13.56** | <span style="color: #FF6347; font-weight: bold;">+48.9</span> | <span style="color: #002818; font-weight: bold;">-0.24</span> | **83.3** | <span style="color: #004225; font-weight: bold;">84.3</span> | <span style="color: #004225; font-weight: bold;">70.2</span> |
@@ -299,7 +299,7 @@ description: 月營收表 美利達 (9914) - 自動產生
 | **2008/10** | **13.13** | <span style="color: #B22222; font-weight: bold;">+19.3</span> | <span style="color: #B22222; font-weight: bold;">+18.1</span> | **46** | <span style="color: #006400; font-weight: bold;">53.0</span> | <span style="color: #006400; font-weight: bold;">38.6</span> |
 | **2008/09** | **12.29** | <span style="color: #FF4500; font-weight: bold;">+31.5</span> | <span style="color: #B22222; font-weight: bold;">+17.9</span> | **51.2** | <span style="color: #006400; font-weight: bold;">69.2</span> | <span style="color: #006400; font-weight: bold;">46.5</span> |
 | **2008/08** | **12.78** | <span style="color: #DC143C; font-weight: bold;">+21.3</span> | <span style="color: #B22222; font-weight: bold;">+15.7</span> | **69** | <span style="color: #006400; font-weight: bold;">75.0</span> | <span style="color: #006400; font-weight: bold;">65.0</span> |
-| **2008/07** | **10.33** | <span style="color: #FF4500; font-weight: bold;">+36.8</span> | <span style="color: #B22222; font-weight: bold;">+14.5</span> | **73.7** | <span style="color: #006400; font-weight: bold;">78.1</span> | <span style="color: #004225; font-weight: bold;">67.8</span> |
+| **2008/07** | **10.33** | <span style="color: #FF4500; font-weight: bold;">+36.8</span> | <span style="color: #B22222; font-weight: bold;">+14.5</span> | **73.7** | <span style="color: #006400; font-weight: bold;">78.1</span> | <span style="color: #006400; font-weight: bold;">67.8</span> |
 | **2008/06** | **8.45** | <span style="color: #FF6347; font-weight: bold;">+48.4</span> | <span style="color: #B22222; font-weight: bold;">+10.3</span> | **69** | <span style="color: #006400; font-weight: bold;">74.5</span> | <span style="color: #006400; font-weight: bold;">65.0</span> |
 | **2008/05** | **5.52** | <span style="color: #B22222; font-weight: bold;">+13.5</span> | <span style="color: #8B0000; font-weight: bold;">+4</span> | **69.5** | <span style="color: #006400; font-weight: bold;">75.9</span> | <span style="color: #006400; font-weight: bold;">60.1</span> |
 | **2008/04** | **6.61** | <span style="color: #002818; font-weight: bold;">-8.02</span> | <span style="color: #8B0000; font-weight: bold;">+2.45</span> | **61.2** | <span style="color: #006400; font-weight: bold;">65.0</span> | <span style="color: #006400; font-weight: bold;">60.0</span> |
@@ -316,7 +316,7 @@ description: 月營收表 美利達 (9914) - 自動產生
 | **2007/05** | **4.86** | <span style="color: #FF7F7F; font-weight: bold;">+51.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+64.4</span> | **47.8** | <span style="color: #006400; font-weight: bold;">49.5</span> | <span style="color: #006400; font-weight: bold;">45.2</span> |
 | **2007/04** | **7.19** | <span style="color: #FF7F7F; font-weight: bold;">+144.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+66.8</span> | **49.4** | <span style="color: #006400; font-weight: bold;">50.4</span> | <span style="color: #006400; font-weight: bold;">38.35</span> |
 | **2007/03** | **9.18** | <span style="color: #FF7F7F; font-weight: bold;">+72.1</span> | <span style="color: #FF7F7F; font-weight: bold;">+51.4</span> | **38.3** | <span style="color: #228B22; font-weight: bold;">39.95</span> | <span style="color: #228B22; font-weight: bold;">32.5</span> |
-| **2007/02** | **6.19** | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | <span style="color: #FF4500; font-weight: bold;">+39.8</span> | **36.05** | <span style="color: #228B22; font-weight: bold;">37.5</span> | <span style="color: #006400; font-weight: bold;">34.7</span> |
+| **2007/02** | **6.19** | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | <span style="color: #FF4500; font-weight: bold;">+39.8</span> | **36.05** | <span style="color: #228B22; font-weight: bold;">37.5</span> | <span style="color: #228B22; font-weight: bold;">34.7</span> |
 | **2007/01** | **7.11** | <span style="color: #FF7F7F; font-weight: bold;">+51.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+51.2</span> | **35.45** | <span style="color: #228B22; font-weight: bold;">38.9</span> | <span style="color: #228B22; font-weight: bold;">32.55</span> |
 
 </div>
@@ -413,7 +413,7 @@ description: 月營收表 美利達 (9914) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

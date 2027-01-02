@@ -25,7 +25,7 @@ description: 月營收表 合晶 (6182) - 自動產生
     **:building_construction: 公司名稱**: 合晶  
     **:identification_card: 股票代號**: 6182  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 合晶 (6182) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **26.43** | **51.10** | **121.85** |
-| **P/E倍數** | **20.04** | **39.61** | **82.72** |
+| **EPS(元)** | **26.44** | **51.17** | **122.50** |
+| **P/E倍數** | **19.94** | **39.37** | **82.04** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 合晶 歷史平均獲利能力 (σup=70.74, σlo=24.67)
-    - **P/Ebase**: 合晶 歷史平均估值水準 (σup=43.11, σlo=19.57)
+    - **EPSbase**: 合晶 歷史平均獲利能力 (σup=71.33, σlo=24.73)
+    - **P/Ebase**: 合晶 歷史平均估值水準 (σup=42.67, σlo=19.44)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,10 +79,10 @@ description: 月營收表 合晶 (6182) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **10.56** | <span style="color: #DC143C; font-weight: bold;">+29.3</span> | <span style="color: #B22222; font-weight: bold;">+14.3</span> | **69** | N/A | N/A |
-| **2026/10** | **10.36** | <span style="color: #DC143C; font-weight: bold;">+20.2</span> | <span style="color: #B22222; font-weight: bold;">+12.8</span> | **93.9** | <span style="color: #DC143C; font-weight: bold;">140.0</span> | <span style="color: #FF4500; font-weight: bold;">123.0</span> |
+| **2026/11** | **10.56** | <span style="color: #DC143C; font-weight: bold;">+29.3</span> | <span style="color: #B22222; font-weight: bold;">+14.3</span> | **69** | <span style="color: #B22222; font-weight: bold;">95.8</span> | <span style="color: #8B0000; font-weight: bold;">52.4</span> |
+| **2026/10** | **10.36** | <span style="color: #DC143C; font-weight: bold;">+20.2</span> | <span style="color: #B22222; font-weight: bold;">+12.8</span> | **93.9** | <span style="color: #DC143C; font-weight: bold;">140.0</span> | <span style="color: #DC143C; font-weight: bold;">92.4</span> |
 | **2026/09** | **10.11** | <span style="color: #B22222; font-weight: bold;">+13.5</span> | <span style="color: #B22222; font-weight: bold;">+12</span> | **133** | <span style="color: #DC143C; font-weight: bold;">133.0</span> | <span style="color: #DC143C; font-weight: bold;">100.0</span> |
-| **2026/08** | **10.04** | <span style="color: #DC143C; font-weight: bold;">+20</span> | <span style="color: #B22222; font-weight: bold;">+11.7</span> | **105.5** | <span style="color: #DC143C; font-weight: bold;">131.0</span> | <span style="color: #B22222; font-weight: bold;">82.1</span> |
+| **2026/08** | **10.04** | <span style="color: #DC143C; font-weight: bold;">+20</span> | <span style="color: #B22222; font-weight: bold;">+11.7</span> | **105.5** | <span style="color: #DC143C; font-weight: bold;">131.0</span> | <span style="color: #DC143C; font-weight: bold;">82.1</span> |
 | **2026/07** | **9.94** | <span style="color: #B22222; font-weight: bold;">+18.9</span> | <span style="color: #B22222; font-weight: bold;">+10.5</span> | **89** | <span style="color: #FF6347; font-weight: bold;">194.5</span> | <span style="color: #DC143C; font-weight: bold;">84.0</span> |
 | **2026/06** | **9.66** | <span style="color: #B22222; font-weight: bold;">+14.1</span> | <span style="color: #8B0000; font-weight: bold;">+9.04</span> | **123** | <span style="color: #DC143C; font-weight: bold;">134.5</span> | <span style="color: #B22222; font-weight: bold;">71.7</span> |
 | **2026/05** | **8.89** | <span style="color: #B22222; font-weight: bold;">+11.9</span> | <span style="color: #8B0000; font-weight: bold;">+7.95</span> | **99.5** | <span style="color: #B22222; font-weight: bold;">99.7</span> | <span style="color: #8B0000; font-weight: bold;">40.9</span> |
@@ -173,7 +173,7 @@ description: 月營收表 合晶 (6182) - 自動產生
 | **2019/04** | **6.62** | <span style="color: #002818; font-weight: bold;">-4.8</span> | <span style="color: #8B0000; font-weight: bold;">+2.24</span> | **39.05** | <span style="color: #002818; font-weight: bold;">41.45</span> | <span style="color: #002818; font-weight: bold;">37.1</span> |
 | **2019/03** | **7.46** | <span style="color: #8B0000; font-weight: bold;">+1.18</span> | <span style="color: #8B0000; font-weight: bold;">+4.62</span> | **36.9** | <span style="color: #002818; font-weight: bold;">40.2</span> | <span style="color: #002818; font-weight: bold;">36.05</span> |
 | **2019/02** | **6.9** | <span style="color: #8B0000; font-weight: bold;">+6.29</span> | <span style="color: #8B0000; font-weight: bold;">+6.54</span> | **39.5** | <span style="color: #002818; font-weight: bold;">41.25</span> | <span style="color: #002818; font-weight: bold;">33.85</span> |
-| **2019/01** | **7.13** | <span style="color: #8B0000; font-weight: bold;">+6.8</span> | <span style="color: #8B0000; font-weight: bold;">+6.8</span> | **33.4** | <span style="color: #004225; font-weight: bold;">35.1</span> | <span style="color: #004225; font-weight: bold;">29.75</span> |
+| **2019/01** | **7.13** | <span style="color: #8B0000; font-weight: bold;">+6.8</span> | <span style="color: #8B0000; font-weight: bold;">+6.8</span> | **33.4** | <span style="color: #004225; font-weight: bold;">35.1</span> | <span style="color: #002818; font-weight: bold;">29.75</span> |
 | **2018/12** | **6.92** | <span style="color: #B22222; font-weight: bold;">+17.6</span> | <span style="color: #FF6347; font-weight: bold;">+44</span> | **33.5** | <span style="color: #002818; font-weight: bold;">46.0</span> | <span style="color: #002818; font-weight: bold;">32.5</span> |
 | **2018/11** | **7.79** | <span style="color: #FF6347; font-weight: bold;">+43.3</span> | <span style="color: #FF6347; font-weight: bold;">+46.7</span> | **43.2** | <span style="color: #002818; font-weight: bold;">43.4</span> | <span style="color: #002818; font-weight: bold;">31.65</span> |
 | **2018/10** | **8.83** | <span style="color: #FF7F7F; font-weight: bold;">+61.7</span> | <span style="color: #FF6347; font-weight: bold;">+47.1</span> | **31.4** | <span style="color: #002818; font-weight: bold;">43.85</span> | <span style="color: #004225; font-weight: bold;">25.9</span> |
@@ -184,7 +184,7 @@ description: 月營收表 合晶 (6182) - 自動產生
 | **2018/05** | **7.53** | <span style="color: #FF6347; font-weight: bold;">+43.7</span> | <span style="color: #FF4500; font-weight: bold;">+39.7</span> | **69.9** | <span style="color: #8B0000; font-weight: bold;">74.4</span> | <span style="color: #8B0000; font-weight: bold;">46.95</span> |
 | **2018/04** | **6.95** | <span style="color: #FF4500; font-weight: bold;">+38.4</span> | <span style="color: #FF4500; font-weight: bold;">+38.6</span> | **46.8** | <span style="color: #8B0000; font-weight: bold;">51.3</span> | <span style="color: #8B0000; font-weight: bold;">43.05</span> |
 | **2018/03** | **7.37** | <span style="color: #FF4500; font-weight: bold;">+36.6</span> | <span style="color: #FF4500; font-weight: bold;">+38.7</span> | **44** | <span style="color: #002818; font-weight: bold;">49.25</span> | <span style="color: #8B0000; font-weight: bold;">41.4</span> |
-| **2018/02** | **6.49** | <span style="color: #FF6347; font-weight: bold;">+40.3</span> | <span style="color: #FF4500; font-weight: bold;">+39.8</span> | **45.3** | <span style="color: #002818; font-weight: bold;">49.4</span> | <span style="color: #002818; font-weight: bold;">39.55</span> |
+| **2018/02** | **6.49** | <span style="color: #FF6347; font-weight: bold;">+40.3</span> | <span style="color: #FF4500; font-weight: bold;">+39.8</span> | **45.3** | <span style="color: #002818; font-weight: bold;">49.4</span> | <span style="color: #8B0000; font-weight: bold;">39.55</span> |
 | **2018/01** | **6.68** | <span style="color: #FF4500; font-weight: bold;">+39.4</span> | <span style="color: #FF4500; font-weight: bold;">+39.4</span> | **48** | <span style="color: #8B0000; font-weight: bold;">55.8</span> | <span style="color: #8B0000; font-weight: bold;">42.15</span> |
 | **2017/12** | **5.89** | <span style="color: #FF6347; font-weight: bold;">+44</span> | <span style="color: #B22222; font-weight: bold;">+18.6</span> | **42.6** | <span style="color: #002818; font-weight: bold;">46.7</span> | <span style="color: #002818; font-weight: bold;">35.6</span> |
 | **2017/11** | **5.44** | <span style="color: #DC143C; font-weight: bold;">+28.5</span> | <span style="color: #B22222; font-weight: bold;">+16.6</span> | **45.8** | <span style="color: #002818; font-weight: bold;">48.6</span> | <span style="color: #002818; font-weight: bold;">34.6</span> |
@@ -413,7 +413,7 @@ description: 月營收表 合晶 (6182) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

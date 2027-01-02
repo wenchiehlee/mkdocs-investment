@@ -25,7 +25,7 @@ description: 月營收表 京元電子 (2449) - 自動產生
     **:building_construction: 公司名稱**: 京元電子  
     **:identification_card: 股票代號**: 2449  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 京元電子 (2449) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **24.23** | **51.51** | **204.18** |
-| **P/E倍數** | **20.55** | **42.43** | **154.64** |
+| **EPS(元)** | **24.39** | **53.37** | **208.15** |
+| **P/E倍數** | **20.76** | **43.35** | **156.48** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 京元電子 歷史平均獲利能力 (σup=152.67, σlo=27.28)
-    - **P/Ebase**: 京元電子 歷史平均估值水準 (σup=112.20, σlo=21.88)
+    - **EPSbase**: 京元電子 歷史平均獲利能力 (σup=154.77, σlo=28.99)
+    - **P/Ebase**: 京元電子 歷史平均估值水準 (σup=113.13, σlo=22.59)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 京元電子 (2449) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **44.7** | <span style="color: #FF4500; font-weight: bold;">+35.8</span> | <span style="color: #FF4500; font-weight: bold;">+33.8</span> | **194.5** | N/A | N/A |
-| **2026/10** | **44.26** | <span style="color: #DC143C; font-weight: bold;">+29.5</span> | <span style="color: #FF4500; font-weight: bold;">+33.5</span> | **253.5** | <span style="color: #FF4500; font-weight: bold;">310.0</span> | <span style="color: #FF6347; font-weight: bold;">284.0</span> |
+| **2026/11** | **44.7** | <span style="color: #FF4500; font-weight: bold;">+35.8</span> | <span style="color: #FF4500; font-weight: bold;">+33.8</span> | **194.5** | <span style="color: #DC143C; font-weight: bold;">263.0</span> | <span style="color: #B22222; font-weight: bold;">146.0</span> |
+| **2026/10** | **44.26** | <span style="color: #DC143C; font-weight: bold;">+29.5</span> | <span style="color: #FF4500; font-weight: bold;">+33.5</span> | **253.5** | <span style="color: #FF4500; font-weight: bold;">310.0</span> | <span style="color: #FF4500; font-weight: bold;">250.0</span> |
 | **2026/09** | **40.71** | <span style="color: #DC143C; font-weight: bold;">+24.4</span> | <span style="color: #FF4500; font-weight: bold;">+34.1</span> | **294.5** | <span style="color: #FF4500; font-weight: bold;">330.0</span> | <span style="color: #FF4500; font-weight: bold;">253.0</span> |
 | **2026/08** | **40.8** | <span style="color: #FF4500; font-weight: bold;">+31.6</span> | <span style="color: #FF4500; font-weight: bold;">+35.5</span> | **257** | <span style="color: #DC143C; font-weight: bold;">272.0</span> | <span style="color: #FF4500; font-weight: bold;">224.0</span> |
 | **2026/07** | **39.91** | <span style="color: #FF4500; font-weight: bold;">+36.7</span> | <span style="color: #FF4500; font-weight: bold;">+36.2</span> | **223.5** | <span style="color: #FF6347; font-weight: bold;">367.5</span> | <span style="color: #DC143C; font-weight: bold;">195.0</span> |
@@ -95,14 +95,14 @@ description: 月營收表 京元電子 (2449) - 自動產生
 | **2025/10** | **34.19** | <span style="color: #FF6347; font-weight: bold;">+41.8</span> | <span style="color: #DC143C; font-weight: bold;">+29.2</span> | **217** | <span style="color: #DC143C; font-weight: bold;">219.0</span> | <span style="color: #DC143C; font-weight: bold;">160.0</span> |
 | **2025/09** | **32.71** | <span style="color: #FF4500; font-weight: bold;">+39.6</span> | <span style="color: #DC143C; font-weight: bold;">+27.6</span> | **164** | <span style="color: #B22222; font-weight: bold;">179.5</span> | <span style="color: #B22222; font-weight: bold;">149.0</span> |
 | **2025/08** | **31.01** | <span style="color: #FF4500; font-weight: bold;">+31.9</span> | <span style="color: #DC143C; font-weight: bold;">+26</span> | **156** | <span style="color: #B22222; font-weight: bold;">156.0</span> | <span style="color: #B22222; font-weight: bold;">113.5</span> |
-| **2025/07** | **29.18** | <span style="color: #DC143C; font-weight: bold;">+24.5</span> | <span style="color: #DC143C; font-weight: bold;">+25.1</span> | **118** | <span style="color: #8B0000; font-weight: bold;">119.5</span> | <span style="color: #B22222; font-weight: bold;">99.4</span> |
+| **2025/07** | **29.18** | <span style="color: #DC143C; font-weight: bold;">+24.5</span> | <span style="color: #DC143C; font-weight: bold;">+25.1</span> | **118** | <span style="color: #8B0000; font-weight: bold;">119.5</span> | <span style="color: #8B0000; font-weight: bold;">99.4</span> |
 | **2025/06** | **28.15** | <span style="color: #DC143C; font-weight: bold;">+25.3</span> | <span style="color: #DC143C; font-weight: bold;">+25.2</span> | **102** | <span style="color: #8B0000; font-weight: bold;">106.0</span> | <span style="color: #8B0000; font-weight: bold;">92.0</span> |
 | **2025/05** | **27.65** | <span style="color: #DC143C; font-weight: bold;">+24.7</span> | <span style="color: #DC143C; font-weight: bold;">+25.2</span> | **97** | <span style="color: #8B0000; font-weight: bold;">100.5</span> | <span style="color: #8B0000; font-weight: bold;">84.5</span> |
 | **2025/04** | **27.82** | <span style="color: #FF4500; font-weight: bold;">+33.8</span> | <span style="color: #DC143C; font-weight: bold;">+25.3</span> | **86.8** | <span style="color: #8B0000; font-weight: bold;">92.5</span> | <span style="color: #8B0000; font-weight: bold;">70.0</span> |
 | **2025/03** | **26.44** | <span style="color: #DC143C; font-weight: bold;">+24.3</span> | <span style="color: #DC143C; font-weight: bold;">+22.4</span> | **87.7** | <span style="color: #8B0000; font-weight: bold;">105.5</span> | <span style="color: #8B0000; font-weight: bold;">87.4</span> |
 | **2025/02** | **22.86** | <span style="color: #DC143C; font-weight: bold;">+21.3</span> | <span style="color: #DC143C; font-weight: bold;">+21.4</span> | **107.5** | <span style="color: #8B0000; font-weight: bold;">116.5</span> | <span style="color: #8B0000; font-weight: bold;">98.0</span> |
 | **2025/01** | **23.85** | <span style="color: #DC143C; font-weight: bold;">+21.4</span> | <span style="color: #DC143C; font-weight: bold;">+21.4</span> | **113.5** | <span style="color: #8B0000; font-weight: bold;">123.5</span> | <span style="color: #B22222; font-weight: bold;">106.5</span> |
-| **2024/12** | **24.46** | <span style="color: #B22222; font-weight: bold;">+18.8</span> | <span style="color: #B22222; font-weight: bold;">+11.9</span> | **111.5** | <span style="color: #B22222; font-weight: bold;">130.5</span> | <span style="color: #B22222; font-weight: bold;">108.0</span> |
+| **2024/12** | **24.46** | <span style="color: #B22222; font-weight: bold;">+18.8</span> | <span style="color: #B22222; font-weight: bold;">+11.9</span> | **111.5** | <span style="color: #8B0000; font-weight: bold;">130.5</span> | <span style="color: #B22222; font-weight: bold;">108.0</span> |
 | **2024/11** | **24.4** | <span style="color: #B22222; font-weight: bold;">+16.3</span> | <span style="color: #B22222; font-weight: bold;">+11.3</span> | **126.5** | <span style="color: #B22222; font-weight: bold;">143.0</span> | <span style="color: #B22222; font-weight: bold;">119.5</span> |
 | **2024/10** | **24.11** | <span style="color: #B22222; font-weight: bold;">+10.2</span> | <span style="color: #B22222; font-weight: bold;">+10.8</span> | **125.5** | <span style="color: #B22222; font-weight: bold;">137.5</span> | <span style="color: #B22222; font-weight: bold;">107.0</span> |
 | **2024/09** | **23.43** | <span style="color: #B22222; font-weight: bold;">+11.8</span> | <span style="color: #B22222; font-weight: bold;">+10.8</span> | **112.5** | <span style="color: #8B0000; font-weight: bold;">122.5</span> | <span style="color: #B22222; font-weight: bold;">105.0</span> |
@@ -125,7 +125,7 @@ description: 月營收表 京元電子 (2449) - 自動產生
 | **2023/04** | **18.66** | <span style="color: #32CD32; font-weight: bold;">-44.8</span> | <span style="color: #32CD32; font-weight: bold;">-40.1</span> | **47** | <span style="color: #002818; font-weight: bold;">49.05</span> | <span style="color: #8B0000; font-weight: bold;">44.6</span> |
 | **2023/03** | **27.03** | <span style="color: #004225; font-weight: bold;">-17.8</span> | <span style="color: #004225; font-weight: bold;">-13.6</span> | **48.5** | <span style="color: #002818; font-weight: bold;">50.5</span> | <span style="color: #002818; font-weight: bold;">41.4</span> |
 | **2023/02** | **24.98** | <span style="color: #002818; font-weight: bold;">-4.15</span> | <span style="color: #004225; font-weight: bold;">-11.1</span> | **41.85** | <span style="color: #002818; font-weight: bold;">42.0</span> | <span style="color: #002818; font-weight: bold;">38.4</span> |
-| **2023/01** | **25.64** | <span style="color: #004225; font-weight: bold;">-17</span> | <span style="color: #004225; font-weight: bold;">-17</span> | **38.3** | <span style="color: #002818; font-weight: bold;">38.3</span> | <span style="color: #002818; font-weight: bold;">36.0</span> |
+| **2023/01** | **25.64** | <span style="color: #004225; font-weight: bold;">-17</span> | <span style="color: #004225; font-weight: bold;">-17</span> | **38.3** | <span style="color: #004225; font-weight: bold;">38.3</span> | <span style="color: #002818; font-weight: bold;">36.0</span> |
 | **2022/12** | **29.33** | <span style="color: #004225; font-weight: bold;">-10.3</span> | <span style="color: #8B0000; font-weight: bold;">+8.95</span> | **36.2** | <span style="color: #004225; font-weight: bold;">37.55</span> | <span style="color: #002818; font-weight: bold;">34.85</span> |
 | **2022/11** | **28.78** | <span style="color: #002818; font-weight: bold;">-9.9</span> | <span style="color: #B22222; font-weight: bold;">+11</span> | **35.55** | <span style="color: #004225; font-weight: bold;">36.45</span> | <span style="color: #002818; font-weight: bold;">32.5</span> |
 | **2022/10** | **30.39** | <span style="color: #002818; font-weight: bold;">-0.97</span> | <span style="color: #B22222; font-weight: bold;">+13.5</span> | **32.7** | <span style="color: #004225; font-weight: bold;">32.95</span> | <span style="color: #004225; font-weight: bold;">29.65</span> |
@@ -136,17 +136,17 @@ description: 月營收表 京元電子 (2449) - 自動產生
 | **2022/05** | **33.15** | <span style="color: #B22222; font-weight: bold;">+15.8</span> | <span style="color: #B22222; font-weight: bold;">+18.3</span> | **45.85** | <span style="color: #002818; font-weight: bold;">45.9</span> | <span style="color: #002818; font-weight: bold;">40.2</span> |
 | **2022/04** | **33.82** | <span style="color: #DC143C; font-weight: bold;">+22.6</span> | <span style="color: #B22222; font-weight: bold;">+19</span> | **40.45** | <span style="color: #002818; font-weight: bold;">42.6</span> | <span style="color: #002818; font-weight: bold;">39.1</span> |
 | **2022/03** | **32.89** | <span style="color: #DC143C; font-weight: bold;">+23.4</span> | <span style="color: #B22222; font-weight: bold;">+17.7</span> | **42.85** | <span style="color: #002818; font-weight: bold;">44.4</span> | <span style="color: #002818; font-weight: bold;">41.0</span> |
-| **2022/02** | **26.06** | <span style="color: #8B0000; font-weight: bold;">+8.35</span> | <span style="color: #B22222; font-weight: bold;">+14.7</span> | **43.5** | <span style="color: #002818; font-weight: bold;">45.5</span> | <span style="color: #8B0000; font-weight: bold;">42.5</span> |
+| **2022/02** | **26.06** | <span style="color: #8B0000; font-weight: bold;">+8.35</span> | <span style="color: #B22222; font-weight: bold;">+14.7</span> | **43.5** | <span style="color: #002818; font-weight: bold;">45.5</span> | <span style="color: #002818; font-weight: bold;">42.5</span> |
 | **2022/01** | **30.89** | <span style="color: #DC143C; font-weight: bold;">+20.7</span> | <span style="color: #DC143C; font-weight: bold;">+20.7</span> | **44.8** | <span style="color: #002818; font-weight: bold;">47.75</span> | <span style="color: #8B0000; font-weight: bold;">43.8</span> |
-| **2021/12** | **32.71** | <span style="color: #FF4500; font-weight: bold;">+38.1</span> | <span style="color: #B22222; font-weight: bold;">+16.6</span> | **44.8** | <span style="color: #002818; font-weight: bold;">45.85</span> | <span style="color: #8B0000; font-weight: bold;">43.0</span> |
+| **2021/12** | **32.71** | <span style="color: #FF4500; font-weight: bold;">+38.1</span> | <span style="color: #B22222; font-weight: bold;">+16.6</span> | **44.8** | <span style="color: #002818; font-weight: bold;">45.85</span> | <span style="color: #002818; font-weight: bold;">43.0</span> |
 | **2021/11** | **31.94** | <span style="color: #FF4500; font-weight: bold;">+36.9</span> | <span style="color: #B22222; font-weight: bold;">+14.7</span> | **43.6** | <span style="color: #002818; font-weight: bold;">44.8</span> | <span style="color: #002818; font-weight: bold;">39.65</span> |
 | **2021/10** | **30.69** | <span style="color: #FF4500; font-weight: bold;">+37.3</span> | <span style="color: #B22222; font-weight: bold;">+12.5</span> | **39.75** | <span style="color: #002818; font-weight: bold;">40.8</span> | <span style="color: #002818; font-weight: bold;">36.4</span> |
 | **2021/09** | **29.95** | <span style="color: #DC143C; font-weight: bold;">+25.3</span> | <span style="color: #B22222; font-weight: bold;">+10</span> | **40.95** | <span style="color: #002818; font-weight: bold;">47.25</span> | <span style="color: #002818; font-weight: bold;">39.8</span> |
 | **2021/08** | **30.45** | <span style="color: #DC143C; font-weight: bold;">+21.7</span> | <span style="color: #8B0000; font-weight: bold;">+8.13</span> | **45.6** | <span style="color: #002818; font-weight: bold;">51.4</span> | <span style="color: #002818; font-weight: bold;">40.65</span> |
-| **2021/07** | **29.57** | <span style="color: #B22222; font-weight: bold;">+19.6</span> | <span style="color: #8B0000; font-weight: bold;">+6.15</span> | **46.4** | <span style="color: #002818; font-weight: bold;">48.65</span> | <span style="color: #8B0000; font-weight: bold;">43.2</span> |
+| **2021/07** | **29.57** | <span style="color: #B22222; font-weight: bold;">+19.6</span> | <span style="color: #8B0000; font-weight: bold;">+6.15</span> | **46.4** | <span style="color: #002818; font-weight: bold;">48.65</span> | <span style="color: #002818; font-weight: bold;">43.2</span> |
 | **2021/06** | **19.78** | <span style="color: #006400; font-weight: bold;">-20.5</span> | <span style="color: #8B0000; font-weight: bold;">+3.87</span> | **44.9** | <span style="color: #002818; font-weight: bold;">45.0</span> | <span style="color: #002818; font-weight: bold;">40.2</span> |
 | **2021/05** | **28.61** | <span style="color: #B22222; font-weight: bold;">+10.7</span> | <span style="color: #8B0000; font-weight: bold;">+8.86</span> | **43.2** | <span style="color: #002818; font-weight: bold;">50.4</span> | <span style="color: #002818; font-weight: bold;">38.65</span> |
-| **2021/04** | **27.58** | <span style="color: #8B0000; font-weight: bold;">+6.68</span> | <span style="color: #8B0000; font-weight: bold;">+8.37</span> | **49.5** | <span style="color: #8B0000; font-weight: bold;">52.0</span> | <span style="color: #002818; font-weight: bold;">40.6</span> |
+| **2021/04** | **27.58** | <span style="color: #8B0000; font-weight: bold;">+6.68</span> | <span style="color: #8B0000; font-weight: bold;">+8.37</span> | **49.5** | <span style="color: #002818; font-weight: bold;">52.0</span> | <span style="color: #002818; font-weight: bold;">40.6</span> |
 | **2021/03** | **26.66** | <span style="color: #8B0000; font-weight: bold;">+7.04</span> | <span style="color: #8B0000; font-weight: bold;">+8.99</span> | **41.2** | <span style="color: #002818; font-weight: bold;">42.15</span> | <span style="color: #002818; font-weight: bold;">37.7</span> |
 | **2021/02** | **24.05** | <span style="color: #8B0000; font-weight: bold;">+8.14</span> | <span style="color: #B22222; font-weight: bold;">+10.1</span> | **39.8** | <span style="color: #002818; font-weight: bold;">40.95</span> | <span style="color: #002818; font-weight: bold;">36.1</span> |
 | **2021/01** | **25.6** | <span style="color: #B22222; font-weight: bold;">+11.9</span> | <span style="color: #B22222; font-weight: bold;">+11.9</span> | **37** | <span style="color: #002818; font-weight: bold;">42.55</span> | <span style="color: #002818; font-weight: bold;">34.5</span> |
@@ -161,11 +161,11 @@ description: 月營收表 京元電子 (2449) - 自動產生
 | **2020/04** | **25.85** | <span style="color: #FF4500; font-weight: bold;">+34.6</span> | <span style="color: #FF4500; font-weight: bold;">+33.5</span> | **36** | <span style="color: #004225; font-weight: bold;">37.85</span> | <span style="color: #004225; font-weight: bold;">29.8</span> |
 | **2020/03** | **24.91** | <span style="color: #FF4500; font-weight: bold;">+35.4</span> | <span style="color: #FF4500; font-weight: bold;">+33.1</span> | **30.25** | <span style="color: #004225; font-weight: bold;">34.85</span> | <span style="color: #004225; font-weight: bold;">28.4</span> |
 | **2020/02** | **22.24** | <span style="color: #FF4500; font-weight: bold;">+38.1</span> | <span style="color: #FF4500; font-weight: bold;">+31.9</span> | **32.75** | <span style="color: #004225; font-weight: bold;">36.4</span> | <span style="color: #004225; font-weight: bold;">30.0</span> |
-| **2020/01** | **22.87** | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | **32.65** | <span style="color: #002818; font-weight: bold;">38.65</span> | <span style="color: #002818; font-weight: bold;">32.2</span> |
+| **2020/01** | **22.87** | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | <span style="color: #DC143C; font-weight: bold;">+26.4</span> | **32.65** | <span style="color: #004225; font-weight: bold;">38.65</span> | <span style="color: #002818; font-weight: bold;">32.2</span> |
 | **2019/12** | **23.99** | <span style="color: #DC143C; font-weight: bold;">+23.3</span> | <span style="color: #DC143C; font-weight: bold;">+22.7</span> | **37.55** | <span style="color: #002818; font-weight: bold;">39.4</span> | <span style="color: #002818; font-weight: bold;">35.8</span> |
 | **2019/11** | **23.77** | <span style="color: #DC143C; font-weight: bold;">+23.6</span> | <span style="color: #DC143C; font-weight: bold;">+22.6</span> | **36.9** | <span style="color: #002818; font-weight: bold;">39.5</span> | <span style="color: #002818; font-weight: bold;">36.6</span> |
 | **2019/10** | **23.71** | <span style="color: #FF4500; font-weight: bold;">+31.3</span> | <span style="color: #DC143C; font-weight: bold;">+22.5</span> | **38.25** | <span style="color: #002818; font-weight: bold;">39.35</span> | <span style="color: #002818; font-weight: bold;">34.2</span> |
-| **2019/09** | **23.01** | <span style="color: #DC143C; font-weight: bold;">+26.7</span> | <span style="color: #DC143C; font-weight: bold;">+21.5</span> | **34.85** | <span style="color: #002818; font-weight: bold;">38.2</span> | <span style="color: #002818; font-weight: bold;">33.6</span> |
+| **2019/09** | **23.01** | <span style="color: #DC143C; font-weight: bold;">+26.7</span> | <span style="color: #DC143C; font-weight: bold;">+21.5</span> | **34.85** | <span style="color: #004225; font-weight: bold;">38.2</span> | <span style="color: #002818; font-weight: bold;">33.6</span> |
 | **2019/08** | **24.05** | <span style="color: #DC143C; font-weight: bold;">+27.6</span> | <span style="color: #DC143C; font-weight: bold;">+20.8</span> | **34.15** | <span style="color: #004225; font-weight: bold;">35.45</span> | <span style="color: #004225; font-weight: bold;">30.05</span> |
 | **2019/07** | **23.35** | <span style="color: #DC143C; font-weight: bold;">+28.3</span> | <span style="color: #B22222; font-weight: bold;">+19.6</span> | **32.55** | <span style="color: #004225; font-weight: bold;">32.9</span> | <span style="color: #004225; font-weight: bold;">27.8</span> |
 | **2019/06** | **21.05** | <span style="color: #DC143C; font-weight: bold;">+22.7</span> | <span style="color: #B22222; font-weight: bold;">+18</span> | **26.8** | <span style="color: #004225; font-weight: bold;">27.4</span> | <span style="color: #004225; font-weight: bold;">24.95</span> |
@@ -174,7 +174,7 @@ description: 月營收表 京元電子 (2449) - 自動產生
 | **2019/03** | **18.4** | <span style="color: #B22222; font-weight: bold;">+12.4</span> | <span style="color: #B22222; font-weight: bold;">+14.8</span> | **26.25** | <span style="color: #004225; font-weight: bold;">27.35</span> | <span style="color: #004225; font-weight: bold;">23.8</span> |
 | **2019/02** | **16.11** | <span style="color: #B22222; font-weight: bold;">+14.5</span> | <span style="color: #B22222; font-weight: bold;">+16.2</span> | **25.25** | <span style="color: #004225; font-weight: bold;">26.4</span> | <span style="color: #004225; font-weight: bold;">22.8</span> |
 | **2019/01** | **18.1** | <span style="color: #B22222; font-weight: bold;">+17.8</span> | <span style="color: #B22222; font-weight: bold;">+17.8</span> | **23.3** | <span style="color: #006400; font-weight: bold;">23.95</span> | <span style="color: #004225; font-weight: bold;">21.05</span> |
-| **2018/12** | **19.46** | <span style="color: #DC143C; font-weight: bold;">+28.3</span> | <span style="color: #8B0000; font-weight: bold;">+5.73</span> | **23.25** | <span style="color: #004225; font-weight: bold;">24.3</span> | <span style="color: #006400; font-weight: bold;">20.45</span> |
+| **2018/12** | **19.46** | <span style="color: #DC143C; font-weight: bold;">+28.3</span> | <span style="color: #8B0000; font-weight: bold;">+5.73</span> | **23.25** | <span style="color: #006400; font-weight: bold;">24.3</span> | <span style="color: #006400; font-weight: bold;">20.45</span> |
 | **2018/11** | **19.23** | <span style="color: #DC143C; font-weight: bold;">+21.4</span> | <span style="color: #8B0000; font-weight: bold;">+3.84</span> | **21** | <span style="color: #006400; font-weight: bold;">21.25</span> | <span style="color: #006400; font-weight: bold;">17.7</span> |
 | **2018/10** | **18.05** | <span style="color: #8B0000; font-weight: bold;">+6.02</span> | <span style="color: #8B0000; font-weight: bold;">+2.16</span> | **18.05** | <span style="color: #006400; font-weight: bold;">21.25</span> | <span style="color: #006400; font-weight: bold;">16.9</span> |
 | **2018/09** | **18.17** | <span style="color: #8B0000; font-weight: bold;">+4.04</span> | <span style="color: #8B0000; font-weight: bold;">+1.72</span> | **20.4** | <span style="color: #006400; font-weight: bold;">21.75</span> | <span style="color: #006400; font-weight: bold;">19.65</span> |
@@ -259,7 +259,7 @@ description: 月營收表 京元電子 (2449) - 自動產生
 | **2012/02** | **8.93** | <span style="color: #002818; font-weight: bold;">-7.98</span> | <span style="color: #004225; font-weight: bold;">-10.3</span> | **12.8** | <span style="color: #006400; font-weight: bold;">13.85</span> | <span style="color: #006400; font-weight: bold;">11.25</span> |
 | **2012/01** | **9.01** | <span style="color: #004225; font-weight: bold;">-12.5</span> | <span style="color: #004225; font-weight: bold;">-12.5</span> | **11.5** | <span style="color: #006400; font-weight: bold;">11.5</span> | <span style="color: #006400; font-weight: bold;">9.81</span> |
 | **2011/12** | **9.38** | <span style="color: #004225; font-weight: bold;">-10.8</span> | <span style="color: #004225; font-weight: bold;">-19</span> | **10.1** | <span style="color: #006400; font-weight: bold;">10.75</span> | <span style="color: #228B22; font-weight: bold;">8.15</span> |
-| **2011/11** | **9.32** | <span style="color: #004225; font-weight: bold;">-15.3</span> | <span style="color: #004225; font-weight: bold;">-19.7</span> | **10.05** | <span style="color: #006400; font-weight: bold;">12.45</span> | <span style="color: #228B22; font-weight: bold;">9.5</span> |
+| **2011/11** | **9.32** | <span style="color: #004225; font-weight: bold;">-15.3</span> | <span style="color: #004225; font-weight: bold;">-19.7</span> | **10.05** | <span style="color: #006400; font-weight: bold;">12.45</span> | <span style="color: #006400; font-weight: bold;">9.5</span> |
 | **2011/10** | **9.56** | <span style="color: #004225; font-weight: bold;">-17.6</span> | <span style="color: #006400; font-weight: bold;">-20.1</span> | **11.7** | <span style="color: #006400; font-weight: bold;">11.9</span> | <span style="color: #006400; font-weight: bold;">10.8</span> |
 | **2011/09** | **9.51** | <span style="color: #006400; font-weight: bold;">-20.2</span> | <span style="color: #006400; font-weight: bold;">-20.4</span> | **11.05** | <span style="color: #006400; font-weight: bold;">11.7</span> | <span style="color: #006400; font-weight: bold;">10.0</span> |
 | **2011/08** | **10.02** | <span style="color: #006400; font-weight: bold;">-22.1</span> | <span style="color: #006400; font-weight: bold;">-20.4</span> | **11.3** | <span style="color: #006400; font-weight: bold;">12.75</span> | <span style="color: #006400; font-weight: bold;">9.96</span> |
@@ -413,7 +413,7 @@ description: 月營收表 京元電子 (2449) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

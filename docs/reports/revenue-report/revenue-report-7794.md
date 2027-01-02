@@ -25,7 +25,7 @@ description: 月營收表 宏碁智新 (7794) - 自動產生
     **:building_construction: 公司名稱**: 宏碁智新  
     **:identification_card: 股票代號**: 7794  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 宏碁智新 (7794) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **31.02** | **34.33** | **40.45** |
-| **P/E倍數** | **27.72** | **28.85** | **32.14** |
+| **EPS(元)** | **29.32** | **32.94** | **39.10** |
+| **P/E倍數** | **25.31** | **27.69** | **30.34** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 宏碁智新 歷史平均獲利能力 (σup=6.12, σlo=3.31)
-    - **P/Ebase**: 宏碁智新 歷史平均估值水準 (σup=3.29, σlo=1.13)
+    - **EPSbase**: 宏碁智新 歷史平均獲利能力 (σup=6.16, σlo=3.63)
+    - **P/Ebase**: 宏碁智新 歷史平均估值水準 (σup=2.65, σlo=2.38)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,14 +79,14 @@ description: 月營收表 宏碁智新 (7794) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **1.17** | <span style="color: #FF7F7F; font-weight: bold;">+79.9</span> | <span style="color: #FF6347; font-weight: bold;">+40.8</span> | **26.1** | N/A | N/A |
-| **2026/10** | **1.29** | <span style="color: #FF4500; font-weight: bold;">+32</span> | <span style="color: #FF4500; font-weight: bold;">+37.8</span> | **28** | <span style="color: #006400; font-weight: bold;">30.5</span> | <span style="color: #8B0000; font-weight: bold;">29.05</span> |
-| **2026/09** | **1.19** | <span style="color: #B22222; font-weight: bold;">+11.2</span> | <span style="color: #FF4500; font-weight: bold;">+38.5</span> | **30.6** | <span style="color: #8B0000; font-weight: bold;">34.8</span> | <span style="color: #004225; font-weight: bold;">27.95</span> |
-| **2026/08** | **1.68** | <span style="color: #FF7F7F; font-weight: bold;">+102.8</span> | <span style="color: #FF6347; font-weight: bold;">+43.2</span> | **28.8** | <span style="color: #006400; font-weight: bold;">30.0</span> | <span style="color: #004225; font-weight: bold;">27.75</span> |
-| **2026/07** | **1.36** | <span style="color: #FF4500; font-weight: bold;">+32.5</span> | <span style="color: #FF4500; font-weight: bold;">+34.2</span> | **28.25** | <span style="color: #004225; font-weight: bold;">31.1</span> | <span style="color: #228B22; font-weight: bold;">26.9</span> |
-| **2026/06** | **1.13** | <span style="color: #DC143C; font-weight: bold;">+20.5</span> | <span style="color: #FF4500; font-weight: bold;">+34.6</span> | **30.05** | <span style="color: #8B0000; font-weight: bold;">34.9</span> | <span style="color: #002818; font-weight: bold;">28.7</span> |
-| **2026/05** | **1.28** | <span style="color: #FF6347; font-weight: bold;">+44.9</span> | <span style="color: #FF4500; font-weight: bold;">+38.3</span> | **28.9** | <span style="color: #002818; font-weight: bold;">34.1</span> | <span style="color: #004225; font-weight: bold;">28.1</span> |
-| **2026/04** | **1** | <span style="color: #B22222; font-weight: bold;">+14.5</span> | <span style="color: #FF4500; font-weight: bold;">+36.1</span> | **33.9** | <span style="color: #FF4500; font-weight: bold;">44.9</span> | <span style="color: #DC143C; font-weight: bold;">33.5</span> |
+| **2026/11** | **1.17** | <span style="color: #FF7F7F; font-weight: bold;">+79.9</span> | <span style="color: #FF6347; font-weight: bold;">+40.8</span> | **26.1** | <span style="color: #006400; font-weight: bold;">28.75</span> | <span style="color: #228B22; font-weight: bold;">24.0</span> |
+| **2026/10** | **1.29** | <span style="color: #FF4500; font-weight: bold;">+32</span> | <span style="color: #FF4500; font-weight: bold;">+37.8</span> | **28** | <span style="color: #004225; font-weight: bold;">30.5</span> | <span style="color: #002818; font-weight: bold;">27.5</span> |
+| **2026/09** | **1.19** | <span style="color: #B22222; font-weight: bold;">+11.2</span> | <span style="color: #FF4500; font-weight: bold;">+38.5</span> | **30.6** | <span style="color: #8B0000; font-weight: bold;">34.8</span> | <span style="color: #8B0000; font-weight: bold;">27.95</span> |
+| **2026/08** | **1.68** | <span style="color: #FF7F7F; font-weight: bold;">+102.8</span> | <span style="color: #FF6347; font-weight: bold;">+43.2</span> | **28.8** | <span style="color: #004225; font-weight: bold;">30.0</span> | <span style="color: #8B0000; font-weight: bold;">27.75</span> |
+| **2026/07** | **1.36** | <span style="color: #FF4500; font-weight: bold;">+32.5</span> | <span style="color: #FF4500; font-weight: bold;">+34.2</span> | **28.25** | <span style="color: #004225; font-weight: bold;">31.1</span> | <span style="color: #002818; font-weight: bold;">26.9</span> |
+| **2026/06** | **1.13** | <span style="color: #DC143C; font-weight: bold;">+20.5</span> | <span style="color: #FF4500; font-weight: bold;">+34.6</span> | **30.05** | <span style="color: #8B0000; font-weight: bold;">34.9</span> | <span style="color: #8B0000; font-weight: bold;">28.7</span> |
+| **2026/05** | **1.28** | <span style="color: #FF6347; font-weight: bold;">+44.9</span> | <span style="color: #FF4500; font-weight: bold;">+38.3</span> | **28.9** | <span style="color: #8B0000; font-weight: bold;">34.1</span> | <span style="color: #8B0000; font-weight: bold;">28.1</span> |
+| **2026/04** | **1** | <span style="color: #B22222; font-weight: bold;">+14.5</span> | <span style="color: #FF4500; font-weight: bold;">+36.1</span> | **33.9** | <span style="color: #FF4500; font-weight: bold;">44.9</span> | <span style="color: #FF6347; font-weight: bold;">33.5</span> |
 | **2026/03** | **0.904** | <span style="color: #FF7F7F; font-weight: bold;">+72.4</span> | <span style="color: #FF6347; font-weight: bold;">+46.8</span> | **-** | N/A | N/A |
 | **2026/02** | **0.776** | <span style="color: #FF7F7F; font-weight: bold;">+54</span> | <span style="color: #FF4500; font-weight: bold;">+36</span> | **-** | N/A | N/A |
 | **2026/01** | **0.908** | <span style="color: #DC143C; font-weight: bold;">+23.7</span> | <span style="color: #DC143C; font-weight: bold;">+23.7</span> | **-** | N/A | N/A |
@@ -200,7 +200,7 @@ description: 月營收表 宏碁智新 (7794) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -25,7 +25,7 @@ description: 月營收表 輔信 (2405) - 自動產生
     **:building_construction: 公司名稱**: 輔信  
     **:identification_card: 股票代號**: 2405  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 輔信 (2405) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **10.96** | **15.22** | **22.11** |
-| **P/E倍數** | **9.08** | **12.46** | **18.14** |
+| **EPS(元)** | **10.99** | **15.23** | **22.15** |
+| **P/E倍數** | **9.12** | **12.47** | **18.17** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 輔信 歷史平均獲利能力 (σup=6.90, σlo=4.25)
-    - **P/Ebase**: 輔信 歷史平均估值水準 (σup=5.68, σlo=3.38)
+    - **EPSbase**: 輔信 歷史平均獲利能力 (σup=6.92, σlo=4.24)
+    - **P/Ebase**: 輔信 歷史平均估值水準 (σup=5.69, σlo=3.36)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 輔信 (2405) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **1.92** | <span style="color: #B22222; font-weight: bold;">+10.9</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **12.25** | N/A | N/A |
-| **2026/10** | **2.04** | <span style="color: #FF6347; font-weight: bold;">+40.4</span> | <span style="color: #B22222; font-weight: bold;">+11.2</span> | **14.05** | <span style="color: #8B0000; font-weight: bold;">15.7</span> | <span style="color: #8B0000; font-weight: bold;">15.0</span> |
+| **2026/11** | **1.92** | <span style="color: #B22222; font-weight: bold;">+10.9</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **12.25** | <span style="color: #002818; font-weight: bold;">14.65</span> | <span style="color: #002818; font-weight: bold;">10.85</span> |
+| **2026/10** | **2.04** | <span style="color: #FF6347; font-weight: bold;">+40.4</span> | <span style="color: #B22222; font-weight: bold;">+11.2</span> | **14.05** | <span style="color: #8B0000; font-weight: bold;">15.7</span> | <span style="color: #8B0000; font-weight: bold;">13.85</span> |
 | **2026/09** | **1.66** | <span style="color: #8B0000; font-weight: bold;">+3.84</span> | <span style="color: #8B0000; font-weight: bold;">+7.84</span> | **15.25** | <span style="color: #8B0000; font-weight: bold;">15.55</span> | <span style="color: #8B0000; font-weight: bold;">14.55</span> |
 | **2026/08** | **1.54** | <span style="color: #8B0000; font-weight: bold;">+1.65</span> | <span style="color: #8B0000; font-weight: bold;">+8.41</span> | **15.35** | <span style="color: #8B0000; font-weight: bold;">16.7</span> | <span style="color: #8B0000; font-weight: bold;">15.1</span> |
 | **2026/07** | **1.65** | <span style="color: #DC143C; font-weight: bold;">+21.9</span> | <span style="color: #8B0000; font-weight: bold;">+9.46</span> | **15.8** | <span style="color: #8B0000; font-weight: bold;">18.4</span> | <span style="color: #8B0000; font-weight: bold;">14.5</span> |
@@ -128,7 +128,7 @@ description: 月營收表 輔信 (2405) - 自動產生
 | **2023/01** | **1.47** | <span style="color: #8B0000; font-weight: bold;">+8.49</span> | <span style="color: #8B0000; font-weight: bold;">+8.49</span> | **12.05** | <span style="color: #004225; font-weight: bold;">12.35</span> | <span style="color: #002818; font-weight: bold;">11.5</span> |
 | **2022/12** | **1.23** | <span style="color: #002818; font-weight: bold;">-2.85</span> | <span style="color: #002818; font-weight: bold;">-5.82</span> | **11.55** | <span style="color: #002818; font-weight: bold;">13.55</span> | <span style="color: #002818; font-weight: bold;">11.35</span> |
 | **2022/11** | **1.33** | <span style="color: #228B22; font-weight: bold;">-31.8</span> | <span style="color: #002818; font-weight: bold;">-6.04</span> | **13.1** | <span style="color: #002818; font-weight: bold;">13.3</span> | <span style="color: #002818; font-weight: bold;">11.4</span> |
-| **2022/10** | **1.47** | <span style="color: #006400; font-weight: bold;">-26.5</span> | <span style="color: #002818; font-weight: bold;">-2.74</span> | **11.35** | <span style="color: #002818; font-weight: bold;">13.1</span> | <span style="color: #002818; font-weight: bold;">11.1</span> |
+| **2022/10** | **1.47** | <span style="color: #006400; font-weight: bold;">-26.5</span> | <span style="color: #002818; font-weight: bold;">-2.74</span> | **11.35** | <span style="color: #004225; font-weight: bold;">13.1</span> | <span style="color: #002818; font-weight: bold;">11.1</span> |
 | **2022/09** | **1.49** | <span style="color: #006400; font-weight: bold;">-22.4</span> | <span style="color: #8B0000; font-weight: bold;">+0.86</span> | **12.45** | <span style="color: #8B0000; font-weight: bold;">16.65</span> | <span style="color: #002818; font-weight: bold;">11.9</span> |
 | **2022/08** | **1.18** | <span style="color: #004225; font-weight: bold;">-16.6</span> | <span style="color: #8B0000; font-weight: bold;">+4.83</span> | **15.9** | <span style="color: #8B0000; font-weight: bold;">16.75</span> | <span style="color: #8B0000; font-weight: bold;">12.9</span> |
 | **2022/07** | **1.46** | <span style="color: #002818; font-weight: bold;">-4.94</span> | <span style="color: #8B0000; font-weight: bold;">+7.91</span> | **13.65** | <span style="color: #002818; font-weight: bold;">14.15</span> | <span style="color: #002818; font-weight: bold;">11.8</span> |
@@ -182,7 +182,7 @@ description: 月營收表 輔信 (2405) - 自動產生
 | **2018/07** | **3.68** | <span style="color: #004225; font-weight: bold;">-10.4</span> | <span style="color: #002818; font-weight: bold;">-0.24</span> | **14.5** | <span style="color: #8B0000; font-weight: bold;">17.25</span> | <span style="color: #8B0000; font-weight: bold;">13.8</span> |
 | **2018/06** | **3.1** | <span style="color: #32CD32; font-weight: bold;">-49.5</span> | <span style="color: #8B0000; font-weight: bold;">+1.52</span> | **16.75** | <span style="color: #B22222; font-weight: bold;">19.75</span> | <span style="color: #B22222; font-weight: bold;">16.3</span> |
 | **2018/05** | **5.92** | <span style="color: #8B0000; font-weight: bold;">+6.99</span> | <span style="color: #B22222; font-weight: bold;">+19.4</span> | **17.5** | <span style="color: #B22222; font-weight: bold;">18.95</span> | <span style="color: #B22222; font-weight: bold;">15.6</span> |
-| **2018/04** | **3.55** | <span style="color: #FF7F7F; font-weight: bold;">+54.4</span> | <span style="color: #DC143C; font-weight: bold;">+25.2</span> | **15.9** | <span style="color: #B22222; font-weight: bold;">19.55</span> | <span style="color: #B22222; font-weight: bold;">15.3</span> |
+| **2018/04** | **3.55** | <span style="color: #FF7F7F; font-weight: bold;">+54.4</span> | <span style="color: #DC143C; font-weight: bold;">+25.2</span> | **15.9** | <span style="color: #B22222; font-weight: bold;">19.55</span> | <span style="color: #8B0000; font-weight: bold;">15.3</span> |
 | **2018/03** | **5.15** | <span style="color: #FF7F7F; font-weight: bold;">+61</span> | <span style="color: #B22222; font-weight: bold;">+18.2</span> | **16.55** | <span style="color: #B22222; font-weight: bold;">20.15</span> | <span style="color: #B22222; font-weight: bold;">16.4</span> |
 | **2018/02** | **2.85** | <span style="color: #004225; font-weight: bold;">-15.4</span> | <span style="color: #002818; font-weight: bold;">-2.88</span> | **19.2** | <span style="color: #DC143C; font-weight: bold;">22.4</span> | <span style="color: #B22222; font-weight: bold;">16.3</span> |
 | **2018/01** | **3.44** | <span style="color: #B22222; font-weight: bold;">+10.8</span> | <span style="color: #B22222; font-weight: bold;">+10.8</span> | **21.65** | <span style="color: #DC143C; font-weight: bold;">22.95</span> | <span style="color: #DC143C; font-weight: bold;">19.5</span> |
@@ -206,7 +206,7 @@ description: 月營收表 輔信 (2405) - 自動產生
 | **2016/07** | **5.96** | <span style="color: #B22222; font-weight: bold;">+12.1</span> | <span style="color: #004225; font-weight: bold;">-13.3</span> | **8.83** | <span style="color: #006400; font-weight: bold;">9.53</span> | <span style="color: #006400; font-weight: bold;">8.67</span> |
 | **2016/06** | **3.32** | <span style="color: #004225; font-weight: bold;">-18.2</span> | <span style="color: #004225; font-weight: bold;">-18.9</span> | **9.13** | <span style="color: #006400; font-weight: bold;">10.3</span> | <span style="color: #006400; font-weight: bold;">8.95</span> |
 | **2016/05** | **3.88** | <span style="color: #002818; font-weight: bold;">-5.08</span> | <span style="color: #004225; font-weight: bold;">-19</span> | **9.43** | <span style="color: #006400; font-weight: bold;">9.79</span> | <span style="color: #006400; font-weight: bold;">8.6</span> |
-| **2016/04** | **3.36** | <span style="color: #004225; font-weight: bold;">-18.3</span> | <span style="color: #006400; font-weight: bold;">-22.6</span> | **9.17** | <span style="color: #004225; font-weight: bold;">12.6</span> | <span style="color: #004225; font-weight: bold;">9.1</span> |
+| **2016/04** | **3.36** | <span style="color: #004225; font-weight: bold;">-18.3</span> | <span style="color: #006400; font-weight: bold;">-22.6</span> | **9.17** | <span style="color: #004225; font-weight: bold;">12.6</span> | <span style="color: #006400; font-weight: bold;">9.1</span> |
 | **2016/03** | **3.22** | <span style="color: #004225; font-weight: bold;">-17.5</span> | <span style="color: #006400; font-weight: bold;">-24.2</span> | **9.6** | <span style="color: #006400; font-weight: bold;">10.7</span> | <span style="color: #006400; font-weight: bold;">8.3</span> |
 | **2016/02** | **2.47** | <span style="color: #006400; font-weight: bold;">-29.2</span> | <span style="color: #006400; font-weight: bold;">-27.5</span> | **8.42** | <span style="color: #006400; font-weight: bold;">8.98</span> | <span style="color: #006400; font-weight: bold;">7.72</span> |
 | **2016/01** | **3.18** | <span style="color: #006400; font-weight: bold;">-26.1</span> | <span style="color: #006400; font-weight: bold;">-26.1</span> | **7.95** | <span style="color: #228B22; font-weight: bold;">8.2</span> | <span style="color: #228B22; font-weight: bold;">6.5</span> |
@@ -413,7 +413,7 @@ description: 月營收表 輔信 (2405) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -25,7 +25,7 @@ description: 月營收表 昕奇雲端 (7747) - 自動產生
     **:building_construction: 公司名稱**: 昕奇雲端  
     **:identification_card: 股票代號**: 7747  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 昕奇雲端 (7747) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **118.81** | **131.44** | **143.55** |
-| **P/E倍數** | **112.08** | **118.56** | **127.41** |
+| **EPS(元)** | **118.07** | **130.92** | **143.08** |
+| **P/E倍數** | **109.77** | **116.94** | **127.29** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 昕奇雲端 歷史平均獲利能力 (σup=12.11, σlo=12.63)
-    - **P/Ebase**: 昕奇雲端 歷史平均估值水準 (σup=8.85, σlo=6.49)
+    - **EPSbase**: 昕奇雲端 歷史平均獲利能力 (σup=12.16, σlo=12.85)
+    - **P/Ebase**: 昕奇雲端 歷史平均估值水準 (σup=10.35, σlo=7.18)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,20 +79,20 @@ description: 月營收表 昕奇雲端 (7747) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **1.51** | <span style="color: #DC143C; font-weight: bold;">+24.6</span> | <span style="color: #B22222; font-weight: bold;">+13.1</span> | **108** | N/A | N/A |
-| **2026/10** | **1.52** | <span style="color: #B22222; font-weight: bold;">+18.8</span> | <span style="color: #B22222; font-weight: bold;">+12</span> | **109.5** | <span style="color: #228B22; font-weight: bold;">112.0</span> | <span style="color: #006400; font-weight: bold;">109.0</span> |
-| **2026/09** | **1.32** | <span style="color: #8B0000; font-weight: bold;">+8.16</span> | <span style="color: #B22222; font-weight: bold;">+11.3</span> | **111.5** | <span style="color: #006400; font-weight: bold;">115.5</span> | <span style="color: #006400; font-weight: bold;">111.0</span> |
+| **2026/11** | **1.51** | <span style="color: #DC143C; font-weight: bold;">+24.6</span> | <span style="color: #B22222; font-weight: bold;">+13.1</span> | **108** | <span style="color: #006400; font-weight: bold;">113.0</span> | <span style="color: #32CD32; font-weight: bold;">101.5</span> |
+| **2026/10** | **1.52** | <span style="color: #B22222; font-weight: bold;">+18.8</span> | <span style="color: #B22222; font-weight: bold;">+12</span> | **109.5** | <span style="color: #006400; font-weight: bold;">113.0</span> | <span style="color: #006400; font-weight: bold;">106.5</span> |
+| **2026/09** | **1.32** | <span style="color: #8B0000; font-weight: bold;">+8.16</span> | <span style="color: #B22222; font-weight: bold;">+11.3</span> | **111.5** | <span style="color: #006400; font-weight: bold;">115.5</span> | <span style="color: #004225; font-weight: bold;">111.0</span> |
 | **2026/08** | **1.45** | <span style="color: #B22222; font-weight: bold;">+18.6</span> | <span style="color: #B22222; font-weight: bold;">+11.6</span> | **113.5** | <span style="color: #006400; font-weight: bold;">116.0</span> | <span style="color: #004225; font-weight: bold;">113.0</span> |
-| **2026/07** | **1.53** | <span style="color: #FF4500; font-weight: bold;">+35.2</span> | <span style="color: #B22222; font-weight: bold;">+10.7</span> | **116** | <span style="color: #8B0000; font-weight: bold;">133.0</span> | <span style="color: #006400; font-weight: bold;">111.0</span> |
+| **2026/07** | **1.53** | <span style="color: #FF4500; font-weight: bold;">+35.2</span> | <span style="color: #B22222; font-weight: bold;">+10.7</span> | **116** | <span style="color: #8B0000; font-weight: bold;">133.0</span> | <span style="color: #004225; font-weight: bold;">111.0</span> |
 | **2026/06** | **1.37** | <span style="color: #B22222; font-weight: bold;">+12.1</span> | <span style="color: #8B0000; font-weight: bold;">+7.31</span> | **129** | <span style="color: #8B0000; font-weight: bold;">133.0</span> | <span style="color: #B22222; font-weight: bold;">123.0</span> |
 | **2026/05** | **1.64** | <span style="color: #DC143C; font-weight: bold;">+28</span> | <span style="color: #8B0000; font-weight: bold;">+6.46</span> | **129** | <span style="color: #8B0000; font-weight: bold;">133.5</span> | <span style="color: #8B0000; font-weight: bold;">120.5</span> |
 | **2026/04** | **1.34** | <span style="color: #8B0000; font-weight: bold;">+1.96</span> | <span style="color: #8B0000; font-weight: bold;">+1.58</span> | **132.5** | <span style="color: #B22222; font-weight: bold;">138.0</span> | <span style="color: #004225; font-weight: bold;">112.5</span> |
 | **2026/03** | **1.57** | <span style="color: #8B0000; font-weight: bold;">+4.39</span> | <span style="color: #8B0000; font-weight: bold;">+1.47</span> | **115** | <span style="color: #004225; font-weight: bold;">123.5</span> | <span style="color: #004225; font-weight: bold;">112.5</span> |
-| **2026/02** | **1.41** | <span style="color: #8B0000; font-weight: bold;">+3.79</span> | <span style="color: #002818; font-weight: bold;">-0.07</span> | **118** | <span style="color: #004225; font-weight: bold;">121.0</span> | <span style="color: #004225; font-weight: bold;">114.5</span> |
+| **2026/02** | **1.41** | <span style="color: #8B0000; font-weight: bold;">+3.79</span> | <span style="color: #002818; font-weight: bold;">-0.07</span> | **118** | <span style="color: #004225; font-weight: bold;">121.0</span> | <span style="color: #002818; font-weight: bold;">114.5</span> |
 | **2026/01** | **1.42** | <span style="color: #002818; font-weight: bold;">-3.63</span> | <span style="color: #002818; font-weight: bold;">-3.63</span> | **119.5** | <span style="color: #004225; font-weight: bold;">123.0</span> | <span style="color: #004225; font-weight: bold;">113.0</span> |
-| **2025/12** | **1.47** | <span style="color: #8B0000; font-weight: bold;">+6.81</span> | <span style="color: #8B0000; font-weight: bold;">+9.69</span> | **117** | <span style="color: #002818; font-weight: bold;">129.5</span> | <span style="color: #004225; font-weight: bold;">114.0</span> |
+| **2025/12** | **1.47** | <span style="color: #8B0000; font-weight: bold;">+6.81</span> | <span style="color: #8B0000; font-weight: bold;">+9.69</span> | **117** | <span style="color: #002818; font-weight: bold;">129.5</span> | <span style="color: #002818; font-weight: bold;">114.0</span> |
 | **2025/11** | **1.21** | <span style="color: #002818; font-weight: bold;">-8.6</span> | <span style="color: #B22222; font-weight: bold;">+10</span> | **128.5** | <span style="color: #8B0000; font-weight: bold;">133.0</span> | <span style="color: #B22222; font-weight: bold;">126.0</span> |
-| **2025/10** | **1.28** | <span style="color: #8B0000; font-weight: bold;">+7.15</span> | <span style="color: #B22222; font-weight: bold;">+12.1</span> | **130** | <span style="color: #B22222; font-weight: bold;">143.5</span> | <span style="color: #B22222; font-weight: bold;">127.0</span> |
+| **2025/10** | **1.28** | <span style="color: #8B0000; font-weight: bold;">+7.15</span> | <span style="color: #B22222; font-weight: bold;">+12.1</span> | **130** | <span style="color: #DC143C; font-weight: bold;">143.5</span> | <span style="color: #B22222; font-weight: bold;">127.0</span> |
 | **2025/09** | **1.22** | <span style="color: #002818; font-weight: bold;">-4.59</span> | <span style="color: #B22222; font-weight: bold;">+12.7</span> | **142.5** | <span style="color: #DC143C; font-weight: bold;">146.5</span> | <span style="color: #DC143C; font-weight: bold;">131.0</span> |
 | **2025/08** | **1.22** | <span style="color: #8B0000; font-weight: bold;">+2.98</span> | <span style="color: #B22222; font-weight: bold;">+15.1</span> | **133** | <span style="color: #B22222; font-weight: bold;">143.0</span> | <span style="color: #DC143C; font-weight: bold;">128.0</span> |
 | **2025/07** | **1.13** | <span style="color: #004225; font-weight: bold;">-14.1</span> | <span style="color: #B22222; font-weight: bold;">+16.9</span> | **141.5** | <span style="color: #FF6347; font-weight: bold;">159.0</span> | <span style="color: #DC143C; font-weight: bold;">131.0</span> |
@@ -205,7 +205,7 @@ description: 月營收表 昕奇雲端 (7747) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

@@ -25,7 +25,7 @@ description: 月營收表 聯電 (2303) - 自動產生
     **:building_construction: 公司名稱**: 聯電  
     **:identification_card: 股票代號**: 2303  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 聯電 (2303) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **14.87** | **29.52** | **75.01** |
-| **P/E倍數** | **13.09** | **24.95** | **58.34** |
+| **EPS(元)** | **14.81** | **30.26** | **76.28** |
+| **P/E倍數** | **13.02** | **25.32** | **57.56** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 聯電 歷史平均獲利能力 (σup=45.49, σlo=14.65)
-    - **P/Ebase**: 聯電 歷史平均估值水準 (σup=33.39, σlo=11.86)
+    - **EPSbase**: 聯電 歷史平均獲利能力 (σup=46.02, σlo=15.46)
+    - **P/Ebase**: 聯電 歷史平均估值水準 (σup=32.25, σlo=12.29)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,9 +79,9 @@ description: 月營收表 聯電 (2303) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **249.5** | <span style="color: #B22222; font-weight: bold;">+17.5</span> | <span style="color: #B22222; font-weight: bold;">+16.4</span> | **91.6** | N/A | N/A |
-| **2026/10** | **252** | <span style="color: #B22222; font-weight: bold;">+18.3</span> | <span style="color: #B22222; font-weight: bold;">+16.3</span> | **111.5** | <span style="color: #FF6347; font-weight: bold;">165.0</span> | <span style="color: #FF7F7F; font-weight: bold;">144.0</span> |
-| **2026/09** | **253.5** | <span style="color: #DC143C; font-weight: bold;">+27.2</span> | <span style="color: #B22222; font-weight: bold;">+16.1</span> | **154.5** | <span style="color: #FF7F7F; font-weight: bold;">168.5</span> | <span style="color: #FF6347; font-weight: bold;">123.0</span> |
+| **2026/11** | **249.5** | <span style="color: #B22222; font-weight: bold;">+17.5</span> | <span style="color: #B22222; font-weight: bold;">+16.4</span> | **91.6** | <span style="color: #FF4500; font-weight: bold;">111.0</span> | <span style="color: #FF4500; font-weight: bold;">79.4</span> |
+| **2026/10** | **252** | <span style="color: #B22222; font-weight: bold;">+18.3</span> | <span style="color: #B22222; font-weight: bold;">+16.3</span> | **111.5** | <span style="color: #FF6347; font-weight: bold;">165.0</span> | <span style="color: #FF6347; font-weight: bold;">107.0</span> |
+| **2026/09** | **253.5** | <span style="color: #DC143C; font-weight: bold;">+27.2</span> | <span style="color: #B22222; font-weight: bold;">+16.1</span> | **154.5** | <span style="color: #FF7F7F; font-weight: bold;">168.5</span> | <span style="color: #FF7F7F; font-weight: bold;">123.0</span> |
 | **2026/08** | **250.4** | <span style="color: #FF4500; font-weight: bold;">+30.7</span> | <span style="color: #B22222; font-weight: bold;">+14.7</span> | **129** | <span style="color: #FF6347; font-weight: bold;">130.5</span> | <span style="color: #FF6347; font-weight: bold;">112.0</span> |
 | **2026/07** | **238.4** | <span style="color: #B22222; font-weight: bold;">+19</span> | <span style="color: #B22222; font-weight: bold;">+12.4</span> | **121** | <span style="color: #FF7F7F; font-weight: bold;">173.0</span> | <span style="color: #FF6347; font-weight: bold;">102.5</span> |
 | **2026/06** | **231.2** | <span style="color: #DC143C; font-weight: bold;">+22.8</span> | <span style="color: #B22222; font-weight: bold;">+11.3</span> | **164.5** | <span style="color: #FF7F7F; font-weight: bold;">185.5</span> | <span style="color: #FF6347; font-weight: bold;">116.5</span> |
@@ -95,7 +95,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2025/10** | **212.9** | <span style="color: #002818; font-weight: bold;">-0.35</span> | <span style="color: #8B0000; font-weight: bold;">+1.94</span> | **46.4** | <span style="color: #8B0000; font-weight: bold;">46.85</span> | <span style="color: #B22222; font-weight: bold;">43.2</span> |
 | **2025/09** | **199.3** | <span style="color: #8B0000; font-weight: bold;">+5.19</span> | <span style="color: #8B0000; font-weight: bold;">+2.22</span> | **45.55** | <span style="color: #8B0000; font-weight: bold;">47.3</span> | <span style="color: #8B0000; font-weight: bold;">40.4</span> |
 | **2025/08** | **191.6** | <span style="color: #002818; font-weight: bold;">-7.19</span> | <span style="color: #8B0000; font-weight: bold;">+1.85</span> | **40.5** | <span style="color: #8B0000; font-weight: bold;">42.5</span> | <span style="color: #8B0000; font-weight: bold;">40.1</span> |
-| **2025/07** | **200.4** | <span style="color: #002818; font-weight: bold;">-4.1</span> | <span style="color: #8B0000; font-weight: bold;">+3.27</span> | **41.55** | <span style="color: #8B0000; font-weight: bold;">44.95</span> | <span style="color: #8B0000; font-weight: bold;">41.55</span> |
+| **2025/07** | **200.4** | <span style="color: #002818; font-weight: bold;">-4.1</span> | <span style="color: #8B0000; font-weight: bold;">+3.27</span> | **41.55** | <span style="color: #8B0000; font-weight: bold;">44.95</span> | <span style="color: #B22222; font-weight: bold;">41.55</span> |
 | **2025/06** | **188.2** | <span style="color: #8B0000; font-weight: bold;">+7.26</span> | <span style="color: #8B0000; font-weight: bold;">+4.65</span> | **44.2** | <span style="color: #8B0000; font-weight: bold;">48.8</span> | <span style="color: #B22222; font-weight: bold;">42.5</span> |
 | **2025/05** | **194.8** | <span style="color: #002818; font-weight: bold;">-0.15</span> | <span style="color: #8B0000; font-weight: bold;">+4.16</span> | **46.75** | <span style="color: #8B0000; font-weight: bold;">49.8</span> | <span style="color: #B22222; font-weight: bold;">44.6</span> |
 | **2025/04** | **204.5** | <span style="color: #8B0000; font-weight: bold;">+3.61</span> | <span style="color: #8B0000; font-weight: bold;">+5.29</span> | **45.2** | <span style="color: #8B0000; font-weight: bold;">48.0</span> | <span style="color: #8B0000; font-weight: bold;">39.5</span> |
@@ -113,7 +113,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2024/04** | **197.4** | <span style="color: #8B0000; font-weight: bold;">+6.93</span> | <span style="color: #8B0000; font-weight: bold;">+2.34</span> | **50.7** | <span style="color: #B22222; font-weight: bold;">53.6</span> | <span style="color: #B22222; font-weight: bold;">48.3</span> |
 | **2024/03** | **181.7** | <span style="color: #8B0000; font-weight: bold;">+2.7</span> | <span style="color: #8B0000; font-weight: bold;">+0.77</span> | **52.2** | <span style="color: #B22222; font-weight: bold;">54.3</span> | <span style="color: #B22222; font-weight: bold;">48.3</span> |
 | **2024/02** | **174.5** | <span style="color: #8B0000; font-weight: bold;">+3.07</span> | <span style="color: #002818; font-weight: bold;">-0.15</span> | **48.85** | <span style="color: #8B0000; font-weight: bold;">49.65</span> | <span style="color: #B22222; font-weight: bold;">47.85</span> |
-| **2024/01** | **190.1** | <span style="color: #002818; font-weight: bold;">-2.93</span> | <span style="color: #002818; font-weight: bold;">-2.93</span> | **49** | <span style="color: #B22222; font-weight: bold;">52.8</span> | <span style="color: #B22222; font-weight: bold;">47.55</span> |
+| **2024/01** | **190.1** | <span style="color: #002818; font-weight: bold;">-2.93</span> | <span style="color: #002818; font-weight: bold;">-2.93</span> | **49** | <span style="color: #8B0000; font-weight: bold;">52.8</span> | <span style="color: #B22222; font-weight: bold;">47.55</span> |
 | **2023/12** | **169.8** | <span style="color: #004225; font-weight: bold;">-18.9</span> | <span style="color: #006400; font-weight: bold;">-20.2</span> | **52.6** | <span style="color: #B22222; font-weight: bold;">54.8</span> | <span style="color: #B22222; font-weight: bold;">48.35</span> |
 | **2023/11** | **187.9** | <span style="color: #004225; font-weight: bold;">-16.7</span> | <span style="color: #006400; font-weight: bold;">-20.2</span> | **48.9** | <span style="color: #8B0000; font-weight: bold;">51.2</span> | <span style="color: #B22222; font-weight: bold;">46.35</span> |
 | **2023/10** | **191.9** | <span style="color: #006400; font-weight: bold;">-21.2</span> | <span style="color: #006400; font-weight: bold;">-20.6</span> | **46.2** | <span style="color: #8B0000; font-weight: bold;">49.95</span> | <span style="color: #B22222; font-weight: bold;">44.0</span> |
@@ -121,8 +121,8 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2023/08** | **189.5** | <span style="color: #006400; font-weight: bold;">-25.2</span> | <span style="color: #004225; font-weight: bold;">-20</span> | **45.5** | <span style="color: #8B0000; font-weight: bold;">47.45</span> | <span style="color: #B22222; font-weight: bold;">42.4</span> |
 | **2023/07** | **190.6** | <span style="color: #006400; font-weight: bold;">-23.2</span> | <span style="color: #004225; font-weight: bold;">-19.2</span> | **47** | <span style="color: #8B0000; font-weight: bold;">49.2</span> | <span style="color: #B22222; font-weight: bold;">44.7</span> |
 | **2023/06** | **190.6** | <span style="color: #006400; font-weight: bold;">-23.2</span> | <span style="color: #004225; font-weight: bold;">-18.4</span> | **48.5** | <span style="color: #B22222; font-weight: bold;">54.6</span> | <span style="color: #B22222; font-weight: bold;">48.05</span> |
-| **2023/05** | **187.8** | <span style="color: #006400; font-weight: bold;">-23.1</span> | <span style="color: #004225; font-weight: bold;">-17.4</span> | **51.8** | <span style="color: #B22222; font-weight: bold;">52.8</span> | <span style="color: #B22222; font-weight: bold;">47.9</span> |
-| **2023/04** | **184.6** | <span style="color: #004225; font-weight: bold;">-19</span> | <span style="color: #004225; font-weight: bold;">-15.7</span> | **49.1** | <span style="color: #B22222; font-weight: bold;">53.0</span> | <span style="color: #B22222; font-weight: bold;">47.8</span> |
+| **2023/05** | **187.8** | <span style="color: #006400; font-weight: bold;">-23.1</span> | <span style="color: #004225; font-weight: bold;">-17.4</span> | **51.8** | <span style="color: #8B0000; font-weight: bold;">52.8</span> | <span style="color: #B22222; font-weight: bold;">47.9</span> |
+| **2023/04** | **184.6** | <span style="color: #004225; font-weight: bold;">-19</span> | <span style="color: #004225; font-weight: bold;">-15.7</span> | **49.1** | <span style="color: #8B0000; font-weight: bold;">53.0</span> | <span style="color: #B22222; font-weight: bold;">47.8</span> |
 | **2023/03** | **176.9** | <span style="color: #006400; font-weight: bold;">-20.1</span> | <span style="color: #004225; font-weight: bold;">-14.5</span> | **52.9** | <span style="color: #B22222; font-weight: bold;">53.7</span> | <span style="color: #B22222; font-weight: bold;">48.95</span> |
 | **2023/02** | **169.3** | <span style="color: #004225; font-weight: bold;">-18.6</span> | <span style="color: #004225; font-weight: bold;">-11.5</span> | **49.95** | <span style="color: #8B0000; font-weight: bold;">51.2</span> | <span style="color: #B22222; font-weight: bold;">48.35</span> |
 | **2023/01** | **195.9** | <span style="color: #002818; font-weight: bold;">-4.31</span> | <span style="color: #002818; font-weight: bold;">-4.31</span> | **48.8** | <span style="color: #8B0000; font-weight: bold;">49.1</span> | <span style="color: #8B0000; font-weight: bold;">40.25</span> |
@@ -132,9 +132,9 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2022/09** | **252.2** | <span style="color: #FF4500; font-weight: bold;">+34.5</span> | <span style="color: #FF4500; font-weight: bold;">+37</span> | **35.75** | <span style="color: #8B0000; font-weight: bold;">40.95</span> | <span style="color: #8B0000; font-weight: bold;">35.05</span> |
 | **2022/08** | **253.5** | <span style="color: #FF4500; font-weight: bold;">+34.9</span> | <span style="color: #FF4500; font-weight: bold;">+37.4</span> | **41.1** | <span style="color: #8B0000; font-weight: bold;">43.6</span> | <span style="color: #8B0000; font-weight: bold;">38.8</span> |
 | **2022/07** | **248.3** | <span style="color: #FF4500; font-weight: bold;">+35.2</span> | <span style="color: #FF4500; font-weight: bold;">+37.8</span> | **40.15** | <span style="color: #8B0000; font-weight: bold;">43.05</span> | <span style="color: #8B0000; font-weight: bold;">36.75</span> |
-| **2022/06** | **248.3** | <span style="color: #FF6347; font-weight: bold;">+43.2</span> | <span style="color: #FF4500; font-weight: bold;">+38.2</span> | **39.15** | <span style="color: #B22222; font-weight: bold;">52.7</span> | <span style="color: #8B0000; font-weight: bold;">39.15</span> |
+| **2022/06** | **248.3** | <span style="color: #FF6347; font-weight: bold;">+43.2</span> | <span style="color: #FF4500; font-weight: bold;">+38.2</span> | **39.15** | <span style="color: #8B0000; font-weight: bold;">52.7</span> | <span style="color: #8B0000; font-weight: bold;">39.15</span> |
 | **2022/05** | **244.3** | <span style="color: #FF6347; font-weight: bold;">+42.1</span> | <span style="color: #FF4500; font-weight: bold;">+37.2</span> | **51.4** | <span style="color: #8B0000; font-weight: bold;">51.5</span> | <span style="color: #B22222; font-weight: bold;">46.85</span> |
-| **2022/04** | **228** | <span style="color: #FF4500; font-weight: bold;">+39.2</span> | <span style="color: #FF4500; font-weight: bold;">+35.8</span> | **47.8** | <span style="color: #B22222; font-weight: bold;">53.1</span> | <span style="color: #B22222; font-weight: bold;">43.55</span> |
+| **2022/04** | **228** | <span style="color: #FF4500; font-weight: bold;">+39.2</span> | <span style="color: #FF4500; font-weight: bold;">+35.8</span> | **47.8** | <span style="color: #8B0000; font-weight: bold;">53.1</span> | <span style="color: #B22222; font-weight: bold;">43.55</span> |
 | **2022/03** | **221.4** | <span style="color: #FF4500; font-weight: bold;">+33.2</span> | <span style="color: #FF4500; font-weight: bold;">+34.7</span> | **54** | <span style="color: #B22222; font-weight: bold;">54.5</span> | <span style="color: #B22222; font-weight: bold;">49.5</span> |
 | **2022/02** | **208.1** | <span style="color: #FF4500; font-weight: bold;">+39.2</span> | <span style="color: #FF4500; font-weight: bold;">+35.4</span> | **52.1** | <span style="color: #B22222; font-weight: bold;">57.0</span> | <span style="color: #B22222; font-weight: bold;">51.7</span> |
 | **2022/01** | **204.7** | <span style="color: #FF4500; font-weight: bold;">+31.8</span> | <span style="color: #FF4500; font-weight: bold;">+31.8</span> | **57.3** | <span style="color: #B22222; font-weight: bold;">65.5</span> | <span style="color: #B22222; font-weight: bold;">56.1</span> |
@@ -223,7 +223,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2015/02** | **120.6** | <span style="color: #B22222; font-weight: bold;">+16.6</span> | <span style="color: #DC143C; font-weight: bold;">+22.2</span> | **16** | <span style="color: #004225; font-weight: bold;">16.05</span> | <span style="color: #004225; font-weight: bold;">15.35</span> |
 | **2015/01** | **128.8** | <span style="color: #DC143C; font-weight: bold;">+28</span> | <span style="color: #DC143C; font-weight: bold;">+28</span> | **15.4** | <span style="color: #004225; font-weight: bold;">16.1</span> | <span style="color: #004225; font-weight: bold;">14.65</span> |
 | **2014/12** | **122** | <span style="color: #DC143C; font-weight: bold;">+23.2</span> | <span style="color: #B22222; font-weight: bold;">+13.1</span> | **14.75** | <span style="color: #004225; font-weight: bold;">15.0</span> | <span style="color: #004225; font-weight: bold;">13.4</span> |
-| **2014/11** | **115.4** | <span style="color: #B22222; font-weight: bold;">+11.5</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **13.75** | <span style="color: #006400; font-weight: bold;">14.25</span> | <span style="color: #006400; font-weight: bold;">13.05</span> |
+| **2014/11** | **115.4** | <span style="color: #B22222; font-weight: bold;">+11.5</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **13.75** | <span style="color: #006400; font-weight: bold;">14.25</span> | <span style="color: #004225; font-weight: bold;">13.05</span> |
 | **2014/10** | **135** | <span style="color: #DC143C; font-weight: bold;">+28.9</span> | <span style="color: #B22222; font-weight: bold;">+12.3</span> | **13.4** | <span style="color: #006400; font-weight: bold;">13.4</span> | <span style="color: #006400; font-weight: bold;">12.05</span> |
 | **2014/09** | **122.6** | <span style="color: #B22222; font-weight: bold;">+13</span> | <span style="color: #B22222; font-weight: bold;">+10.4</span> | **12.6** | <span style="color: #006400; font-weight: bold;">13.85</span> | <span style="color: #006400; font-weight: bold;">12.35</span> |
 | **2014/08** | **114.2** | <span style="color: #8B0000; font-weight: bold;">+3.79</span> | <span style="color: #B22222; font-weight: bold;">+10.1</span> | **13.65** | <span style="color: #006400; font-weight: bold;">13.85</span> | <span style="color: #006400; font-weight: bold;">13.0</span> |
@@ -286,14 +286,14 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2009/11** | **91.56** | <span style="color: #FF7F7F; font-weight: bold;">+52</span> | <span style="color: #002818; font-weight: bold;">-9.77</span> | **15.8** | <span style="color: #004225; font-weight: bold;">17.1</span> | <span style="color: #004225; font-weight: bold;">15.5</span> |
 | **2009/10** | **92.97** | <span style="color: #B22222; font-weight: bold;">+17.6</span> | <span style="color: #004225; font-weight: bold;">-14.3</span> | **16.2** | <span style="color: #004225; font-weight: bold;">17.15</span> | <span style="color: #004225; font-weight: bold;">15.1</span> |
 | **2009/09** | **95.35** | <span style="color: #B22222; font-weight: bold;">+18.4</span> | <span style="color: #004225; font-weight: bold;">-17.7</span> | **15.75** | <span style="color: #004225; font-weight: bold;">16.5</span> | <span style="color: #004225; font-weight: bold;">13.5</span> |
-| **2009/08** | **90.62** | <span style="color: #B22222; font-weight: bold;">+11</span> | <span style="color: #006400; font-weight: bold;">-22.1</span> | **13.5** | <span style="color: #006400; font-weight: bold;">14.85</span> | <span style="color: #006400; font-weight: bold;">12.6</span> |
+| **2009/08** | **90.62** | <span style="color: #B22222; font-weight: bold;">+11</span> | <span style="color: #006400; font-weight: bold;">-22.1</span> | **13.5** | <span style="color: #004225; font-weight: bold;">14.85</span> | <span style="color: #006400; font-weight: bold;">12.6</span> |
 | **2009/07** | **88.1** | <span style="color: #8B0000; font-weight: bold;">+3.2</span> | <span style="color: #006400; font-weight: bold;">-26.8</span> | **14.55** | <span style="color: #006400; font-weight: bold;">14.65</span> | <span style="color: #006400; font-weight: bold;">10.8</span> |
 | **2009/06** | **82.36** | <span style="color: #8B0000; font-weight: bold;">+1.62</span> | <span style="color: #228B22; font-weight: bold;">-32</span> | **11** | <span style="color: #006400; font-weight: bold;">13.85</span> | <span style="color: #006400; font-weight: bold;">10.1</span> |
 | **2009/05** | **75.14** | <span style="color: #004225; font-weight: bold;">-12.7</span> | <span style="color: #228B22; font-weight: bold;">-38.6</span> | **13** | <span style="color: #004225; font-weight: bold;">14.95</span> | <span style="color: #006400; font-weight: bold;">12.8</span> |
 | **2009/04** | **68.77** | <span style="color: #004225; font-weight: bold;">-19.3</span> | <span style="color: #32CD32; font-weight: bold;">-45.5</span> | **12.4** | <span style="color: #006400; font-weight: bold;">13.3</span> | <span style="color: #006400; font-weight: bold;">10.35</span> |
 | **2009/03** | **45.41** | <span style="color: #32CD32; font-weight: bold;">-46.6</span> | <span style="color: #90EE90; font-weight: bold;">-54.8</span> | **11.1** | <span style="color: #006400; font-weight: bold;">12.5</span> | <span style="color: #006400; font-weight: bold;">7.58</span> |
-| **2009/02** | **31.44** | <span style="color: #90EE90; font-weight: bold;">-56.9</span> | <span style="color: #90EE90; font-weight: bold;">-59.4</span> | **7.84** | <span style="color: #006400; font-weight: bold;">8.86</span> | <span style="color: #228B22; font-weight: bold;">7.13</span> |
-| **2009/01** | **31.53** | <span style="color: #90EE90; font-weight: bold;">-61.6</span> | <span style="color: #90EE90; font-weight: bold;">-61.6</span> | **7.3** | <span style="color: #006400; font-weight: bold;">8.1</span> | <span style="color: #228B22; font-weight: bold;">6.96</span> |
+| **2009/02** | **31.44** | <span style="color: #90EE90; font-weight: bold;">-56.9</span> | <span style="color: #90EE90; font-weight: bold;">-59.4</span> | **7.84** | <span style="color: #006400; font-weight: bold;">8.86</span> | <span style="color: #006400; font-weight: bold;">7.13</span> |
+| **2009/01** | **31.53** | <span style="color: #90EE90; font-weight: bold;">-61.6</span> | <span style="color: #90EE90; font-weight: bold;">-61.6</span> | **7.3** | <span style="color: #006400; font-weight: bold;">8.1</span> | <span style="color: #006400; font-weight: bold;">6.96</span> |
 | **2008/12** | **46.1** | <span style="color: #32CD32; font-weight: bold;">-45.5</span> | <span style="color: #004225; font-weight: bold;">-13.3</span> | **7.43** | <span style="color: #006400; font-weight: bold;">8.13</span> | <span style="color: #228B22; font-weight: bold;">6.8</span> |
 | **2008/11** | **60.25** | <span style="color: #228B22; font-weight: bold;">-33.3</span> | <span style="color: #004225; font-weight: bold;">-10.6</span> | **8.1** | <span style="color: #006400; font-weight: bold;">9.52</span> | <span style="color: #228B22; font-weight: bold;">6.6</span> |
 | **2008/10** | **79.07** | <span style="color: #006400; font-weight: bold;">-21.9</span> | <span style="color: #002818; font-weight: bold;">-8.27</span> | **9.15** | <span style="color: #006400; font-weight: bold;">10.75</span> | <span style="color: #006400; font-weight: bold;">7.25</span> |
@@ -317,7 +317,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 | **2007/04** | **81.31** | <span style="color: #002818; font-weight: bold;">-3.92</span> | <span style="color: #002818; font-weight: bold;">-5.15</span> | **19.1** | <span style="color: #004225; font-weight: bold;">19.8</span> | <span style="color: #004225; font-weight: bold;">19.0</span> |
 | **2007/03** | **75.49** | <span style="color: #004225; font-weight: bold;">-10.7</span> | <span style="color: #002818; font-weight: bold;">-5.57</span> | **19.1** | <span style="color: #004225; font-weight: bold;">19.9</span> | <span style="color: #004225; font-weight: bold;">18.5</span> |
 | **2007/02** | **72.39** | <span style="color: #002818; font-weight: bold;">-3.74</span> | <span style="color: #002818; font-weight: bold;">-2.84</span> | **20.2** | <span style="color: #004225; font-weight: bold;">20.9</span> | <span style="color: #002818; font-weight: bold;">19.95</span> |
-| **2007/01** | **82.37** | <span style="color: #002818; font-weight: bold;">-2.03</span> | <span style="color: #002818; font-weight: bold;">-2.03</span> | **20.65** | <span style="color: #002818; font-weight: bold;">22.4</span> | <span style="color: #002818; font-weight: bold;">19.25</span> |
+| **2007/01** | **82.37** | <span style="color: #002818; font-weight: bold;">-2.03</span> | <span style="color: #002818; font-weight: bold;">-2.03</span> | **20.65** | <span style="color: #004225; font-weight: bold;">22.4</span> | <span style="color: #002818; font-weight: bold;">19.25</span> |
 
 </div>
 
@@ -413,7 +413,7 @@ description: 月營收表 聯電 (2303) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

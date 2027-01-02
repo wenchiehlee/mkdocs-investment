@@ -25,7 +25,7 @@ description: 月營收表 奇偶 (3356) - 自動產生
     **:building_construction: 公司名稱**: 奇偶  
     **:identification_card: 股票代號**: 3356  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 奇偶 (3356) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **44.56** | **93.79** | **170.66** |
-| **P/E倍數** | **37.35** | **79.63** | **141.52** |
+| **EPS(元)** | **44.62** | **92.93** | **170.60** |
+| **P/E倍數** | **37.34** | **78.79** | **141.37** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 奇偶 歷史平均獲利能力 (σup=76.87, σlo=49.23)
-    - **P/Ebase**: 奇偶 歷史平均估值水準 (σup=61.90, σlo=42.28)
+    - **EPSbase**: 奇偶 歷史平均獲利能力 (σup=77.67, σlo=48.30)
+    - **P/Ebase**: 奇偶 歷史平均估值水準 (σup=62.58, σlo=41.44)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 奇偶 (3356) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **1.11** | <span style="color: #FF4500; font-weight: bold;">+36.1</span> | <span style="color: #DC143C; font-weight: bold;">+20.5</span> | **56.7** | N/A | N/A |
-| **2026/10** | **1.22** | <span style="color: #DC143C; font-weight: bold;">+23.6</span> | <span style="color: #B22222; font-weight: bold;">+19</span> | **69.7** | <span style="color: #002818; font-weight: bold;">69.8</span> | <span style="color: #002818; font-weight: bold;">65.4</span> |
+| **2026/11** | **1.11** | <span style="color: #FF4500; font-weight: bold;">+36.1</span> | <span style="color: #DC143C; font-weight: bold;">+20.5</span> | **56.7** | <span style="color: #002818; font-weight: bold;">70.5</span> | <span style="color: #004225; font-weight: bold;">53.9</span> |
+| **2026/10** | **1.22** | <span style="color: #DC143C; font-weight: bold;">+23.6</span> | <span style="color: #B22222; font-weight: bold;">+19</span> | **69.7** | <span style="color: #002818; font-weight: bold;">77.8</span> | <span style="color: #002818; font-weight: bold;">65.4</span> |
 | **2026/09** | **1.27** | <span style="color: #FF6347; font-weight: bold;">+45.4</span> | <span style="color: #B22222; font-weight: bold;">+18.4</span> | **66** | <span style="color: #002818; font-weight: bold;">72.9</span> | <span style="color: #002818; font-weight: bold;">59.2</span> |
 | **2026/08** | **0.878** | <span style="color: #DC143C; font-weight: bold;">+20.6</span> | <span style="color: #B22222; font-weight: bold;">+14.8</span> | **62.7** | <span style="color: #004225; font-weight: bold;">67.3</span> | <span style="color: #004225; font-weight: bold;">55.6</span> |
 | **2026/07** | **1.04** | <span style="color: #FF4500; font-weight: bold;">+35.5</span> | <span style="color: #B22222; font-weight: bold;">+14</span> | **57.7** | <span style="color: #004225; font-weight: bold;">64.3</span> | <span style="color: #004225; font-weight: bold;">52.2</span> |
@@ -203,7 +203,7 @@ description: 月營收表 奇偶 (3356) - 自動產生
 | **2016/10** | **1.44** | <span style="color: #006400; font-weight: bold;">-22.2</span> | <span style="color: #002818; font-weight: bold;">-9.47</span> | **47.5** | <span style="color: #004225; font-weight: bold;">50.4</span> | <span style="color: #004225; font-weight: bold;">41.2</span> |
 | **2016/09** | **1.53** | <span style="color: #004225; font-weight: bold;">-11.8</span> | <span style="color: #002818; font-weight: bold;">-7.82</span> | **49.25** | <span style="color: #004225; font-weight: bold;">53.5</span> | <span style="color: #004225; font-weight: bold;">49.1</span> |
 | **2016/08** | **1.68** | <span style="color: #002818; font-weight: bold;">-2.44</span> | <span style="color: #002818; font-weight: bold;">-7.52</span> | **52.9** | <span style="color: #004225; font-weight: bold;">66.0</span> | <span style="color: #004225; font-weight: bold;">48.5</span> |
-| **2016/07** | **1.42** | <span style="color: #006400; font-weight: bold;">-27.4</span> | <span style="color: #002818; font-weight: bold;">-8.23</span> | **63** | <span style="color: #004225; font-weight: bold;">64.7</span> | <span style="color: #004225; font-weight: bold;">58.3</span> |
+| **2016/07** | **1.42** | <span style="color: #006400; font-weight: bold;">-27.4</span> | <span style="color: #002818; font-weight: bold;">-8.23</span> | **63** | <span style="color: #004225; font-weight: bold;">64.7</span> | <span style="color: #002818; font-weight: bold;">58.3</span> |
 | **2016/06** | **1.74** | <span style="color: #002818; font-weight: bold;">-4.06</span> | <span style="color: #002818; font-weight: bold;">-4.36</span> | **59** | <span style="color: #004225; font-weight: bold;">62.4</span> | <span style="color: #004225; font-weight: bold;">57.5</span> |
 | **2016/05** | **1.69** | <span style="color: #8B0000; font-weight: bold;">+2.46</span> | <span style="color: #002818; font-weight: bold;">-4.09</span> | **62.2** | <span style="color: #004225; font-weight: bold;">68.3</span> | <span style="color: #004225; font-weight: bold;">55.0</span> |
 | **2016/04** | **1.6** | <span style="color: #002818; font-weight: bold;">-2.92</span> | <span style="color: #002818; font-weight: bold;">-5.65</span> | **68.3** | <span style="color: #002818; font-weight: bold;">73.0</span> | <span style="color: #002818; font-weight: bold;">68.0</span> |
@@ -212,8 +212,8 @@ description: 月營收表 奇偶 (3356) - 自動產生
 | **2016/01** | **1.67** | <span style="color: #002818; font-weight: bold;">-3.72</span> | <span style="color: #002818; font-weight: bold;">-3.72</span> | **71.9** | <span style="color: #002818; font-weight: bold;">72.6</span> | <span style="color: #002818; font-weight: bold;">68.0</span> |
 | **2015/12** | **1.63** | <span style="color: #002818; font-weight: bold;">-6.77</span> | <span style="color: #002818; font-weight: bold;">-4.84</span> | **72** | <span style="color: #002818; font-weight: bold;">75.0</span> | <span style="color: #002818; font-weight: bold;">69.4</span> |
 | **2015/11** | **1.81** | <span style="color: #002818; font-weight: bold;">-2.42</span> | <span style="color: #002818; font-weight: bold;">-4.67</span> | **73.7** | <span style="color: #002818; font-weight: bold;">81.7</span> | <span style="color: #002818; font-weight: bold;">73.7</span> |
-| **2015/10** | **1.85** | <span style="color: #002818; font-weight: bold;">-6.86</span> | <span style="color: #002818; font-weight: bold;">-4.89</span> | **80.7** | <span style="color: #002818; font-weight: bold;">85.0</span> | <span style="color: #002818; font-weight: bold;">79.0</span> |
-| **2015/09** | **1.74** | <span style="color: #002818; font-weight: bold;">-8.91</span> | <span style="color: #002818; font-weight: bold;">-4.65</span> | **92.5** | <span style="color: #002818; font-weight: bold;">93.0</span> | <span style="color: #002818; font-weight: bold;">77.0</span> |
+| **2015/10** | **1.85** | <span style="color: #002818; font-weight: bold;">-6.86</span> | <span style="color: #002818; font-weight: bold;">-4.89</span> | **80.7** | <span style="color: #002818; font-weight: bold;">85.0</span> | <span style="color: #8B0000; font-weight: bold;">79.0</span> |
+| **2015/09** | **1.74** | <span style="color: #002818; font-weight: bold;">-8.91</span> | <span style="color: #002818; font-weight: bold;">-4.65</span> | **92.5** | <span style="color: #8B0000; font-weight: bold;">93.0</span> | <span style="color: #002818; font-weight: bold;">77.0</span> |
 | **2015/08** | **1.72** | <span style="color: #8B0000; font-weight: bold;">+0.86</span> | <span style="color: #002818; font-weight: bold;">-4.1</span> | **77.9** | <span style="color: #002818; font-weight: bold;">84.6</span> | <span style="color: #002818; font-weight: bold;">69.7</span> |
 | **2015/07** | **1.96** | <span style="color: #8B0000; font-weight: bold;">+2.45</span> | <span style="color: #002818; font-weight: bold;">-4.76</span> | **82.3** | <span style="color: #8B0000; font-weight: bold;">97.9</span> | <span style="color: #8B0000; font-weight: bold;">80.4</span> |
 | **2015/06** | **1.82** | <span style="color: #002818; font-weight: bold;">-4.1</span> | <span style="color: #002818; font-weight: bold;">-6</span> | **93.1** | <span style="color: #8B0000; font-weight: bold;">107.0</span> | <span style="color: #8B0000; font-weight: bold;">85.5</span> |
@@ -413,7 +413,7 @@ description: 月營收表 奇偶 (3356) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

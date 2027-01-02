@@ -25,7 +25,7 @@ description: 月營收表 博弘 (6997) - 自動產生
     **:building_construction: 公司名稱**: 博弘  
     **:identification_card: 股票代號**: 6997  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 博弘 (6997) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **79.97** | **101.49** | **123.87** |
-| **P/E倍數** | **72.80** | **90.49** | **108.89** |
+| **EPS(元)** | **79.52** | **99.64** | **123.56** |
+| **P/E倍數** | **70.46** | **88.21** | **108.43** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 博弘 歷史平均獲利能力 (σup=22.38, σlo=21.52)
-    - **P/Ebase**: 博弘 歷史平均估值水準 (σup=18.40, σlo=17.69)
+    - **EPSbase**: 博弘 歷史平均獲利能力 (σup=23.92, σlo=20.12)
+    - **P/Ebase**: 博弘 歷史平均估值水準 (σup=20.22, σlo=17.75)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,16 +79,16 @@ description: 月營收表 博弘 (6997) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **5.11** | <span style="color: #B22222; font-weight: bold;">+14.7</span> | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | **66** | N/A | N/A |
-| **2026/10** | **5.54** | <span style="color: #FF4500; font-weight: bold;">+39</span> | <span style="color: #FF4500; font-weight: bold;">+30.4</span> | **69.7** | <span style="color: #006400; font-weight: bold;">69.3</span> | <span style="color: #006400; font-weight: bold;">66.0</span> |
-| **2026/09** | **4.72** | <span style="color: #DC143C; font-weight: bold;">+21.9</span> | <span style="color: #DC143C; font-weight: bold;">+29.4</span> | **67** | <span style="color: #006400; font-weight: bold;">69.3</span> | <span style="color: #006400; font-weight: bold;">66.5</span> |
+| **2026/11** | **5.11** | <span style="color: #B22222; font-weight: bold;">+14.7</span> | <span style="color: #DC143C; font-weight: bold;">+28.7</span> | **66** | <span style="color: #006400; font-weight: bold;">72.1</span> | <span style="color: #228B22; font-weight: bold;">61.0</span> |
+| **2026/10** | **5.54** | <span style="color: #FF4500; font-weight: bold;">+39</span> | <span style="color: #FF4500; font-weight: bold;">+30.4</span> | **69.7** | <span style="color: #006400; font-weight: bold;">70.7</span> | <span style="color: #006400; font-weight: bold;">66.0</span> |
+| **2026/09** | **4.72** | <span style="color: #DC143C; font-weight: bold;">+21.9</span> | <span style="color: #DC143C; font-weight: bold;">+29.4</span> | **67** | <span style="color: #228B22; font-weight: bold;">69.3</span> | <span style="color: #006400; font-weight: bold;">66.5</span> |
 | **2026/08** | **4.74** | <span style="color: #DC143C; font-weight: bold;">+25.5</span> | <span style="color: #FF4500; font-weight: bold;">+30.4</span> | **68** | <span style="color: #006400; font-weight: bold;">76.6</span> | <span style="color: #006400; font-weight: bold;">68.0</span> |
 | **2026/07** | **5.04** | <span style="color: #FF6347; font-weight: bold;">+41.2</span> | <span style="color: #FF4500; font-weight: bold;">+31.2</span> | **71** | <span style="color: #006400; font-weight: bold;">77.6</span> | <span style="color: #006400; font-weight: bold;">68.5</span> |
-| **2026/06** | **4.92** | <span style="color: #FF6347; font-weight: bold;">+47.2</span> | <span style="color: #DC143C; font-weight: bold;">+29.4</span> | **73** | <span style="color: #006400; font-weight: bold;">78.6</span> | <span style="color: #006400; font-weight: bold;">70.5</span> |
-| **2026/05** | **5.36** | <span style="color: #FF7F7F; font-weight: bold;">+53</span> | <span style="color: #DC143C; font-weight: bold;">+26.1</span> | **71.5** | <span style="color: #006400; font-weight: bold;">79.6</span> | <span style="color: #006400; font-weight: bold;">66.4</span> |
+| **2026/06** | **4.92** | <span style="color: #FF6347; font-weight: bold;">+47.2</span> | <span style="color: #DC143C; font-weight: bold;">+29.4</span> | **73** | <span style="color: #006400; font-weight: bold;">78.6</span> | <span style="color: #004225; font-weight: bold;">70.5</span> |
+| **2026/05** | **5.36** | <span style="color: #FF7F7F; font-weight: bold;">+53</span> | <span style="color: #DC143C; font-weight: bold;">+26.1</span> | **71.5** | <span style="color: #004225; font-weight: bold;">79.6</span> | <span style="color: #006400; font-weight: bold;">66.4</span> |
 | **2026/04** | **5.52** | <span style="color: #FF7F7F; font-weight: bold;">+56.6</span> | <span style="color: #B22222; font-weight: bold;">+19.3</span> | **79** | <span style="color: #004225; font-weight: bold;">83.5</span> | <span style="color: #004225; font-weight: bold;">78.2</span> |
-| **2026/03** | **3.99** | <span style="color: #B22222; font-weight: bold;">+12.9</span> | <span style="color: #8B0000; font-weight: bold;">+6.81</span> | **80.8** | <span style="color: #004225; font-weight: bold;">87.3</span> | <span style="color: #004225; font-weight: bold;">80.8</span> |
-| **2026/02** | **3.39** | <span style="color: #8B0000; font-weight: bold;">+1.91</span> | <span style="color: #8B0000; font-weight: bold;">+3.72</span> | **87.2** | <span style="color: #004225; font-weight: bold;">90.5</span> | <span style="color: #002818; font-weight: bold;">86.0</span> |
+| **2026/03** | **3.99** | <span style="color: #B22222; font-weight: bold;">+12.9</span> | <span style="color: #8B0000; font-weight: bold;">+6.81</span> | **80.8** | <span style="color: #004225; font-weight: bold;">87.3</span> | <span style="color: #002818; font-weight: bold;">80.8</span> |
+| **2026/02** | **3.39** | <span style="color: #8B0000; font-weight: bold;">+1.91</span> | <span style="color: #8B0000; font-weight: bold;">+3.72</span> | **87.2** | <span style="color: #002818; font-weight: bold;">90.5</span> | <span style="color: #002818; font-weight: bold;">86.0</span> |
 | **2026/01** | **3.82** | <span style="color: #8B0000; font-weight: bold;">+5.39</span> | <span style="color: #8B0000; font-weight: bold;">+5.39</span> | **90** | <span style="color: #002818; font-weight: bold;">91.0</span> | <span style="color: #002818; font-weight: bold;">88.0</span> |
 | **2025/12** | **4** | <span style="color: #B22222; font-weight: bold;">+18.1</span> | <span style="color: #B22222; font-weight: bold;">+11.2</span> | **90.9** | <span style="color: #002818; font-weight: bold;">93.0</span> | <span style="color: #002818; font-weight: bold;">85.3</span> |
 | **2025/11** | **4.46** | <span style="color: #FF4500; font-weight: bold;">+30.7</span> | <span style="color: #B22222; font-weight: bold;">+10.6</span> | **95.7** | <span style="color: #8B0000; font-weight: bold;">104.5</span> | <span style="color: #8B0000; font-weight: bold;">91.6</span> |
@@ -97,7 +97,7 @@ description: 月營收表 博弘 (6997) - 自動產生
 | **2025/08** | **3.78** | <span style="color: #8B0000; font-weight: bold;">+8.64</span> | <span style="color: #8B0000; font-weight: bold;">+6.06</span> | **94.5** | <span style="color: #8B0000; font-weight: bold;">109.0</span> | <span style="color: #8B0000; font-weight: bold;">93.5</span> |
 | **2025/07** | **3.57** | <span style="color: #8B0000; font-weight: bold;">+0.76</span> | <span style="color: #8B0000; font-weight: bold;">+5.67</span> | **107** | <span style="color: #B22222; font-weight: bold;">113.0</span> | <span style="color: #B22222; font-weight: bold;">103.0</span> |
 | **2025/06** | **3.34** | <span style="color: #8B0000; font-weight: bold;">+0.17</span> | <span style="color: #8B0000; font-weight: bold;">+6.56</span> | **112** | <span style="color: #B22222; font-weight: bold;">116.0</span> | <span style="color: #B22222; font-weight: bold;">103.0</span> |
-| **2025/05** | **3.5** | <span style="color: #002818; font-weight: bold;">-0.1</span> | <span style="color: #8B0000; font-weight: bold;">+7.87</span> | **105** | <span style="color: #8B0000; font-weight: bold;">112.0</span> | <span style="color: #B22222; font-weight: bold;">100.0</span> |
+| **2025/05** | **3.5** | <span style="color: #002818; font-weight: bold;">-0.1</span> | <span style="color: #8B0000; font-weight: bold;">+7.87</span> | **105** | <span style="color: #B22222; font-weight: bold;">112.0</span> | <span style="color: #B22222; font-weight: bold;">100.0</span> |
 | **2025/04** | **3.53** | <span style="color: #8B0000; font-weight: bold;">+5.95</span> | <span style="color: #B22222; font-weight: bold;">+10.1</span> | **109.5** | <span style="color: #B22222; font-weight: bold;">123.0</span> | <span style="color: #8B0000; font-weight: bold;">92.2</span> |
 | **2025/03** | **3.54** | <span style="color: #8B0000; font-weight: bold;">+9.64</span> | <span style="color: #B22222; font-weight: bold;">+11.5</span> | **120** | <span style="color: #DC143C; font-weight: bold;">133.5</span> | <span style="color: #FF4500; font-weight: bold;">120.0</span> |
 | **2025/02** | **3.33** | <span style="color: #B22222; font-weight: bold;">+13.4</span> | <span style="color: #B22222; font-weight: bold;">+12.5</span> | **131** | <span style="color: #FF4500; font-weight: bold;">144.0</span> | <span style="color: #FF4500; font-weight: bold;">122.5</span> |
@@ -214,7 +214,7 @@ description: 月營收表 博弘 (6997) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

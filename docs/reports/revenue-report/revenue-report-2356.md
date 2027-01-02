@@ -25,7 +25,7 @@ description: 月營收表 英業達 (2356) - 自動產生
     **:building_construction: 公司名稱**: 英業達  
     **:identification_card: 股票代號**: 2356  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 英業達 (2356) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **19.54** | **27.71** | **51.99** |
-| **P/E倍數** | **16.66** | **24.05** | **40.78** |
+| **EPS(元)** | **19.59** | **27.94** | **52.78** |
+| **P/E倍數** | **16.72** | **24.17** | **41.16** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 英業達 歷史平均獲利能力 (σup=24.28, σlo=8.18)
-    - **P/Ebase**: 英業達 歷史平均估值水準 (σup=16.73, σlo=7.39)
+    - **EPSbase**: 英業達 歷史平均獲利能力 (σup=24.84, σlo=8.35)
+    - **P/Ebase**: 英業達 歷史平均估值水準 (σup=17.00, σlo=7.45)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 英業達 (2356) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **851.4** | <span style="color: #FF7F7F; font-weight: bold;">+63.2</span> | <span style="color: #FF6347; font-weight: bold;">+44.8</span> | **42.4** | N/A | N/A |
-| **2026/10** | **799.7** | <span style="color: #FF6347; font-weight: bold;">+46</span> | <span style="color: #FF6347; font-weight: bold;">+43.1</span> | **59.5** | <span style="color: #DC143C; font-weight: bold;">59.9</span> | <span style="color: #FF4500; font-weight: bold;">56.7</span> |
+| **2026/11** | **851.4** | <span style="color: #FF7F7F; font-weight: bold;">+63.2</span> | <span style="color: #FF6347; font-weight: bold;">+44.8</span> | **42.4** | <span style="color: #DC143C; font-weight: bold;">60.3</span> | <span style="color: #B22222; font-weight: bold;">37.7</span> |
+| **2026/10** | **799.7** | <span style="color: #FF6347; font-weight: bold;">+46</span> | <span style="color: #FF6347; font-weight: bold;">+43.1</span> | **59.5** | <span style="color: #DC143C; font-weight: bold;">63.9</span> | <span style="color: #FF4500; font-weight: bold;">56.3</span> |
 | **2026/09** | **986.4** | <span style="color: #FF7F7F; font-weight: bold;">+62.9</span> | <span style="color: #FF6347; font-weight: bold;">+42.8</span> | **59.5** | <span style="color: #FF4500; font-weight: bold;">68.4</span> | <span style="color: #FF6347; font-weight: bold;">59.2</span> |
 | **2026/08** | **832.7** | <span style="color: #FF4500; font-weight: bold;">+35.8</span> | <span style="color: #FF6347; font-weight: bold;">+40.1</span> | **66.7** | <span style="color: #FF4500; font-weight: bold;">73.5</span> | <span style="color: #FF6347; font-weight: bold;">59.6</span> |
 | **2026/07** | **901.9** | <span style="color: #FF7F7F; font-weight: bold;">+65.7</span> | <span style="color: #FF6347; font-weight: bold;">+40.8</span> | **61.8** | <span style="color: #FF4500; font-weight: bold;">72.8</span> | <span style="color: #FF4500; font-weight: bold;">56.8</span> |
@@ -118,7 +118,7 @@ description: 月營收表 英業達 (2356) - 自動產生
 | **2023/11** | **441.4** | <span style="color: #000000; font-weight: bold;">0</span> | <span style="color: #002818; font-weight: bold;">-6.02</span> | **42.4** | <span style="color: #B22222; font-weight: bold;">45.15</span> | <span style="color: #B22222; font-weight: bold;">40.2</span> |
 | **2023/10** | **404** | <span style="color: #004225; font-weight: bold;">-19.7</span> | <span style="color: #002818; font-weight: bold;">-6.6</span> | **40.2** | <span style="color: #DC143C; font-weight: bold;">53.1</span> | <span style="color: #B22222; font-weight: bold;">40.05</span> |
 | **2023/09** | **475.3** | <span style="color: #002818; font-weight: bold;">-6.74</span> | <span style="color: #002818; font-weight: bold;">-4.99</span> | **49** | <span style="color: #DC143C; font-weight: bold;">57.5</span> | <span style="color: #DC143C; font-weight: bold;">47.2</span> |
-| **2023/08** | **464.8** | <span style="color: #8B0000; font-weight: bold;">+4.74</span> | <span style="color: #002818; font-weight: bold;">-4.74</span> | **56.4** | <span style="color: #FF4500; font-weight: bold;">65.0</span> | <span style="color: #FF4500; font-weight: bold;">52.4</span> |
+| **2023/08** | **464.8** | <span style="color: #8B0000; font-weight: bold;">+4.74</span> | <span style="color: #002818; font-weight: bold;">-4.74</span> | **56.4** | <span style="color: #DC143C; font-weight: bold;">65.0</span> | <span style="color: #FF4500; font-weight: bold;">52.4</span> |
 | **2023/07** | **418.3** | <span style="color: #004225; font-weight: bold;">-11.2</span> | <span style="color: #002818; font-weight: bold;">-6.09</span> | **63.7** | <span style="color: #FF4500; font-weight: bold;">73.5</span> | <span style="color: #DC143C; font-weight: bold;">43.95</span> |
 | **2023/06** | **477.2** | <span style="color: #002818; font-weight: bold;">-8.36</span> | <span style="color: #002818; font-weight: bold;">-5.18</span> | **43.2** | <span style="color: #B22222; font-weight: bold;">47.35</span> | <span style="color: #B22222; font-weight: bold;">35.3</span> |
 | **2023/05** | **460.6** | <span style="color: #B22222; font-weight: bold;">+16.6</span> | <span style="color: #002818; font-weight: bold;">-4.4</span> | **36.85** | <span style="color: #8B0000; font-weight: bold;">39.0</span> | <span style="color: #8B0000; font-weight: bold;">29.1</span> |
@@ -141,12 +141,12 @@ description: 月營收表 英業達 (2356) - 自動產生
 | **2021/12** | **521.6** | <span style="color: #DC143C; font-weight: bold;">+20.7</span> | <span style="color: #8B0000; font-weight: bold;">+2.25</span> | **24.95** | <span style="color: #002818; font-weight: bold;">26.3</span> | <span style="color: #8B0000; font-weight: bold;">24.65</span> |
 | **2021/11** | **479.9** | <span style="color: #B22222; font-weight: bold;">+19.5</span> | <span style="color: #8B0000; font-weight: bold;">+0.53</span> | **25.8** | <span style="color: #002818; font-weight: bold;">27.1</span> | <span style="color: #8B0000; font-weight: bold;">25.5</span> |
 | **2021/10** | **478.5** | <span style="color: #B22222; font-weight: bold;">+13.6</span> | <span style="color: #002818; font-weight: bold;">-1.25</span> | **26.55** | <span style="color: #002818; font-weight: bold;">26.95</span> | <span style="color: #8B0000; font-weight: bold;">25.15</span> |
-| **2021/09** | **508.8** | <span style="color: #002818; font-weight: bold;">-2.05</span> | <span style="color: #002818; font-weight: bold;">-2.89</span> | **25.8** | <span style="color: #002818; font-weight: bold;">26.4</span> | <span style="color: #8B0000; font-weight: bold;">24.1</span> |
+| **2021/09** | **508.8** | <span style="color: #002818; font-weight: bold;">-2.05</span> | <span style="color: #002818; font-weight: bold;">-2.89</span> | **25.8** | <span style="color: #002818; font-weight: bold;">26.4</span> | <span style="color: #002818; font-weight: bold;">24.1</span> |
 | **2021/08** | **486.9** | <span style="color: #8B0000; font-weight: bold;">+8.83</span> | <span style="color: #002818; font-weight: bold;">-3.02</span> | **24.3** | <span style="color: #002818; font-weight: bold;">24.4</span> | <span style="color: #002818; font-weight: bold;">23.1</span> |
 | **2021/07** | **455.1** | <span style="color: #002818; font-weight: bold;">-6.54</span> | <span style="color: #002818; font-weight: bold;">-4.88</span> | **23.45** | <span style="color: #002818; font-weight: bold;">27.6</span> | <span style="color: #002818; font-weight: bold;">23.3</span> |
 | **2021/06** | **412.7** | <span style="color: #006400; font-weight: bold;">-22.7</span> | <span style="color: #002818; font-weight: bold;">-4.54</span> | **26.25** | <span style="color: #002818; font-weight: bold;">26.4</span> | <span style="color: #8B0000; font-weight: bold;">25.0</span> |
-| **2021/05** | **353.4** | <span style="color: #006400; font-weight: bold;">-23.3</span> | <span style="color: #8B0000; font-weight: bold;">+0.73</span> | **25.85** | <span style="color: #002818; font-weight: bold;">27.2</span> | <span style="color: #8B0000; font-weight: bold;">24.15</span> |
-| **2021/04** | **381.9** | <span style="color: #006400; font-weight: bold;">-22.5</span> | <span style="color: #8B0000; font-weight: bold;">+8.75</span> | **27.15** | <span style="color: #8B0000; font-weight: bold;">27.75</span> | <span style="color: #8B0000; font-weight: bold;">26.55</span> |
+| **2021/05** | **353.4** | <span style="color: #006400; font-weight: bold;">-23.3</span> | <span style="color: #8B0000; font-weight: bold;">+0.73</span> | **25.85** | <span style="color: #002818; font-weight: bold;">27.2</span> | <span style="color: #002818; font-weight: bold;">24.15</span> |
+| **2021/04** | **381.9** | <span style="color: #006400; font-weight: bold;">-22.5</span> | <span style="color: #8B0000; font-weight: bold;">+8.75</span> | **27.15** | <span style="color: #002818; font-weight: bold;">27.75</span> | <span style="color: #8B0000; font-weight: bold;">26.55</span> |
 | **2021/03** | **410** | <span style="color: #002818; font-weight: bold;">-2.14</span> | <span style="color: #DC143C; font-weight: bold;">+26.1</span> | **27** | <span style="color: #8B0000; font-weight: bold;">28.0</span> | <span style="color: #8B0000; font-weight: bold;">24.5</span> |
 | **2021/02** | **314.7** | <span style="color: #FF7F7F; font-weight: bold;">+80.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+51.4</span> | **24.8** | <span style="color: #002818; font-weight: bold;">25.35</span> | <span style="color: #002818; font-weight: bold;">23.0</span> |
 | **2021/01** | **393.8** | <span style="color: #FF4500; font-weight: bold;">+34</span> | <span style="color: #FF4500; font-weight: bold;">+34</span> | **23.25** | <span style="color: #002818; font-weight: bold;">24.25</span> | <span style="color: #002818; font-weight: bold;">22.65</span> |
@@ -237,7 +237,7 @@ description: 月營收表 英業達 (2356) - 自動產生
 | **2013/12** | **450.5** | <span style="color: #DC143C; font-weight: bold;">+23.9</span> | <span style="color: #B22222; font-weight: bold;">+12.2</span> | **26.35** | <span style="color: #002818; font-weight: bold;">27.05</span> | <span style="color: #002818; font-weight: bold;">23.0</span> |
 | **2013/11** | **446** | <span style="color: #B22222; font-weight: bold;">+14.6</span> | <span style="color: #B22222; font-weight: bold;">+11.1</span> | **24.9** | <span style="color: #002818; font-weight: bold;">27.2</span> | <span style="color: #002818; font-weight: bold;">20.65</span> |
 | **2013/10** | **449.8** | <span style="color: #B22222; font-weight: bold;">+18.5</span> | <span style="color: #B22222; font-weight: bold;">+10.7</span> | **26.3** | <span style="color: #8B0000; font-weight: bold;">29.45</span> | <span style="color: #8B0000; font-weight: bold;">25.7</span> |
-| **2013/09** | **475.4** | <span style="color: #FF4500; font-weight: bold;">+37.3</span> | <span style="color: #8B0000; font-weight: bold;">+9.66</span> | **28.6** | <span style="color: #8B0000; font-weight: bold;">29.1</span> | <span style="color: #8B0000; font-weight: bold;">24.05</span> |
+| **2013/09** | **475.4** | <span style="color: #FF4500; font-weight: bold;">+37.3</span> | <span style="color: #8B0000; font-weight: bold;">+9.66</span> | **28.6** | <span style="color: #8B0000; font-weight: bold;">29.1</span> | <span style="color: #002818; font-weight: bold;">24.05</span> |
 | **2013/08** | **378.7** | <span style="color: #FF4500; font-weight: bold;">+34.7</span> | <span style="color: #8B0000; font-weight: bold;">+6.02</span> | **24.35** | <span style="color: #002818; font-weight: bold;">24.55</span> | <span style="color: #004225; font-weight: bold;">19.3</span> |
 | **2013/07** | **370.6** | <span style="color: #B22222; font-weight: bold;">+16.2</span> | <span style="color: #8B0000; font-weight: bold;">+2.58</span> | **22.6** | <span style="color: #004225; font-weight: bold;">22.8</span> | <span style="color: #004225; font-weight: bold;">16.8</span> |
 | **2013/06** | **372.3** | <span style="color: #8B0000; font-weight: bold;">+3.96</span> | <span style="color: #8B0000; font-weight: bold;">+0.45</span> | **16.7** | <span style="color: #006400; font-weight: bold;">17.3</span> | <span style="color: #006400; font-weight: bold;">13.5</span> |
@@ -246,7 +246,7 @@ description: 月營收表 英業達 (2356) - 自動產生
 | **2013/03** | **351.6** | <span style="color: #8B0000; font-weight: bold;">+4.9</span> | <span style="color: #002818; font-weight: bold;">-1.64</span> | **11.35** | <span style="color: #228B22; font-weight: bold;">11.9</span> | <span style="color: #228B22; font-weight: bold;">10.75</span> |
 | **2013/02** | **309.7** | <span style="color: #004225; font-weight: bold;">-14.6</span> | <span style="color: #002818; font-weight: bold;">-4.83</span> | **11.8** | <span style="color: #228B22; font-weight: bold;">12.0</span> | <span style="color: #228B22; font-weight: bold;">11.6</span> |
 | **2013/01** | **346.3** | <span style="color: #8B0000; font-weight: bold;">+5.94</span> | <span style="color: #8B0000; font-weight: bold;">+5.94</span> | **11.8** | <span style="color: #228B22; font-weight: bold;">12.55</span> | <span style="color: #228B22; font-weight: bold;">11.05</span> |
-| **2012/12** | **288.5** | <span style="color: #002818; font-weight: bold;">-1.51</span> | <span style="color: #002818; font-weight: bold;">-5.3</span> | **11.15** | <span style="color: #32CD32; font-weight: bold;">11.35</span> | <span style="color: #228B22; font-weight: bold;">10.7</span> |
+| **2012/12** | **288.5** | <span style="color: #002818; font-weight: bold;">-1.51</span> | <span style="color: #002818; font-weight: bold;">-5.3</span> | **11.15** | <span style="color: #228B22; font-weight: bold;">11.35</span> | <span style="color: #228B22; font-weight: bold;">10.7</span> |
 | **2012/11** | **295.6** | <span style="color: #B22222; font-weight: bold;">+15.7</span> | <span style="color: #002818; font-weight: bold;">-5.66</span> | **10.95** | <span style="color: #32CD32; font-weight: bold;">11.1</span> | <span style="color: #228B22; font-weight: bold;">9.51</span> |
 | **2012/10** | **286** | <span style="color: #004225; font-weight: bold;">-12.2</span> | <span style="color: #002818; font-weight: bold;">-7.59</span> | **9.99** | <span style="color: #228B22; font-weight: bold;">12.15</span> | <span style="color: #228B22; font-weight: bold;">9.5</span> |
 | **2012/09** | **267.7** | <span style="color: #004225; font-weight: bold;">-18.8</span> | <span style="color: #002818; font-weight: bold;">-6.99</span> | **11.6** | <span style="color: #228B22; font-weight: bold;">11.65</span> | <span style="color: #228B22; font-weight: bold;">9.81</span> |
@@ -282,7 +282,7 @@ description: 月營收表 英業達 (2356) - 自動產生
 | **2010/03** | **243.7** | <span style="color: #006400; font-weight: bold;">-28.1</span> | <span style="color: #002818; font-weight: bold;">-9.94</span> | **18.15** | <span style="color: #006400; font-weight: bold;">18.5</span> | <span style="color: #004225; font-weight: bold;">17.6</span> |
 | **2010/02** | **279.8** | <span style="color: #002818; font-weight: bold;">-8.71</span> | <span style="color: #8B0000; font-weight: bold;">+1.14</span> | **17.55** | <span style="color: #006400; font-weight: bold;">18.4</span> | <span style="color: #006400; font-weight: bold;">16.5</span> |
 | **2010/01** | **282.3** | <span style="color: #B22222; font-weight: bold;">+13.3</span> | <span style="color: #B22222; font-weight: bold;">+13.3</span> | **18.35** | <span style="color: #004225; font-weight: bold;">20.6</span> | <span style="color: #004225; font-weight: bold;">17.9</span> |
-| **2009/12** | **366** | <span style="color: #FF4500; font-weight: bold;">+31.7</span> | <span style="color: #B22222; font-weight: bold;">+13.5</span> | **19.2** | <span style="color: #004225; font-weight: bold;">19.55</span> | <span style="color: #004225; font-weight: bold;">18.25</span> |
+| **2009/12** | **366** | <span style="color: #FF4500; font-weight: bold;">+31.7</span> | <span style="color: #B22222; font-weight: bold;">+13.5</span> | **19.2** | <span style="color: #006400; font-weight: bold;">19.55</span> | <span style="color: #004225; font-weight: bold;">18.25</span> |
 | **2009/11** | **341.5** | <span style="color: #004225; font-weight: bold;">-12.5</span> | <span style="color: #B22222; font-weight: bold;">+12</span> | **18.5** | <span style="color: #006400; font-weight: bold;">19.3</span> | <span style="color: #004225; font-weight: bold;">17.4</span> |
 | **2009/10** | **310.2** | <span style="color: #004225; font-weight: bold;">-19.6</span> | <span style="color: #B22222; font-weight: bold;">+15.4</span> | **18.3** | <span style="color: #004225; font-weight: bold;">21.05</span> | <span style="color: #004225; font-weight: bold;">18.2</span> |
 | **2009/09** | **343.8** | <span style="color: #004225; font-weight: bold;">-15.1</span> | <span style="color: #DC143C; font-weight: bold;">+20.8</span> | **18.6** | <span style="color: #006400; font-weight: bold;">19.45</span> | <span style="color: #004225; font-weight: bold;">18.0</span> |
@@ -413,7 +413,7 @@ description: 月營收表 英業達 (2356) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

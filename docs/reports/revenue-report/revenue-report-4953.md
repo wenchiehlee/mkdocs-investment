@@ -25,7 +25,7 @@ description: 月營收表 緯軟 (4953) - 自動產生
     **:building_construction: 公司名稱**: 緯軟  
     **:identification_card: 股票代號**: 4953  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 緯軟 (4953) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **36.29** | **85.32** | **122.79** |
-| **P/E倍數** | **31.27** | **71.95** | **104.16** |
+| **EPS(元)** | **36.34** | **85.98** | **123.24** |
+| **P/E倍數** | **31.29** | **72.27** | **104.08** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 緯軟 歷史平均獲利能力 (σup=37.47, σlo=49.03)
-    - **P/Ebase**: 緯軟 歷史平均估值水準 (σup=32.22, σlo=40.68)
+    - **EPSbase**: 緯軟 歷史平均獲利能力 (σup=37.26, σlo=49.64)
+    - **P/Ebase**: 緯軟 歷史平均估值水準 (σup=31.80, σlo=40.99)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,8 +79,8 @@ description: 月營收表 緯軟 (4953) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **12.65** | <span style="color: #B22222; font-weight: bold;">+17.5</span> | <span style="color: #DC143C; font-weight: bold;">+26.7</span> | **103.5** | N/A | N/A |
-| **2026/10** | **11.75** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #DC143C; font-weight: bold;">+27.7</span> | **122.5** | <span style="color: #B22222; font-weight: bold;">119.0</span> | <span style="color: #DC143C; font-weight: bold;">116.0</span> |
+| **2026/11** | **12.65** | <span style="color: #B22222; font-weight: bold;">+17.5</span> | <span style="color: #DC143C; font-weight: bold;">+26.7</span> | **103.5** | <span style="color: #DC143C; font-weight: bold;">123.5</span> | <span style="color: #B22222; font-weight: bold;">93.7</span> |
+| **2026/10** | **11.75** | <span style="color: #B22222; font-weight: bold;">+17</span> | <span style="color: #DC143C; font-weight: bold;">+27.7</span> | **122.5** | <span style="color: #DC143C; font-weight: bold;">131.0</span> | <span style="color: #DC143C; font-weight: bold;">114.5</span> |
 | **2026/09** | **12.32** | <span style="color: #B22222; font-weight: bold;">+17.6</span> | <span style="color: #DC143C; font-weight: bold;">+29</span> | **117** | <span style="color: #DC143C; font-weight: bold;">125.5</span> | <span style="color: #DC143C; font-weight: bold;">116.0</span> |
 | **2026/08** | **12.46** | <span style="color: #DC143C; font-weight: bold;">+26.6</span> | <span style="color: #FF4500; font-weight: bold;">+30.6</span> | **122.5** | <span style="color: #DC143C; font-weight: bold;">132.5</span> | <span style="color: #DC143C; font-weight: bold;">119.5</span> |
 | **2026/07** | **12.74** | <span style="color: #FF4500; font-weight: bold;">+33.4</span> | <span style="color: #FF4500; font-weight: bold;">+31.3</span> | **120.5** | <span style="color: #DC143C; font-weight: bold;">131.0</span> | <span style="color: #DC143C; font-weight: bold;">115.0</span> |
@@ -97,7 +97,7 @@ description: 月營收表 緯軟 (4953) - 自動產生
 | **2025/08** | **9.84** | <span style="color: #B22222; font-weight: bold;">+12.8</span> | <span style="color: #8B0000; font-weight: bold;">+9.42</span> | **111.5** | <span style="color: #B22222; font-weight: bold;">119.0</span> | <span style="color: #B22222; font-weight: bold;">94.3</span> |
 | **2025/07** | **9.55** | <span style="color: #B22222; font-weight: bold;">+11</span> | <span style="color: #8B0000; font-weight: bold;">+8.9</span> | **95.5** | <span style="color: #8B0000; font-weight: bold;">102.0</span> | <span style="color: #B22222; font-weight: bold;">95.1</span> |
 | **2025/06** | **9** | <span style="color: #8B0000; font-weight: bold;">+8.8</span> | <span style="color: #8B0000; font-weight: bold;">+8.54</span> | **101.5** | <span style="color: #8B0000; font-weight: bold;">102.5</span> | <span style="color: #B22222; font-weight: bold;">93.5</span> |
-| **2025/05** | **8.9** | <span style="color: #8B0000; font-weight: bold;">+5.38</span> | <span style="color: #8B0000; font-weight: bold;">+8.48</span> | **97.8** | <span style="color: #B22222; font-weight: bold;">104.5</span> | <span style="color: #B22222; font-weight: bold;">95.5</span> |
+| **2025/05** | **8.9** | <span style="color: #8B0000; font-weight: bold;">+5.38</span> | <span style="color: #8B0000; font-weight: bold;">+8.48</span> | **97.8** | <span style="color: #8B0000; font-weight: bold;">104.5</span> | <span style="color: #B22222; font-weight: bold;">95.5</span> |
 | **2025/04** | **9.34** | <span style="color: #8B0000; font-weight: bold;">+9.47</span> | <span style="color: #8B0000; font-weight: bold;">+9.28</span> | **99.5** | <span style="color: #8B0000; font-weight: bold;">103.5</span> | <span style="color: #8B0000; font-weight: bold;">77.1</span> |
 | **2025/03** | **9.26** | <span style="color: #B22222; font-weight: bold;">+12</span> | <span style="color: #8B0000; font-weight: bold;">+9.21</span> | **95.5** | <span style="color: #B22222; font-weight: bold;">112.0</span> | <span style="color: #B22222; font-weight: bold;">94.8</span> |
 | **2025/02** | **8.7** | <span style="color: #B22222; font-weight: bold;">+15.9</span> | <span style="color: #8B0000; font-weight: bold;">+7.78</span> | **111.5** | <span style="color: #B22222; font-weight: bold;">121.5</span> | <span style="color: #DC143C; font-weight: bold;">106.0</span> |
@@ -372,7 +372,7 @@ description: 月營收表 緯軟 (4953) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 

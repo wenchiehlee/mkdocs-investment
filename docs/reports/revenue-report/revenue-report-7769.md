@@ -25,7 +25,7 @@ description: 月營收表 鴻勁 (7769) - 自動產生
     **:building_construction: 公司名稱**: 鴻勁  
     **:identification_card: 股票代號**: 7769  
     **:calendar: 最新資料**: 2026/11  
-    **:clock3: 更新時間**: 2027-01-02 06:44:01 CST
+    **:clock3: 更新時間**: 2027-01-02 16:16:53 CST
 
 ## :bar_chart: 績效概覽
 
@@ -62,15 +62,15 @@ description: 月營收表 鴻勁 (7769) - 自動產生
 
 | 指標 | 平均-σlo | 平均 | 平均+σup |
 |:----:|:---------:|:----:|:--------:|
-| **EPS(元)** | **4014.05** | **5804.17** | **7538.69** |
-| **P/E倍數** | **3146.72** | **4352.08** | **5573.11** |
+| **EPS(元)** | **4038.80** | **5596.79** | **7523.46** |
+| **P/E倍數** | **2928.84** | **4038.57** | **5477.26** |
 
 !!! tip "非對稱統計基準說明"
     - **σup (上標準差)**: 用於計算高於平均值的離散程度
     - **σlo (下標準差)**: 用於計算低於平均值的離散程度
     - **非對稱設計**: 更準確反映金融數據的偏態分布特性
-    - **EPSbase**: 鴻勁 歷史平均獲利能力 (σup=1734.52, σlo=1790.12)
-    - **P/Ebase**: 鴻勁 歷史平均估值水準 (σup=1221.02, σlo=1205.37)
+    - **EPSbase**: 鴻勁 歷史平均獲利能力 (σup=1926.68, σlo=1557.99)
+    - **P/Ebase**: 鴻勁 歷史平均估值水準 (σup=1438.69, σlo=1109.74)
 
 
 ## :moneybag: 月營收數據 (明細)
@@ -79,17 +79,17 @@ description: 月營收表 鴻勁 (7769) - 自動產生
 
 | :calendar: 年月 | :money_with_wings: 月營收(億) | :chart_with_upwards_trend: 年增率 | :bar_chart: 累計年增 | :chart: 股價 | :moneybag: EPS(元) | :bar_chart: P/E倍數 |
 |:---------------:|:---------------------------:|:--------------------------------:|:-------------------:|:----------:|:-----------------:|:-----------------:|
-| **2026/11** | **52.41** | <span style="color: #FF7F7F; font-weight: bold;">+73.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+90</span> | **3360** | N/A | N/A |
-| **2026/10** | **52.23** | <span style="color: #FF7F7F; font-weight: bold;">+78.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+92.1</span> | **4950** | <span style="color: #8B0000; font-weight: bold;">6515.0</span> | <span style="color: #B22222; font-weight: bold;">5435.0</span> |
+| **2026/11** | **52.41** | <span style="color: #FF7F7F; font-weight: bold;">+73.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+90</span> | **3360** | <span style="color: #002818; font-weight: bold;">4985.0</span> | <span style="color: #006400; font-weight: bold;">2680.0</span> |
+| **2026/10** | **52.23** | <span style="color: #FF7F7F; font-weight: bold;">+78.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+92.1</span> | **4950** | <span style="color: #8B0000; font-weight: bold;">6515.0</span> | <span style="color: #B22222; font-weight: bold;">4765.0</span> |
 | **2026/09** | **57.29** | <span style="color: #FF7F7F; font-weight: bold;">+100.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+93.9</span> | **5505** | <span style="color: #B22222; font-weight: bold;">7160.0</span> | <span style="color: #B22222; font-weight: bold;">5380.0</span> |
 | **2026/08** | **52.19** | <span style="color: #FF7F7F; font-weight: bold;">+91.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+92.9</span> | **5860** | <span style="color: #B22222; font-weight: bold;">6960.0</span> | <span style="color: #DC143C; font-weight: bold;">5845.0</span> |
 | **2026/07** | **52.46** | <span style="color: #FF7F7F; font-weight: bold;">+100.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+93.2</span> | **6180** | <span style="color: #B22222; font-weight: bold;">7115.0</span> | <span style="color: #B22222; font-weight: bold;">5060.0</span> |
 | **2026/06** | **53.02** | <span style="color: #FF7F7F; font-weight: bold;">+106.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+91.6</span> | **6470** | <span style="color: #DC143C; font-weight: bold;">8165.0</span> | <span style="color: #FF4500; font-weight: bold;">6230.0</span> |
-| **2026/05** | **41.3** | <span style="color: #FF7F7F; font-weight: bold;">+83.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+87.8</span> | **8260** | <span style="color: #FF4500; font-weight: bold;">8465.0</span> | <span style="color: #B22222; font-weight: bold;">5030.0</span> |
-| **2026/04** | **43.63** | <span style="color: #FF7F7F; font-weight: bold;">+111.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+89</span> | **4945** | <span style="color: #002818; font-weight: bold;">5285.0</span> | <span style="color: #004225; font-weight: bold;">3645.0</span> |
+| **2026/05** | **41.3** | <span style="color: #FF7F7F; font-weight: bold;">+83.6</span> | <span style="color: #FF7F7F; font-weight: bold;">+87.8</span> | **8260** | <span style="color: #DC143C; font-weight: bold;">8465.0</span> | <span style="color: #B22222; font-weight: bold;">5030.0</span> |
+| **2026/04** | **43.63** | <span style="color: #FF7F7F; font-weight: bold;">+111.8</span> | <span style="color: #FF7F7F; font-weight: bold;">+89</span> | **4945** | <span style="color: #002818; font-weight: bold;">5285.0</span> | <span style="color: #002818; font-weight: bold;">3645.0</span> |
 | **2026/03** | **42.88** | <span style="color: #FF7F7F; font-weight: bold;">+111.3</span> | <span style="color: #FF7F7F; font-weight: bold;">+81.1</span> | **3505** | <span style="color: #004225; font-weight: bold;">4760.0</span> | <span style="color: #004225; font-weight: bold;">3450.0</span> |
-| **2026/02** | **30.96** | <span style="color: #FF7F7F; font-weight: bold;">+57</span> | <span style="color: #FF7F7F; font-weight: bold;">+65.4</span> | **4860** | <span style="color: #004225; font-weight: bold;">4895.0</span> | <span style="color: #004225; font-weight: bold;">3600.0</span> |
-| **2026/01** | **33.41** | <span style="color: #FF7F7F; font-weight: bold;">+73.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+73.9</span> | **3750** | <span style="color: #006400; font-weight: bold;">3840.0</span> | <span style="color: #006400; font-weight: bold;">3060.0</span> |
+| **2026/02** | **30.96** | <span style="color: #FF7F7F; font-weight: bold;">+57</span> | <span style="color: #FF7F7F; font-weight: bold;">+65.4</span> | **4860** | <span style="color: #002818; font-weight: bold;">4895.0</span> | <span style="color: #002818; font-weight: bold;">3600.0</span> |
+| **2026/01** | **33.41** | <span style="color: #FF7F7F; font-weight: bold;">+73.9</span> | <span style="color: #FF7F7F; font-weight: bold;">+73.9</span> | **3750** | <span style="color: #006400; font-weight: bold;">3840.0</span> | <span style="color: #004225; font-weight: bold;">3060.0</span> |
 | **2025/12** | **33.29** | <span style="color: #FF7F7F; font-weight: bold;">+74.5</span> | <span style="color: #FF7F7F; font-weight: bold;">+116.3</span> | **3425** | <span style="color: #006400; font-weight: bold;">3450.0</span> | <span style="color: #006400; font-weight: bold;">2785.0</span> |
 | **2025/11** | **30.25** | <span style="color: #FF7F7F; font-weight: bold;">+94.4</span> | <span style="color: #FF7F7F; font-weight: bold;">+122.9</span> | **3000** | <span style="color: #228B22; font-weight: bold;">3040.0</span> | <span style="color: #006400; font-weight: bold;">2705.0</span> |
 | **2025/10** | **29.21** | <span style="color: #FF7F7F; font-weight: bold;">+95.2</span> | <span style="color: #FF7F7F; font-weight: bold;">+127.1</span> | **-** | N/A | N/A |
@@ -203,7 +203,7 @@ description: 月營收表 鴻勁 (7769) - 自動產生
 
 :material-information-outline: **報告元資訊**
 
-- **產生時間**: 2027-01-02 06:44:01 CST
+- **產生時間**: 2027-01-02 16:16:53 CST
 - **資料來源**: Stage 1 原始營收與月成交資料 (多源整合版 - 非對稱統計)
 - **報告類型**: 完整歷史報告
 
